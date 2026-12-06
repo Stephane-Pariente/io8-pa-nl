@@ -1,0 +1,9 @@
+@nl_nieuwkoop|52.0|4.6|nl|Nieuwkoop
+Het Groene Hart|mh||4|Dorpsstraat 167|2421AZ||168|1ek|o
+The Lake-Inn|mh||3|Zuideinde 29|2421AA||111|19h|o
+B&B Pietje Potlood|mh||||||11r|1b4|o
+De Watergeus|h||||||18u|1mw|o
+Natureluur|mh||||||1b8|1r4|o
+Zuideinde|h||||||10e|18j|o
+Chalet (nom non renseigné)|ch||||||14y|1ut|mo
+Chalet (nom non renseigné)|ch||||||13n|1oc|mo

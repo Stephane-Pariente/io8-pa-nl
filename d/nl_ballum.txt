@@ -1,0 +1,23 @@
+@nl_ballum|53.3|5.5|nl|Ballum
+Hotel Nobel|h|||Gerrit Kosterweg 16|9162EN||13y|1g4|o
+Appartement de Singel|ap||2|Smitteweg 4|9162EC||13h|1g6|mo
+Apollo|ch||||||15w|1i4|mo
+Bonteluw|ch||||||15l|1h9|mo
+Bungalow Marjan|ch|||Valkenhoek 153a|9162TC||15q|1i2|mo
+Bungalow Paal8|ch||||||15p|1hg|mo
+Camping Roosdunen|ch||||||15y|1gv|mo
+Chalet (nom non renseigné)|ch||||||16f|1hx|mo
+Chalet (nom non renseigné)|ch||||||15v|1h2|mo
+Chalet (nom non renseigné)|ch||||||15b|1ie|mo
+Chalet (nom non renseigné)|ch||||||15z|1i1|mo
+Chalet (nom non renseigné)|ch||||||14y|1i1|mo
+Chalet (nom non renseigné)|ch||||||15l|1ho|mo
+De Bocht|ch|||Reeweg 2|9162ED||13z|1p9|mo
+De Juffer|ch||||||15l|1hk|mo
+Dolfijn|ch||||||14v|1i1|mo
+Grimbeltje|ch||||||15v|1hn|mo
+Halfweg|ch||||||14v|1i5|mo
+Kota Baroe|ch||||||15n|1i7|mo
+Nobel Volente|ch||||||15n|1i5|mo
+Stieker|ch||||||157|1hw|mo
+Zilte Zoen|ch||||||15l|1hc|mo

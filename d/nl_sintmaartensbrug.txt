@@ -1,0 +1,4 @@
+@nl_sintmaartensbrug|52.6|4.6|nl|Sint Maartensbrug
+Bungalowpark Zonnewende|ch|||Ruigeweg 61|1752HC||1ej|v3|mo
+Chalet (nom non renseigné)|ch||||||1e5|ul|mo
+Park Kloosterbos|ch|||Ruigeweg 65A|1752HC||1et|v3|mo

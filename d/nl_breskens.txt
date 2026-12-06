@@ -1,0 +1,20 @@
+@nl_breskens|51.2|3.3|nl|Breskens
+B&B In`t Heem|mh||6|Het Heem 26|4511PM||1iw|1u0|o
+De Kienstee|mh||||||1bu|27l|o
+De Milliano|h||||||1jn|1y1|o
+De Zwaan|h||||||16l|1z8|o
+Droomparken Schoneveld Lobby Check In|mh||||||1jw|1t0|o
+Rooms|h|||Langeweg 3|4511GA||1i9|1yg|o
+Bungalowpark Schoneveld|ch||||||1jq|1sj|mo
+Dormio Breskens Apartments & Penthouses|ap|||Grote Kade 33|4511AT||1i7|20n|mo
+Fort Soleil|ch||||||1j2|1v1|mo
+Landgoed de Lente|ch||||||1h2|21r|mo
+Molecaten Park Waterdunen|ch|||Waterdunen 1|4511RT||1ka|1mf|mo
+Pharos I|ap||||||1iu|213|mo
+Pharos II|ap||||||1iz|219|mo
+Pharos III|ap||||||1j3|21f|mo
+Scheldeveste|ch||||||1k7|1v2|mo
+Water|ch||||||1i4|1fx|mo
+Wind|ch||||||1i5|1fu|mo
+Zeebad|ch||||||1k0|1up|mo
+Zon|ch||||||1i4|1fw|mo

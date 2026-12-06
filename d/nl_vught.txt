@@ -1,0 +1,6 @@
+@nl_vught|51.5|5.1|nl|Vught
+Ryder|h||30|Isabellaplein 1|5264PM||1c5|1ga|o
+B&b 36|mh|||Theresialaan 36|5262BN||15z|1er|o
+De Kruishoeve|h|||Kruishoeveweg 6|5263NM||14t|14q|o
+De Tinnen Kamer|mh|||Molenvenseweg 53|5261AJ||19t|1h7|o
+Hotel 's-Hertogenbosch - Vught|h|||Bosscheweg 2|5261AA||1b7|1ho|o

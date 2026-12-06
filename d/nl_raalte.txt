@@ -1,0 +1,3 @@
+@nl_raalte|52.2|6.1|nl|Raalte
+Hotel Inn Salland|h|3|41|Zwolsestraat 63d|8101AB||1hz|19z|o
+Hotel-restaurant De Zwaan|h|||Kerkstraat 2|||1g3|1cr|o

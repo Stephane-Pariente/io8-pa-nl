@@ -1,0 +1,4 @@
+@nl_appingedam|53.2|6.7|nl|Appingedam
+Het Wapen van Leiden|h|||Wijkstraat 44|9901AJ||xe|184|o
+Hotel Restaurant Ekenstein|h|||Alberdaweg 70|9901TA||wm|tr|o
+Workforce Hotel|ah|||Buxzijlweg 1|9902SB||sg|170|o

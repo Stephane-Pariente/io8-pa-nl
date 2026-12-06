@@ -1,0 +1,4 @@
+@nl_steenbergen|51.4|4.2|nl|Steenbergen
+Bistro-Bar-Hotel|h||||||1fr|v9|o
+Hotel Restaurant Jachtlust|h|||Hoofdweg 22|9307PB||d4f|h1v|o
+Hotel-Brasserie de Kaai|h|||Kaaistraat 1|4651BL||1fp|vw|o

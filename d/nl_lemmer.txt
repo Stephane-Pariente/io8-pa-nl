@@ -1,0 +1,6 @@
+@nl_lemmer|52.7|5.5|nl|Lemmer
+De Oliekan|mh|||Turfland 58A|8531JL||14j|1lg|o
+Dok 20|mh|||Langestreek 20|8531HW||14a|1lw|o
+Hotel Iselmar|h|||Plattedijk 16|||15p|1fi|o
+Hotel Lemmer|h|||Polderdijk 1|8531EW||13y|1nu|o
+Marinapark Tacozijl|ch||||||16g|1ek|mo

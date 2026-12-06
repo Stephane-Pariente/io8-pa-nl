@@ -1,0 +1,41 @@
+@nl_schoorl|52.5|4.5|nl|Schoorl
+Villa de Hazelaar|h||11|Omloop 9|1871AR||1jg|1jg|o
+Landgoed Nollenweijde|mh||7||||1k2|1ky|o
+De Noordzee|mh||6|Heereweg 405|1871GL||1qs|13i|o
+Fletcher Hotel-Restaurant Jan van Scorel|h||||||1ln|1gx|o
+Herberg Het Landhuis|h|||Burgemeester Peecklaan 11|1871BA||1jn|1ix|o
+Liberte|h|||Laanweg 1|1871BH||1jv|1hw|o
+Restaurant & Hotel Merlet|h|1||Duinweg 15|1871AC||1jh|1hz|o
+Strandhotel Camperduin|h|||Heereweg 395|1871GL||1qw|147|o
+Strandstudio's Camperduin|mh|||Heereweg 403|1871GL||1qt|13n|o
+Villa De Stolp|ch||7||||1fk|1jo|mo
+De Ark|ch||3||||1gv|1lb|mo
+Ecolodge de Parel Schoorl|ch||3||||1gs|1lb|mo
+Vakantiehuis L'Amour Pur|ch||3||||1hy|1jp|mo
+'t Externest|ch||2||||1hn|1qe|mo
+Appartement Bosuil aan zee|ch||2||||1hv|1js|mo
+De Aagt Tuyn - Bungalow|ch||2||||1gx|1kx|mo
+Duinhuis Villa|ch||2||||1gh|1k0|mo
+Het Boshuisje|ch||2||||1go|1k6|mo
+Lansu|ch||2||||1gq|1kc|mo
+De Aagt Tuyn - Pipo Wagen|ch||1||||1h0|1l3|mo
+Boerderij Hazendaal|ch|||Duinweg 60|1871AH||1g4|1ke|mo
+Buiten Bergen|ch|||Oostgrasdijk 1|1871AL||1h2|1mi|mo
+Bungalowpark 't Hoeveke Schoorl|ch||||||1gf|1le|mo
+Bungalowpark de Schoorlse Duinen|ch||||||1hp|1lp|mo
+Bungalowpark de Westhoek|ch||||||1gd|1l8|mo
+Chalet (nom non renseigné)|ch||||||1j2|1wv|mo
+Chalet (nom non renseigné)|ch||||||1k7|1l9|mo
+Landal Berger Duinen|ch|||Gerbrandtslaan 18|1871AP||1hi|1me|mo
+Park Duynvallei|ch||||||1qd|17o|mo
+Park Duynvoet|ch||||||1lw|1gl|mo
+Park Heerehof|ch||||||1kz|1h8|mo
+Park Weideduyn|ch||||||1ji|1iu|mo
+Recreatiecentrum Aagtdorperduinen|ch|||Gerbrandtslaan 31|1871AP||1hn|1mr|mo
+Residence Berger Duinen|ch||||||1lr|1gt|mo
+Résidence Koningshof|ch||||||1h8|1k6|mo
+Scorleduyn|ch||||||1lo|1gf|mo
+Vakantiehuis Bas|ch|||Binnenweg 1-ZA|1871PK||1q6|198|mo
+Vakantiehuisjes|ch||||||1kk|1h8|mo
+Villapark Mooi Schoorl|ch||||||1kb|1hd|mo
+d'Olde Bongerd|ch||||||1gs|1l2|mo

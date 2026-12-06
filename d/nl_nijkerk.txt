@@ -1,0 +1,8 @@
+@nl_nijkerk|52.0|5.3|nl|Nijkerk
+B&B Nordengoed|mh||3|Slichtenhorsterweg 41|3862NN||1m3|1ew|o
+Ampt van Nijkerk|h|||Berencamperweg 4|3861MC||1sv|1g2|o
+De Roode Schuur|h|||Oude Barneveldseweg 98|3862PS||1n2|1kf|o
+De Eemhof|ch||||||20n|s7|mo
+De Elzenhoeve|ch||||||1mw|1tq|mo
+EuroParcs Bad Hulckesteijn|ch|||Hulckesteijn 3|3861MZ||1zi|1b3|mo
+VvE Chaletpark De Witte Hoeve Nijkerk|ch|||Prinsenweg|3862PW||1id|2ha|mo

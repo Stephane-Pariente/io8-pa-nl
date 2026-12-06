@@ -1,0 +1,31 @@
+@nl_urk|52.5|5.4|nl|Urk
+De Roos|mh|||Wijk 1 44|8321EM||18p|1id|o
+Chalet (nom non renseigné)|ch||||||1dd|1mk|mo
+Finse Cottage 1|ch||||||1e1|1mw|mo
+Finse Cottage 2|ch||||||1e2|1mu|mo
+Finse Cottage 3|ch||||||1e0|1mu|mo
+Finse Cottage 4|ch||||||1dx|1mw|mo
+Finse Cottage 5|ch||||||1dw|1mv|mo
+Tinyhouse Hertenwei 24|ch||||||1dy|1mo|mo
+Tinyhouse Hertenwei 25|ch||||||1dy|1mm|mo
+Trekkershut 1|ch||||||1dz|1mq|mo
+Trekkershut 1|ch||||||1dq|1n7|mo
+Trekkershut 10|ch||||||1ds|1n9|mo
+Trekkershut 11|ch||||||1dv|1mc|mo
+Trekkershut 12|ch||||||1dw|1mb|mo
+Trekkershut 2|ch||||||1e0|1mr|mo
+Trekkershut 2|ch||||||1dq|1n8|mo
+Trekkershut 3|ch||||||1dz|1mr|mo
+Trekkershut 3|ch||||||1dq|1na|mo
+Trekkershut 4|ch||||||1dz|1mr|mo
+Trekkershut 4|ch||||||1dr|1nd|mo
+Trekkershut 5|ch||||||1dy|1mq|mo
+Trekkershut 5|ch||||||1ds|1nd|mo
+Trekkershut 6|ch||||||1dt|1nd|mo
+Trekkershut 7|ch||||||1dt|1nd|mo
+Trekkershut 8|ch||||||1du|1nd|mo
+Trekkershut 9|ch||||||1dt|1n9|mo
+Verhuurchalet 1|ch||||||1e0|1mp|mo
+Verhuurchalet 2|ch||||||1e1|1mr|mo
+Verhuurchalet 3|ch||||||1e3|1mq|mo
+Verhuurchalet 4|ch||||||1e3|1mn|mo

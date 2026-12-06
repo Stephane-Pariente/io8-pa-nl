@@ -1,0 +1,3 @@
+@nl_winterswijkkotten|51.8|6.6|nl|Winterswijk Kotten
+Scharrelhof|mh|||Vosseveldseweg 19|7107AD||16c|1ea|o
+Wiltershaar|ch||||||16n|1dn|mo

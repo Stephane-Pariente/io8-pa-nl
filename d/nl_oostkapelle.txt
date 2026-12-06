@@ -1,0 +1,13 @@
+@nl_oostkapelle|51.4|3.4|nl|Oostkapelle
+Hotel Restaurant Anno Nu|h||||||1a8|16m|o
+Iepenoord Charmehotel & Buitenplaats|h|||Noordweg 43|4356EB||1am|1ay|o
+Randduin|h||||||1bw|11z|o
+Seehotel|h||||||1am|13c|o
+Stayokay Domburg|ah|||Duinvlietweg 8|4356ND||1b6|xt|o
+Strandhotel Bos & Duin|h|4||Duinweg 82|4356GD||1df|14u|o
+Strandhotel Dennenbos|h||||||1d3|14v|o
+Villa Magnolia|h||||||1ar|12p|o
+Villa Magnolia, Studios|h|||Oude Domburgseweg|4356CC||1an|12u|o
+Appartement touristique (nom non renseigné)|ap|||Noordweg|||1ae|1ay|mo
+Huisje Akkerzicht|ch||||||19c|19r|mo
+In De Bongerd|ch||||||19c|18a|mo

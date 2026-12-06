@@ -1,0 +1,11 @@
+@nl_weert|51.0|5.5|nl|Weert
+Stadshotel Weert|h||4|Markt 1A|6001EJ||1yd|1lb|o
+B&B Halte 46|h||2|Maasstraat 46|6001ED||1y2|1m6|o
+Brasserie-Hotel Antje van de Statie|h|||Stationsplein 1a|6001CH||1xa|1ko|o
+Fletcher Hotel-Restaurant Weert|h|||Driesveldlaan 99|6001KC||1xj|1kj|o
+Hostellerie Munten|h|||Wilhelminasingel 276|6001GV||1z9|1ks|o
+Maria Hart|mh|||Maasstraat 17|6001EB||1y7|1lu|o
+Sint-Jozefhoeve|ah|||Laurabosweg 4|6006VR||1pa|14u|o
+Carpe Lacus Vos comfort|ch||||||1hd|17r|mo
+De IJzeren Man|ch||||||1sq|178|mo
+Weerterbergen|ch|||Trancheeweg 7|6002ST||1xu|15k|mo

@@ -1,0 +1,5 @@
+@nl_beilen|52.7|6.3|nl|Beilen
+B&B Beatrix|mh||3|Beilervaart 61|9411VC||19y|178|o
+Bed & Breakfast Lieving|mh||2|Lieving 44|9411TE||15u|1sv|o
+Bed & Breakfast Altynghe|mh|||Alting 30|9411XK||1ac|1uj|o
+'t Vennegien|ch||||||wd|1fy|mo

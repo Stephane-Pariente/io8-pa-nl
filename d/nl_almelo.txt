@@ -1,0 +1,5 @@
+@nl_almelo|52.2|6.5|nl|Almelo
+B&B Bavinkshoeve|mh|||Bornsestraat 384|7601PE||11v|1jz|o
+Hotel Huis van Bewaring|h|||Marktstraat 7|7607HC||16w|19h|o
+Preston Palace|h||||||166|1dy|o
+Van der Valk Theaterhotel|h|4||Schouwburgplein 1|7607AE||178|1af|o

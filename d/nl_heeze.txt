@@ -1,0 +1,4 @@
+@nl_heeze|51.2|5.4|nl|Heeze
+Kapellerput|h||97|Somerenseweg 100|5591TN||1b4|1jt|o
+De Prins|mh|||Strabrecht 11|5591BN||1fx|1en|o
+Heezerenbosch|ch|||Heezerenbosch 6|5591TA||1d6|15r|mo

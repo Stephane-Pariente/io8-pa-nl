@@ -1,0 +1,4 @@
+@nl_ansen|52.6|6.2|nl|Ansen
+B&B Ommekamp|mh||3|Om de Kamp 20|7964KT||1e0|114|o
+Bartels Bed & Breakfast|mh|||Kerkdijk 18|7964KB||1dz|11t|o
+Landgoed de Plantage|ap||2|Dwingelerweg 22|7964KK||1ft|12e|mo

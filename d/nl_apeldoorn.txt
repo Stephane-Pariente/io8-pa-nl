@@ -1,0 +1,14 @@
+@nl_apeldoorn|52.1|5.8|nl|Apeldoorn
+Van der Valk Hotel Apeldoorn|h||151|Landgoedlaan 26|7325AW||t2|1oc|o
+Bastion Hotel Apeldoorn Het Loo|h|4|104|Loolaan 556|7315AG||zg|14x|o
+Zenzez|h||10|Canadalaan 26|7316BX||xg|182|o
+Villa Sonnevanck|mh||8|Deventerstraat 33|7311LT||wh|1a8|o
+Hotel Pegasus|h||6|Soerenseweg 17|7314CA||xe|15a|o
+De Mansarde|mh||3|Badhuisweg 40|7314EE||wv|15m|o
+Berg en Bos|h|3||Aquamarijnstraat 58|7314HZ||xp|136|o
+Bilderberg Hotel De Keizerskroon|h|||Koningstraat 7|7315HR||11a|15j|o
+Het Oude Kantongerecht|mh|||Stationsstraat 168|7311MJ||w4|19z|o
+Hotel et le Café de Paris|h|||Raadhuisplein 5|7311LJ||vy|196|o
+Hotel-Restaurant Apeldoorn|h|||Soerenseweg 73|7313EH||xa|11x|o
+Huisje Bosbes|mh|||Soerenseweg 210|7313ER||xc|wj|o
+Stayokay Apeldoorn|ah|||Asselsestraat 330|7312TS||tw|yw|o

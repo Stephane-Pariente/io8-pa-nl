@@ -1,0 +1,7 @@
+@nl_wageningen|51.8|5.5|nl|Wageningen
+Hotel Wander|h||208|Lawickse Allee 9|6701AN||1ap|192|o
+De Wageningsche Berg|h||108|Generaal Foulkesweg 96|6703DS||19z|1i4|o
+B&B Onsbakhuus|mh|||Dolderstraat 64|6706JG||1d5|1di|o
+Hotel De Nieuwe Wereld|h|||Marijkeweg 5|6709PE||1b0|16s|o
+Hotel De Wereld|h|||5 Mei Plein 1|6703CD||1aj|1ak|o
+Nol in 't Bosch|h|||Hartenseweg 60|6704PA||1f6|1o3|o

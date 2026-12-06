@@ -1,0 +1,5 @@
+@nl_vaals|50.6|5.8|nl|Vaals
+Bed and Breakfast Allure|mh||3||||1c0|1ow|o
+Hotel Kasteel Bloemendal|h|||Bloemendalstraat 150|6291CM||1c0|1n7|o
+Hotel Vallis|h|||Maastrichterlaan 23|6291EK||1bo|1qa|o
+Kasteel Vaalsbroek|h|||Vaalsbroek 1|6291NH||1ao|1ip|o

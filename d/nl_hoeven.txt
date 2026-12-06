@@ -1,0 +1,3 @@
+@nl_hoeven|51.4|4.4|nl|Hoeven
+B&B Op de Heul|mh||3|De Heul 51|4741RB||1bo|1h0|o
+Caravan-chaletpark De Haspel|ch|||Haspelstraat 19-24|4741SH||1d0|1ar|mo

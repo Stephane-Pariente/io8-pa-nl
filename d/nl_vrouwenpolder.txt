@@ -1,0 +1,16 @@
+@nl_vrouwenpolder|51.4|3.4|nl|Vrouwenpolder
+Fletcher Wellness-Hotel de Kamperduinen|h|4|78|Patrijzenlaan 1|4493RA||1gp|21k|o
+Duinhotel Breezand|h|||Zandbank 1|4354NR||1ev|1p4|o
+Duinoord|h|||Breezand 65|4354NL||1fp|1pf|o
+Hof Christina hoevehotel|h|||Liebertsweg 5|4354SH||1c0|1ox|o
+Appartement touristique (nom non renseigné)|ap||||||1df|1gw|mo
+Appartementen De Walvis|ap|||Fort den Haakweg 9|4354AE||1dd|1o2|mo
+Beachhouse|ch||||||1fz|1rj|mo
+Chalet (nom non renseigné)|ch||||||1fw|1qg|mo
+Chalet (nom non renseigné)|ch||||||1g2|1rt|mo
+Chalet (nom non renseigné)|ch||||||1fw|1r8|mo
+Chalet (nom non renseigné)|ch||||||17s|1l0|mo
+De Banjaard|ch||||||1hb|229|mo
+Dijkhofje - Vakantiewoning|ch|||Dorpsdijk 67A|4354NA||1cn|1pb|mo
+Hof Westdijk|ap||||||1dg|1gt|mo
+Landgoed Twistvliet|ch||||||1e0|1la|mo

@@ -1,0 +1,9 @@
+@nl_wassenaar|52.0|4.2|nl|Wassenaar
+Van der Valk Hotel Den Haag - Wassenaar|h|4|225|Zijdeweg 54|2245BZ||t9|18i|o
+De Braamhorst|mh|||Lange Kerkdam 100|2242BZ||12a|1l7|o
+De Raaphorst|mh|||Raaphorstlaan 18|2245BG||w0|1fu|o
+De Rode Beuk|mh|||Raaphorstlaan 23B|2245BH||wt|1ec|o
+Duinhostel Duinrell|ah||||||153|1fd|o
+Fletcher Hotel-Restaurant Duinoord|h|||De Wassenaarse Slag 26|2242PJ||18z|191|o
+Wisma Tamu and Asrama|mh||||||uj|1aa|o
+Hôtel (nom non renseigné)|h||||||t6|18n|mo

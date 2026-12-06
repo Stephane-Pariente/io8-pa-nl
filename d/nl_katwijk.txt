@@ -1,0 +1,28 @@
+@nl_katwijk|52.0|4.2|nl|Katwijk
+Bed & Breakfast aan Strand|mh||6|Boulevard 129|2225HC||1ju|1h4|o
+Zeezicht|mh||6||||1ld|1id|o
+'t Juttershuys|mh||||||1k2|1ha|o
+Aan de Katwijkse Kust|mh||||||1l9|1ic|o
+B&B In Bos aan Zee|mh||||||1jd|1n2|o
+B&B aan Zee|mh||||||1l6|1if|o
+Bed & Breakfast Mol|mh||||||1l9|1ih|o
+Bed and Breakfast Katwijk|mh||||||1kd|1hl|o
+De Watering|mh||||||1mb|1ih|o
+Hofje aan Zee|mh||||||1kq|1iz|o
+Holiday in Katwijk|mh||||||1kg|1ji|o
+Hotel Noordzee|h||||||1ku|1hz|o
+Hotel Steeds aan Zee|h|||Koningin Wilhelminastraat 14|2225BA||1l6|1ik|o
+Hotel Zee en Duin|h||||||1m3|1iy|o
+Hotel – Bed and Breakfast Seahorse|mh||||||1lu|1ir|o
+Hotel-Pension Van Beelen|mh||||||1l8|1ih|o
+In Den Blauwen Bock|h||||||1ks|1ih|o
+Kik en Bun|mh||||||1l9|1ig|o
+Nicolette Apartements|h|||Voorstraat 3A|2225EJ||1ks|1hy|o
+Pension van der Horst|mh||||||1kd|1hk|o
+Taateville|mh||||||1ks|1i7|o
+Tamalone|mh||||||1m0|1iz|o
+Vlakbijzee|mh||||||1lc|1jt|o
+Zomerhuis Heijstek|mh||||||1lu|1je|o
+Zomerhuis Schipper|mh||||||1jq|1i6|o
+Appartement touristique (nom non renseigné)|ap||||||1kr|1ht|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1je|1hi|mo

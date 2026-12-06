@@ -1,0 +1,6 @@
+@nl_noordlaren|53.0|6.5|nl|Noordlaren
+Bed and Breakfast Noordlaren|mh|||Lageweg 29a|9479TA||yh|1a5|o
+Natuurvriendenhuis De Hondsrug|ah|||Duinweg 6|9479TM||x3|165|o
+Pieks Noordlaren|mh|||Middenstraat 2|9479PL||xj|1ae|o
+Vrieling|mh||||||10p|14f|o
+De Waterjuffer|ch||1||||14i|1g0|mo

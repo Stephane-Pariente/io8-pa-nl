@@ -1,0 +1,5 @@
+@nl_geldrop|51.3|5.4|nl|Geldrop
+De Brabantse Boerin|h||||||tw|18s|o
+Hotel Buenos|h|4||Zwembadweg 15|5663PL||u5|15y|o
+Hotel de Gouden Leeuw|h|||Korte Kerkstraat 46|5664HH||xk|180|o
+Nijver|h|||Heuvel 1A|5664HJ||y6|18i|o

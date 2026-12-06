@@ -1,0 +1,8 @@
+@nl_denham|52.3|6.3|nl|Den Ham
+Herberg Swaen|h||4|Brink 17|7683BP||19l|1ia|o
+'t Hallerhoekje|mh|||Hallerhoek 7|||15e|1as|o
+De Beukenhaag|mh|||Slenke 11|||19v|17e|o
+De Regge-Vallei|mh|||Meersendijk 32|7683PD||17r|187|o
+Melody Ranch|mh|||Ruiterpad 4|7683RC||172|1r4|o
+Chalet (nom non renseigné)|ch||||||173|1rj|mo
+De Lourenshoeve|ch||||||16l|1qg|mo

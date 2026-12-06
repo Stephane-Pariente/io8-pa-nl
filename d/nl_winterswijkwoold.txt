@@ -1,0 +1,14 @@
+@nl_winterswijkwoold|51.8|6.5|nl|Winterswijk Woold
+Groepsaccomodatie Eelink|mh||16|Kreilweg 1|7108AK||zi|1gf|o
+Wooldse Hoeve|mh||7|Aarninkweg 1|7108CE||119|1vk|o
+Hoeve de West|mh||2||||19a|1b2|o
+De wijze Oehoe|mh||||||zk|22u|o
+Het Kippenhokje|mh||||||ze|1g8|o
+Landgoed Vriezenhuis|h|||Wooldseweg 119|7108AA||14z|1mi|o
+Roerdinkhof|mh||||||ud|1o0|o
+Roerdinkhof - Avondrood|mh||||||ue|1o4|o
+Roerdinkhof - Scholteboerderij|mh||||||uh|1o5|o
+Tuintje en zo|mh||||||13i|1gs|o
+Appartement touristique (nom non renseigné)|ap||||||151|1me|mo
+Vakantiehuis Braokerschoppe|ch||||||12s|1qd|mo
+Vakantiewoning De Steen|ap|||Wooldseweg 104|7108AB||xx|1gj|mo

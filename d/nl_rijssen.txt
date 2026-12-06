@@ -1,0 +1,8 @@
+@nl_rijssen|52.1|6.3|nl|Rijssen
+De Langenberg|ah|||Enterveenweg 10|7461PB||1ft|1wv|o
+Erve 'n Pier|mh|||Lichtenbergerweg 10|7462PT||1lo|19b|o
+Groepsaccomodatie De Schwarzwaldhoeve|mh|||Biesterij 2|7461PG||1gm|1wq|o
+Het Overveen|mh||||||1gp|1f6|o
+Sallandse Heuvelrug|h|||Burgemeester Knottenbeltlaan 77|7461PA||1gp|1qr|o
+Stadshotel Rijssen|h|||Schild 3|7461DD||1ls|1pn|o
+Hölte|ch||||||1jk|19p|mo

@@ -1,0 +1,4 @@
+@nl_holthees|51.4|5.8|nl|Holthees
+B&B Buitengoed Holthees|mh||3|Sleijbergweg 1|5824AL||1dw|1ko|o
+Hoeve de Knol|ah|||Koudenhoek 1|5824AH||1dg|1ip|o
+Landal De Vers|ch||||||19v|17r|mo

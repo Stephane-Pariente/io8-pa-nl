@@ -1,0 +1,5 @@
+@nl_eelderwolde|53.0|6.4|nl|Eelderwolde
+B&B Dinos|mh|||Groningerweg 43a|9766TK||1b3|16g|o
+Bed and Breakfast Groningen|mh||||||1kh|y6|o
+Bed and breakfast De Onlanden|mh|||Madijk 3|9766TZ||1gg|y3|o
+Van der Valk Groningen - Hoogkerk|h|||Borchsingel 53|9766PP||1it|wa|o

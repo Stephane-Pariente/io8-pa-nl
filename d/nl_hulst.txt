@@ -1,0 +1,4 @@
+@nl_hulst|51.1|3.9|nl|Hulst
+De Korenbeurs|h|||Grote Markt 10|4561EB||1dy|16k|o
+Hotel Hulst|h||||||1cy|15u|o
+l'Aubergerie|h||||||1cx|161|o

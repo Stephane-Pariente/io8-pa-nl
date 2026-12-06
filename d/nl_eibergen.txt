@@ -1,0 +1,5 @@
+@nl_eibergen|51.9|6.5|nl|Eibergen
+Herberg Achterhoek|mh|||Keerdijk 2b|7152BP||1fw|1bi|o
+Hotel De Kastanjefabriek|h|||Haaksbergseweg 16|7151AS||1lc|16f|o
+Erve Wisselink|ch|||Winterswijkseweg 22|7152CX||1bl|19t|mo
+Het Eibernest|ch||||||1c8|135|mo

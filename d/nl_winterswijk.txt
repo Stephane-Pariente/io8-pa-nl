@@ -1,0 +1,10 @@
+@nl_winterswijk|51.8|6.6|nl|Winterswijk
+Hotel Restaurant Mondriaan|h||20|Parallelweg 72|7102DH||19f|xh|o
+Boutique Hotel Villa Elise|h||10|Kloetenseweg 95|7101TX||1bc|12l|o
+B&B Morskershoeve|mh||2|Morskers Driehuisweg 2|7103AZ||1gl|ry|o
+Bijzonder gewoon|mh|||Bossesteeg 4|7101GE||1bl|xa|o
+Frekishof|h||||||1e7|tk|o
+Hotel / Bed&Breakfast Nieuw Beusink|h|||Nieuw Beusinkweg 20|7103DJ||1fo|w6|o
+Oldschool Hotel|h|||Zonnebrink 15|7101NA||1bi|yg|o
+Stad Munster|h|||Markt 11|7101DA||1bs|xb|o
+Luxe vakantiewoning|ch||||||1im|wi|mo

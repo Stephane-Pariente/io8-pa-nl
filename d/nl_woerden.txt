@@ -1,0 +1,8 @@
+@nl_woerden|51.9|4.7|nl|Woerden
+Best Western City Hotel Woerden|h||64|Utrechtsestraatweg 25|3445AL||1g6|1ho|o
+Posthoorn Lodge|mh|||Breeveld 7|3445BA||1iv|1o0|o
+Van Rossum Stadshotel|h|||Meulmansweg 33M|3441AT||1fr|1es|o
+Van der Valk Hotel|h|||Middellandse zee 4|3446CG||1cc|1lm|o
+Chalet (nom non renseigné)|ch||||||1ed|1ng|mo
+Chalet (nom non renseigné)|ch||||||1kz|1f2|mo
+Chalet (nom non renseigné)|ch||||||1i4|1f0|mo

@@ -1,0 +1,40 @@
+@nl_groningen|53.0|6.3|nl|Groningen
+The Market Hotel|h||123|Grote Markt 31|9712HS||1os|22m|o
+Flonk Hotel Groningen Zuid|h||121|Laan Corpus den Hoorn 300|9728JT||1fz|218|o
+Bastion Hotel Groningen|h|3|80|Bornholmstraat 99|9723AW||1kx|2et|o
+Flonk Hotel Groningen Centre|h|3|77|Radesingel 50|9711EK||1ny|24g|o
+Hotel Halbert|h||66|Oude Boteringestraat 43|9712GD||1p5|21b|o
+Hotel Prinsenhof|h||34|Martinikerkhof 23|9712JH||1pd|22p|o
+Hotel Corps de Garde|h|3|19|Oude Boteringestraat 74|9712GN||1pe|210|o
+CityLab|h||18|Suikerlaan 25|9743DA||1ml|1tn|o
+Rebel Rebel Hostel|ah||4|Suikerlaan 21|9743DA||1mo|1u0|o
+Bed & Office 050|mh|4|1|Dillenburglaan 1|9717CA||1pe|1y3|o
+Asgard Hotel|h|||Ganzevoortsingel 2-1|9711AL||1nf|20r|o
+B&B Molenstreek|mh|||Molenstreek 11|9738AC||1vg|228|o
+B&B Roses|mh||||||1qy|1k0|o
+Bed & Breakfast Hoendiep|mh|||Hoendiep 288|9744TA||1mz|1ga|o
+Bed & Breakfast Woldstee|mh|||Wolddijk 103a|9738AD||1xq|238|o
+Bed & Breakfast de Molenaarsdochter|mh|||Molenstreek 2|9738AC||1vh|22g|o
+Bud Gett Hostel|ah|||Rademarkt 3|9711CS||1ny|23e|o
+De Helleborus|mh|||Engelberterweg 96|9723EP||1ki|2qo|o
+Gelkingehof Apartments|mh|||Gelkingestraat 46|9711NE||1o9|22p|o
+Hotel De Doelen|h|||Grote Markt 36|9711LV||1on|22k|o
+Hotel Miss Blanche|h|||Hoge der A 4|9712AC||1oa|206|o
+Hotel Schimmelpenninck Huys|h|||Oosterstraat 53|9711NR||1o7|230|o
+Hotel Watertoren West|h|||Dr. C. Hofstede de Grootkade 48|9718KC||1os|1x8|o
+Hotelschip Mars|h||||||1od|203|o
+Jongerenhotel Simplon|ah|||Boterdiep 73-2|9712LL||1qi|21c|o
+Leonardo Hotel|h|||Laan van de Vrijheid 91|9728GA||1jn|1yq|o
+Leonardo Hotel Groningen City Center|h||||||1oa|23s|o
+Martini Hotel|h|||Gedempte Zuiderdiep 8|9711HG||1nx|23a|o
+Mercure Hotel Groningen Martiniplaza|h|||Expositielaan 7|9727KA||1k3|1yo|o
+NH Groningen|h||||||1p6|24p|o
+Oude Nadorst|mh|||Oude Adorperweg 4|9738TB||1xk|1xe|o
+PJ's Hostel & Kitchen|ah|||Oosterstraat 33|9711NP||1oc|22w|o
+Pension Tivoli|h|||Kleine Haddingestraat 9|9711KG||1nn|21z|o
+Pied à Terre Oostersingel|mh|||Oostersingel 162|9711XL||1pu|23f|o
+Stee in Stad|h|||Floresstraat 75|9715HR||1su|21i|o
+The Happy Traveler|mh|||Kleine Kromme Elleboog 5|9712BS||1or|20r|o
+The Social Hub|h|||Boterdiep 9|9712LH||1q3|21t|o
+Maison d'hôtes (nom non renseigné)|mh|||J.C. Kapteynlaan 6|9714CP||1r7|231|mo
+Yekka Het Pakhuis|ap|||Pottebakkersrijge 11|9718AE||1nz|1zz|mo

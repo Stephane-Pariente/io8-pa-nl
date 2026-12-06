@@ -1,0 +1,6 @@
+@nl_elburg|52.3|5.6|nl|Elburg
+B&B Rose Garden|mh|||Kamperweg 1|8081HN||15r|1tc|o
+Bed & Breakfast|mh||||||15b|1t4|o
+Hotel Elburg|h||||||157|1sm|o
+Rijsgaardhoeve|mh|||Oostendorperstraatweg 22B|8081RK||163|22x|o
+EuroParcs Resort Zuiderzee|ch||||||13r|1hu|mo

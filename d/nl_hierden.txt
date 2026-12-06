@@ -1,0 +1,7 @@
+@nl_hierden|52.2|5.5|nl|Hierden
+Bed & Breakfast "De Oude Weg"|mh|||Zuiderzeestraatweg 116C|3849AK||17o|1dr|o
+Essenburgh|h|||Zuiderzeestraatweg 199|3849AE||187|1j1|o
+Ymca|ah|||Hierderbeek 1|3849RZ||12v|1ku|o
+'t Bakhuys|ch||||||15d|1ij|mo
+De Molenbelt|ch||||||15c|1ig|mo
+Vuurkuil|ch||||||157|1ld|mo

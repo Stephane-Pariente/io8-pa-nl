@@ -1,0 +1,31 @@
+@nl_giethoorn|52.5|5.9|nl|Giethoorn
+B&B De Galleriet|mh||3|Binnenpad 66|8355BV||1pd|1gt|o
+B&B 't Wiede|mh||||||1q3|1gz|o
+B&B De Hofstee|mh||||||1on|1h3|o
+B&B Plompeblad|mh|||Binnenpad 46|8355BS||1py|1gr|o
+B&B and Boat rental Mol/Groenewegen|mh|||Binnenpad 28|8355BR||1qm|1gs|o
+De Kruumte|h|||Kerkweg 48a|8355BJ||1st|1gl|o
+Het Zwarte Schaap|ah|||Zuiderpad 19|8355CC||1mn|1ec|o
+Hoeve Duvenvoorde|mh|||Jan van Nassauweg 18|8355VA||21r|16n|o
+Hoeve Montigny|mh|||Kanaaldijk 5|8355VH||20x|1eb|o
+Hotel De Harmonie|h|||Beulakerweg 55|8355AB||1xx|1ei|o
+Hotel Giethoorn|h|||Petersteeg 2|||1nm|1e4|o
+Hotel de Pergola|h|||Ds. T.O. Hylkemaweg 7|8355CD||1pp|1e4|o
+Hotel-Restaurant d'Olde Smidse|h|||Beulakerweg 157|8355AG||1od|1dg|o
+Killen Giethoorn|h||||||1oe|1gr|o
+Logement Boer Klaas|mh|||Dwarsgracht 41|8355CW||1r3|117|o
+Logement Dwarsgracht|mh|||Dwarsgracht 21|8355CT||1q5|11s|o
+Samen Een|mh|||Bovenwijde 22R|8355BP||1oz|1k6|o
+Vakantiehuis Dwarsgracht|mh|||Dwarsgracht 33|8355CV||1qr|11g|o
+Villa Bontekoe|mh||||||1q7|1gr|o
+de dames van de Jonge|h||||||1xu|1e8|o
+Chaletpark Resort Venetië|ch||||||1ts|1h5|mo
+De Bolder|ch||||||1hs|1ha|mo
+Giethoorn-Appartment|ch|||Binnenpad 28|8355BR||1qm|1gq|mo
+Giethoornsomerhuis|ch||||||1vt|1f7|mo
+Het Kraggehuis|ch|||Bovenwijde 16R|8355BP||1p3|1j0|mo
+Het Kroondomein|ch||||||1qs|1hi|mo
+Pure Giethoorn|ch||||||1vp|1ew|mo
+Vakantiepark Giethoorn|ch|||Binnenpad 49|8355BR||1qj|1hh|mo
+Watersportcamping De Bliek|ch||||||1hw|1hq|mo
+Wieden Lodge|ch|||Binnenpad 28|8355BR||1ql|1gn|mo

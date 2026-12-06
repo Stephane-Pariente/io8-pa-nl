@@ -1,0 +1,4 @@
+@nl_brielle|51.7|4.0|nl|Brielle
+Bastion Hotel Brielle Europoort|h|3||Amer 1|3232HA||1j9|1bp|o
+Fletcher Hotel-Restaurant De Zalm|h|3||Voorstraat 6-8|3231BJ||1k8|19y|o
+Hotel Atlas|h|3||Nobelstraat 20|3231BC||1k0|19n|o

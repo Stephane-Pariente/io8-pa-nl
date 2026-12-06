@@ -1,0 +1,18 @@
+@nl_vierhouten|52.2|5.7|nl|Vierhouten
+Boomklever|mh||||||zl|x2|o
+De Pinksterbloem|mh||||||103|ya|o
+Fletcher|h|||Nunspeterweg 70|8076PD||11c|wq|o
+Hotel Pension Vierhouten|h|||Tongerenseweg 1|8076PV||10x|10g|o
+Hotel Restaurant de Vossenberg|h|||Elspeterbosweg 1|8076RA||10n|103|o
+Hotel de Foreesten|h|||Gortelseweg 8|8076PS||10p|10f|o
+Jaap vd Lindenhoeve|mh||||||zi|xd|o
+Klaproos|mh||||||105|y4|o
+Koekoek|mh||||||zs|x9|o
+Korenbloem|mh||||||104|y7|o
+Onderhil|mh||||||109|xg|o
+Rode Valkennest|mh||||||zo|xg|o
+de Vleugel|mh||||||105|y8|o
+Appartementen Bommels|ap|||Elspeterbosweg 5|8076RA||10l|zz|mo
+Chalet (nom non renseigné)|ch||||||zw|xp|mo
+De Driehoek|ch||||||105|11k|mo
+Zandhul|ch||||||zm|10m|mo

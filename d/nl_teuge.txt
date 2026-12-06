@@ -1,0 +1,4 @@
+@nl_teuge|52.1|5.9|nl|Teuge
+De Slaapfabriek|mh|||de Zanden 47|7395PA||12r|14p|o
+Griffioen Kamerverhuur|h|||de Zanden 7|7395PA||12o|14e|o
+Vliegtuigsuite|h|||de Zanden 61B|7395PA||138|16e|o

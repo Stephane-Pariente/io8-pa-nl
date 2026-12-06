@@ -1,0 +1,6 @@
+@nl_steenwijk|52.6|6.0|nl|Steenwijk
+Hotel-Restaurant Steenwijk|h|3|36|Woldmeentherand 15|8332JE||1j4|xd|o
+B&B De Stadssingel|mh||4|Kornputsingel 20|8331JT||1ft|vb|o
+De Meppelerweg|mh|||Meppelerweg 168|8331DB||1dp|15y|o
+De Oude Smidse|h|||Gasthuisstraat 36|8331JR||1fo|vx|o
+De Torenhof|mh||||||1f5|xd|o

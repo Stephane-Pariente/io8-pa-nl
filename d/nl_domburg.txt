@@ -1,0 +1,24 @@
+@nl_domburg|51.4|3.3|nl|Domburg
+Badhotel Domburg|h|||Domburgseweg 1A|4357BZ||19u|1je|o
+C.S.C. Wisse-Notschaele|mh|||Hopmande 1|4357HH||18a|1ig|o
+De Dombucht|mh|||Badstraat 11|4357AT||19w|1j3|o
+De Lijsterhof|mh|||Weststraat 11A|4357BL||195|1ia|o
+Hoog Duin|h||||||1a1|1kc|o
+Hotel Bommeljé|h|||Herenstraat 24|4357AL||19d|1hu|o
+Hotel Bosch en Zee|h|||Nehalenniaweg 8|4357AW||1a2|1j9|o
+Hotel De Burg|h|||Ooststraat 5|4357BE||19j|1ix|o
+Hotel Duinlust|h|2||Badhuisweg 28|4357AV||19z|1j0|o
+Hotel Kijkduin|h|||Brouwerijweg 24|4357CE||18p|1im|o
+Hotel Noordzee|h|||Badstraat 4|4357AT||1a1|1j2|o
+Hotel Ter Duyn|h|||P.J. Eloutstraat 1|4357AH||19y|1ic|o
+Hotel Wilhelmina|h|||Noordstraat 22|4357AP||19v|1ig|o
+Hotel in den Brouwery|h|||Brouwerijweg 6|4357CE||18t|1il|o
+Pension de Zeeschelp|mh|||Noordstraat 35|4357AN||19w|1id|o
+Strandhotel Duinheuvel|h|||Badhuisweg 2|4357AV||19y|1if|o
+Vierwegen|h|||'t Groentje 10|4357BC||19k|1j8|o
+Villa Hoogduin|h|||Burgemeester van Teylingenpark 8|4357AX||1a1|1kc|o
+Buitenhof Domburg|ch||||||17a|1gr|mo
+Huis ten Duyne|ch|||Hogehilweg 5A|4357AC||19a|1hl|mo
+Schoolzicht|ch||||||147|1j3|mo
+Slaapzand|ch||||||16o|1am|mo
+Stranddroom|ch||||||16h|1a7|mo

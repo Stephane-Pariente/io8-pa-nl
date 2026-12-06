@@ -1,0 +1,8 @@
+@nl_rheden|51.9|5.9|nl|Rheden
+Sandton Hotel De Roskam|h||59|Arnhemsestraatweg 62|6991JG||ti|u9|o
+B&B Het Laakhuis|mh||3|Laakweg 12b|6991HK||ta|12u|o
+B&B De Buitenkamer|mh|||Arnhemsestraatweg 18a|6991AM||vi|12f|o
+B&B Freydag|mh|||Schoolweg 2a|6991EB||tc|11a|o
+Mon rêve|mh|||Arnhemsestraatweg 197|6991AL||u3|xy|o
+Z2|ch||||||ur|16g|mo
+Z3|ch||||||uq|16e|mo

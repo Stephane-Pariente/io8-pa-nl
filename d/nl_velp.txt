@@ -1,0 +1,8 @@
+@nl_velp|51.6|5.6|nl|Velp
+Boutique Hotel Beekhuizen|mh|||Beekhuizenseweg 70|6881AM||37i|306|o
+Flexrooms|h|||President Kennedylaan 102|6883AX||2yv|2wv|o
+Motel Koolen|mo|||Tolschestraat 1|5363TB||14i|w8|o
+Buitenplaats Beekhuizen|ch|||Bovenallee 1|6881AJ||37s|2ze|mo
+Chalet (nom non renseigné)|ch||||||37k|2z1|mo
+Chalet (nom non renseigné)|ch||||||37x|2z9|mo
+Chalet (nom non renseigné)|ch||||||384|2zz|mo

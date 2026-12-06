@@ -1,0 +1,7 @@
+@nl_enkhuizen|52.6|5.1|nl|Enkhuizen
+Bed ANd Breakfast Enkhuizen|mh|||Westerstraat 157|1601AE||sk|1fb|o
+Die Port van Cleve|h|||Dijk 74|1601GK||se|1gy|o
+Het Wapen van Enkhuizen|h||||||su|1i5|o
+Hotel De Koepoort|h|||Westerstraat 294|1601AS||sa|1da|o
+SuyderSee Hotel|h|||Koltermanstraat 7|1601AN||st|1fl|o
+Enkhuizer Strand|ch||||||xc|1fp|mo

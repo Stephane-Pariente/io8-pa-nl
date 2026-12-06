@@ -1,0 +1,7 @@
+@nl_scherpenzeel|51.9|5.3|nl|Scherpenzeel
+Aan het Voetpad|mh|||Voetpad 71|8483JR||770|4gp|o
+Het Hooge Huys|mh|||Dorpsstraat 170|3925KG||1dt|1gx|o
+Hotel De Witte Holevoet|h||||||1do|1ec|o
+groepsaccommodatie De Landerij|mh|||Grindweg 155|8483JM||768|4fs|o
+Chalet (nom non renseigné)|ch|||Breeschoten 3|3925ME||1hc|1o7|mo
+Landgoed Ruwinkel|ch|||Ruwinkelseweg 11|3925MC||1f4|1nc|mo

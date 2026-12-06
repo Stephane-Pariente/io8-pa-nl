@@ -1,0 +1,20 @@
+@nl_harlingen|53.0|5.3|nl|Harlingen
+Bed and Breakfast De Ruimte|mh||3|Grensweg 4|8861KH||1bv|12a|o
+'t Heerenlogement|h|||Franekereind 23|8861AA||1cg|y9|o
+Almenum|h|||Kruisstraat 8-14|8861EB||1c8|xt|o
+Art Hotel Harlingen|h|||Voorstraat 18|8861BK||1ck|wj|o
+B&B Harlingen Staete|mh||||||17j|11h|o
+B&B Thús by de See|mh|||De Wulp 8|8862LM||186|11c|o
+De Zeehoeve|h||||||195|wl|o
+Harbour Hub Hotel|h|||Noorderhaven 71|8861AL||1cx|ws|o
+Homestay Harlingen|mh|||Bildtstraat 13|8861SN||1d3|wy|o
+Slapen in een Trechter|h|||Nieuwe Willemskade 4A|8862RZ||1bx|ut|o
+Zeezicht|h|||Zuiderhaven 1|8861CJ||1cq|vn|o
+Ahoy|ap|||Dalpad 9D|8861XG||1c8|v2|mo
+Havenkraan Harlingen|ap|||Dokkade 5|8862NZ||1cg|uk|mo
+Lodge 1|ch||||||18z|wn|mo
+Lodge 2|ch||||||18z|wm|mo
+Lodge 3|ch||||||18z|wk|mo
+Lodge 4|ch||||||18z|wj|mo
+Vuurtoren van Harlingen|ap|||Havenweg 1|8861XH||1ca|v2|mo
+Wachter|ap|||Dalpad 9A|8861XG||1c9|v3|mo

@@ -1,0 +1,7 @@
+@nl_uden|51.5|5.4|nl|Uden
+Arrows|h|||St. Janstraat 14|5401BB||17p|1lh|o
+Fletcher Hotel-Restaurant Teugel Uden-Veghel|h|||Bedafseweg 22A|5406TM||196|1cz|o
+Hostel Kersenhof|ah|||Asseldonkweg 20|5406PE||17o|1je|o
+Hotel Brasserie Verhoeven|h|||Markt 20|5401GP||17o|1o5|o
+Zorghotel Udens Duyn|h|||Annaboulevard 6|5406PZ||1ci|1lt|o
+Sandberghe|ch|||Schansweg 3A|5406TP||1ah|1d1|mo

@@ -1,0 +1,11 @@
+@nl_diepenheim|52.0|6.4|nl|Diepenheim
+'t Holt|h|||Hengevelderweg 1a|7478PE||1i8|1hd|o
+B&B 't Morshuis|mh|||Kleidijk 4|7478PD||1ks|1g2|o
+B&B DiepenHuus|mh|||Haaksbergerstraat 4|7478AW||1ja|16z|o
+B&B Reggedal|mh||||||1jn|15y|o
+Boerenbed 't Morshuis|mh|||Kleidijk 3|7478PD||1kj|1h0|o
+De Koningsknecht|mh||||||1jp|15i|o
+Twentse Barones|mh|||Goorseweg 49b|7478BC||1kc|18m|o
+De Mölnhöfte|ch|||Nijhofweg 5|7478PX||1gz|1c5|mo
+Erve Niehof|ap|||Nijhofweg 1|7478PX||1i5|1cm|mo
+Hôtel (nom non renseigné)|h|||Deldensestraat 11|7478PG||1ct|1nk|mo

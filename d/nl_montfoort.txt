@@ -1,0 +1,3 @@
+@nl_montfoort|51.9|4.8|nl|Montfoort
+Bakhuis Het Oude Klooster|mh||6|Achthoven-Oost 3|3417PC||17k|1iv|o
+Hotel Montfoort|h|||Hoogstraat 29|3417HA||14f|157|o

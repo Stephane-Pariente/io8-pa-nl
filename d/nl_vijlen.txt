@@ -1,0 +1,13 @@
+@nl_vijlen|50.6|5.8|nl|Vijlen
+Hills33|h||15|Vijlenberg 33|6294AR||1fa|19u|o
+Hoeve ten Bosch|ah||5|Cottessen 12a|6294NE||19x|13b|o
+Op de Hopschet|ah|||Hopschet 6|6294BL||1fu|19p|o
+Vijlerhof|h|||Hilleshagerweg 2|6294AP||1h5|190|o
+Huize ten Bosch|ap||4|Cottessen 12|6294NE||19z|13c|mo
+'t Klungelke|ap||||||18r|14d|mo
+De Belemniet|ap||||||18q|14e|mo
+De Keukelaer|ap||||||18q|14f|mo
+De Lierelei|ap||||||18q|14e|mo
+Summio Vakantiepark Reevallis|ch||||||1g4|1b0|mo
+Vakantiehuis De Hazelmuis|ch|||Cottessen 14b|6294NE||1a9|131|mo
+Vakantiehuis Heuvelland|ch|||Cottessen 14|6294NE||1aa|131|mo

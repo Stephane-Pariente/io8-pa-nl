@@ -1,0 +1,35 @@
+@nl_nijmegen|51.7|5.7|nl|Nijmegen
+Bastion Hotel Nijmegen|h|4|85|Neerbosscheweg 614|6544LL||10b|xm|o
+Hotel Courage|h||27|Waalkade 108|6511XR||15a|1b9|o
+De Bronzen Koets|h||20|Lange Hezelstraat 55|6511CC||154|18a|o
+Hotel de Gulden Waagen|h||20|Lange Hezelstraat 75A|6511CD||155|181|o
+Opoe Sientje|mh||5|Lindenberghaven 1C|6511XT||15g|1bo|o
+Apollo|h||||||13r|18i|o
+Atelier|h|||van der Brugghenstraat 14|6511SL||143|1b2|o
+B&B De Goffert|mh||||||10a|14r|o
+B&B De Kwakkenberg|mh|||Eleonoraweg 2A|6523MZ||z7|1hr|o
+B&B Heyendaal|mh||||||116|1b6|o
+B&B Le Rêve|mh|||Voorstadslaan 14|6541SR||154|159|o
+B&B Pollux|mh|||Biezenstraat 7|6541ZN||155|157|o
+B&B Wilhelmina|mh||||||130|19j|o
+B+B de Vlietberg|mh||||||18d|1g1|o
+Barbarossa Hostel|ah|||Sint Anthoniusplaats 14|6511TR||152|1aj|o
+Bed & Breakfast Pluweel|mh||||||13c|16x|o
+De Hemel Hotel Suites|h||||||15c|19m|o
+Guest House Vertoef|h|||Nassausingel 3|6511EV||13v|17r|o
+Guesthouse Deliciousstay|mh||||||11f|1ad|o
+Het Blauwe Uur|mh||||||12y|18w|o
+Holt|h|||Houtstraat 75|6511JM||150|18s|o
+Hotel Credible|h|||Hertogstraat 1|6511RV||14n|1b1|o
+Hotel de Prince|mh|||Lange Hezelstraat 44|6511CK||155|18d|o
+Manna|h||||||13j|197|o
+Mercure|h|||van Diemerbroeckstraat 2|6512BA||13g|16h|o
+Nimma|h|||Weurtseweg 478|6541BE||16v|122|o
+Ooyzicht B+B|mh|||Ubbergseweg 76|6522KK||14q|1cv|o
+Oranjestaete|h|||Oranjesingel 66|6511NZ||13s|1ae|o
+Pauw|h|||Grote Markt 38|6511KB||14z|19q|o
+Scandic Sanadome Nijmegen|h||||||xf|10o|o
+Stadsoase|mh||||||10n|1e7|o
+The Rebyl|h|||Vierdaagseplein 1|6524AG||13a|1an|o
+de Smedery|mh|||Ooysedijk 11|6522KT||14y|1d2|o
+Autour de l'Eglise|ap||||||ya|16d|mo

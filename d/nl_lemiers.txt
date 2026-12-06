@@ -1,0 +1,6 @@
+@nl_lemiers|50.6|5.8|nl|Lemiers
+Drielanden|h||30|Mamelis 6|6295NB||1hk|1e5|o
+Tante Toos|mh||2|Mamelis 29|6295NA||1iz|1ca|o
+B&B Einrade|mh|||Holset 51|6295ND||1c9|1dg|o
+Holset 70|mh|||Holset 70|||1cj|1fu|o
+Oud Holset|mh|||Holset 54|||1cl|1g2|o

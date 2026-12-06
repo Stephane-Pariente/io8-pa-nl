@@ -1,0 +1,3 @@
+@nl_midwolda|53.0|6.9|nl|Midwolda
+Hoeve Witteborg|mh||3|Hoofdweg 156|9681AL||1hs|u0|o
+Boerderij Hermans Dijkstra|mh||||||1ig|st|o

@@ -1,0 +1,4 @@
+@nl_uithuizen|53.3|6.4|nl|Uithuizen
+Hotel Het Gemeentehuis|h||18|Hoofdstraat-Oost 16|9981AH||tq|24f|o
+Hotel Eckhardt|h|||Kaakstraat 1|9981BG||tv|24c|o
+Chalet (nom non renseigné)|ch||||||10o|1ff|mo

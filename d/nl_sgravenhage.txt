@@ -1,0 +1,102 @@
+@nl_sgravenhage|51.9|4.1|nl|'s-Gravenhage
+The Hague Marriott Hotel|h|4|306|Johan de Wittlaan 30|2517JR||1gt|1eq|o
+Inntel Hotels Den Haag Marina Beach|h||226|Strandweg 1|2586JK||1jg|18y|o
+Townhouse Hotel Den Haag|h||88|Bleijenburg 1|2511VC||1ec|1oa|o
+Ramada|h||63|Zwolsestraat 17|2587TX||1nf|1fk|o
+De Pier Suites|h||5|Strandweg 154A|2586JW||1og|1dz|o
+La Paulowna Boutique Hotel|h||5|Anna Paulownaplein 3A|2518BK||1fb|1jd|o
+Bella Vita Hotel|h||4|Herengracht 54|2511EJ||1ec|1p1|o
+'t Goude Hooft|h|||Dagelijkse Groenmarkt 13|2513AL||1di|1m1|o
+ARQ Paleis Hotel|h|4||Molenstraat 26|2513BL||1dy|1lc|o
+Aquarius Hotel-Restaurant B.V.|h|||Zeekant 110|2586JJ||1o8|1fy|o
+B-aparthotel Kennedy|h||||||1g9|1ex|o
+Babylon Hotel Den Haag|h|||Bezuidenhoutseweg 53|2594AC||1ep|1q9|o
+Badhotel Scheveningen|h||||||1ly|1da|o
+Best Western Hotel Den Haag|h|||Groot Hertoginnelaan 44|2517EH||1ff|1fl|o
+Bilderberg Europa Hotel|h||||||1nl|1fp|o
+BizStay Walden|h||||||1ef|1ge|o
+Boulevard Hotel|h|||Seinpostduin 1|2586EA||1m0|1cn|o
+Carlton Ambassador|h|||Sophialaan 2|2514JP||1fl|1kd|o
+Carlton Beach Hotel|h||||||1ob|1g8|o
+Chez Rose|h||||||1fj|1j8|o
+City Hotel Scheveningen|h||||||1mb|1eb|o
+CityStay The Hague|ah|||Hoge Zand 17|2512EK||1c6|1lo|o
+Corona|h|||Buitenhof 39|2513AH||1dr|1md|o
+Court Garden Hotel|h|||Laan van Meerdervoort 96|2517AR||1f2|1hf|o
+De Lola podshotel|h|||Haagsche Bluf 41|2511CN||1d4|1m8|o
+De Salon van Fagel|h|||Noordeinde 140C|2514GP||1eo|1l3|o
+Empire Hotel|h|||Keizerstraat 27A|2584BA||1lf|1bw|o
+Excelsior|h||||||1hk|1d0|o
+First City Hotel|h|||Spui 275-277|2511BR||1cp|1ou|o
+Fletcher Hotel-Restaurant Scheveningen|h|||Gevers Deynootweg 95|2586HH||1mt|1en|o
+Fletcher Stadshotel Den Haag|h|||Laan van Meerdervoort 108|2517AS||1ew|1h3|o
+Gevers hotel|h|||Gevers Deynootweg 1302|2586HP||1o3|1g2|o
+Haagsche Suites|h||||||1ed|1fs|o
+Hilton The Hague|h|||Zeestraat 35|2518AA||1f7|1km|o
+Holiday Inn Express The Hague - Parliament|h|3|||||1e9|1o3|o
+Hostel The Hague|ah|||Lutherse Burgwal 5|2512CB||1co|1m7|o
+Hotel 't Sonnehuys|h|||Renbaanstraat 2|2586GB||1mc|1ef|o
+Hotel 't Witte Huys|h|||Bosschestraat 2|2587HE||1mq|1fl|o
+Hotel Andante|h|||Seinpostduin 24|2586EG||1m5|1d3|o
+Hotel Astoria|h|||Stationsweg 139|2515BM||1bh|1pd|o
+Hotel Bella Vista|h|||Gevers Deynootweg 1|2586BB||1lw|1d7|o
+Hotel Corel|h|||Badhuisstraat 54|||1md|1g8|o
+Hotel De Plesman|h|||Plesmanweg 607|2597JG||1jb|1k9|o
+Hotel De Stern|h|||Gevers Deynootweg 68|2586BN||1md|1do|o
+Hotel Duinzicht|h|||Alkmaarsestraat 6A|2587RN||1ny|1g9|o
+Hotel Hague Center|h|||Wagenstraat 127|2512AT||1ck|1nl|o
+Hotel Indigo The Hague - Palace Noordeinde|h|||Noordeinde 33|2514GC||1e8|1lo|o
+Hotel Mimosa|h||||||1m8|1eh|o
+Hotel Sebel|h|||Prins Hendrikplein 20|2518JC||1ek|1i5|o
+Hotel des Indes|h|||Lange Voorhout 56|2514EG||1f2|1na|o
+Hotelstudio's “Archipel“|mh||||||1gl|1mc|o
+Ibis|h|3||Jan Hendrikstraat 10|2512GL||1d0|1lh|o
+Ibis|h|||Gevers Deynootweg 63|2586BJ||1mn|1ed|o
+Ibis Styles|h|||Kerkplein 3|2513AZ||1dg|1lo|o
+Jorplace Beach Hostel|ah|||Keizerstraat 296|2584BN||1ks|1cv|o
+Kurhaus|h||||||1n8|1eg|o
+LVM Stays|mh||||||1fl|1iz|o
+Leonardo Royal Hotel Den Haag Promenade|h|||Van Stolkweg 1|2585JL||1ip|1g0|o
+Mixx Inn|h|||Vijverzicht 101|2543AV||13k|19p|o
+Moxy|h|||Wijnhaven 6|2511GA||1dp|1ox|o
+Mövenpick|h||||||1eo|1lq|o
+NH Atlantic Den Haag|h||||||1b7|xz|o
+NH Den Haag|h|||Prinses Margrietplantsoen 100|2595BR||1dp|1ts|o
+Novotel Den Haag City Centre|h|||Hofweg 5|2511AA||1dj|1mx|o
+Novotel Den Haag World Forum|h|||Johan de Wittlaan 42|2517JR||1hm|1ey|o
+Ocean House Scheveningen|h|||Keizerstraat 71C|||1l8|1ca|o
+PLAZA Premium Den Haag City Center|h|||Grote Marktstraat 36-40|2511BJ||1d4|1mx|o
+Parkhotel Den Haag|h|4|||||1dw|1l1|o
+Pension Mikkers|mh||||||1fb|1j3|o
+Pink Flamingo Hostel|ah|||Boterstraat 1|2511BK||1cv|1lv|o
+Pistache|h|||Scheveningseweg 1|2517KS||1g0|1jn|o
+Residence Inn The Hague|h|||Wijnhaven 24|2511GA||1dr|1oy|o
+Residenz stadslogement|h|||Sweelinckplein 35|2517GN||1ex|1es|o
+Riva Hotel|h|||Brasserskade 221|2497NX||ze|20m|o
+Skotel|h||||||1n7|1ha|o
+SkySuites|h||||||1bp|1q9|o
+Stadsvilla Mozaic Den Haag|h|||Laan Copes van Cattenburch 38|2585GB||1h3|1kz|o
+Staybridge Suites The Hague - Parliament|h|4||Lange Vijverberg 11|2513AC||1eb|1mv|o
+Stayokay Den Haag (The Hague)|ah|||Scheepmakersstraat 27|2515VA||1by|1ql|o
+Strandhotel Scheveningen|h|||Zeekant 111|2586JJ||1oa|1g0|o
+TRIBE Hotel|h|4||Spui 180|2511BW||1d0|1oi|o
+Teleport Hotel|h|||Binckhorstlaan 131|2516BA||1aq|1ty|o
+The Ald|h|||Fluwelen Burgwal 42|2511CJ||1dx|1oq|o
+The Collector|h|||Haagsche Bluf 52|2511CP||1d7|1m7|o
+The Golden Stork|ah|||Bierkade 22|2512AB||1cm|1ov|o
+The Social Hub|h|||Hoefkade 9|2526BN||1bl|1p3|o
+Will & Tate City Stay|ah|||Prinsegracht 51|2512EX||1cd|1ku|o
+bent|mh||||||1dd|1f7|o
+easy Hotel den Haag City Centre|h|||Parkstraat 31|2514JD||1eq|1m0|o
+easyHotel Den Haag Scheveningen Beach|h|||Gevers Deynootweg 130|2586HM||1mv|1ef|o
+guest_house|mh||||||1hy|1a8|o
+the velvet lodge|h||||||1ds|1os|o
+voco The Hague|h|||Kneuterdijk 8|2514EN||1e7|1m1|o
+cove|ap||121|Grote Marktstraat 46|2511BJ||1d6|1n8|mo
+Central Studios|ap|||Lekstraat 85|2515XB||1dj|1qt|mo
+Hendrik Lofts|ap||||||1ei|1hz|mo
+Hôtel (nom non renseigné)|h|||Badhuisstraat 35|2584HD||1l2|1ds|mo
+Novallure Nassau Residence|ap|||Nassaulaan 2514|||1fp|1lz|mo
+Scheveningen Holiday Resorts|ch||||||1ik|19v|mo
+Stayci|ap||||||1ek|1ou|mo
+The Hague Shortstay|ap|||Scheepmakersstraat 8|2515VC||1c0|1qm|mo

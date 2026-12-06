@@ -1,0 +1,5 @@
+@nl_marknesse|52.5|5.7|nl|Marknesse
+Fletcher Hotel-Restaurant Marknesse|h||112|Voorsterweg 28|8316PT||1d3|1oy|o
+De Buitenhof|mh|||Sloefweg 27|8316PK||1g8|140|o
+Chalet (nom non renseigné)|ch||||||1cs|1gt|mo
+Groepsaccommodatie SuyderZee|ch|||Uiterdijkenweg 58|8316RS||1s3|1t1|mo

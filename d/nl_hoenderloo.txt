@@ -1,0 +1,7 @@
+@nl_hoenderloo|52.0|5.7|nl|Hoenderloo
+De Boer'nkinkel|h|||Middenweg 7|7351BA||xa|1cl|o
+Fletcher Hotel Victoria|h|||Woeste Hoefweg 80|7351TP||td|1w8|o
+De Zwarte Berg|ch||||||wf|19p|mo
+Krimdal|ch||||||x5|1rm|mo
+Landal Miggelenberg|ch|||Miggelenbergweg 65|7351BP||10a|1it|mo
+Park Heideheuvel|ch||||||yt|1jy|mo

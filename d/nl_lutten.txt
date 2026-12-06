@@ -1,0 +1,10 @@
+@nl_lutten|52.5|6.4|nl|Lutten
+B&B Watertoren Lutten|h|||Dedemsvaartseweg-Noord 64A|7775AJ||uc|145|o
+Colorado City|mh||||||z3|19s|o
+Cowboy Cottage|mh||||||yh|1al|o
+Hacienda|mh||||||y8|1a7|o
+Nevada|mh||||||y9|19p|o
+Yellowstone|mh||||||xu|1aa|o
+Het Theehuis|ch||||||12w|144|mo
+Raccoon Village|ch||||||xr|1bz|mo
+Wigwams|ch||||||x7|1be|mo

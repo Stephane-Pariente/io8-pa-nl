@@ -1,0 +1,90 @@
+@nl_rotterdam|51.7|4.3|nl|Rotterdam
+Hilton Rotterdam|h|5|254|Weena 10|3012CM||1q3|1d9|o
+Marriott|h||205|Weena 686|3012CN||1pt|1bn|o
+bilderberg Parkhotel|h||189|Westersingel 70|3015LB||1nx|1c7|o
+Ibis Rotterdam City Centre|h|3|139|Wijnhaven 12|3011WP||1od|1gd|o
+Motto by Hilton Rotterdam City Centre|h||108|Botersloot 125|3011HE||1pv|1fu|o
+Bastion Hotel Rotterdam Alexander|h|4|105|Hoofdweg 40|3067GH||1wb|1tc|o
+The Social Hub|h|3|94|Willem Ruyslaan 225|3063ER||1ph|1l2|o
+Maurits Apartments & Suites|h||21|Mauritsweg 49|3012JW||1oj|1c1|o
+ROOM Hostel Rotterdam|ah||19|Van Vollenhovenstraat 62|3016BK||1m6|1do|o
+Hotel Bazar|h||17|Witte de Withstraat 16|3012BP||1o0|1dq|o
+Bed, Bites & Business hotel Rotterdam|h||7|Nico Koomanskade 94|3072LM||1k4|1gb|o
+171. Urban Design Hotel|h|||Nieuwe Binnenweg 171|3014GL||1nh|19q|o
+A small hotel|h|||Witte de Withstraat 94C|3012BT||1nq|1cr|o
+Amrâth Airport Hotel Rotterdam|h|||Vliegveldweg 59|3043NT||1wj|yu|o
+Ani & Haakien|ah|||Coolsestraat 47|3014LC||1pj|19z|o
+Art Hotel Rotterdam|h|||Mijnsherenlaan 9|3081GA||1il|1hs|o
+Bastion Hotel Rotterdam Zuid|h|3||Driemanssteeweg 5|3084CA||1ax|16c|o
+Breitner Hotel|h|3||Breitnerstraat 23|3015XA||1nx|1b1|o
+Campanile Rotterdam Oost|h|||Koningslaan 2|3067TG||1wq|1vu|o
+CityHub Rotterdam|h|||Witte de Withstraat 87|3012BN||1nt|1cr|o
+Cruise Hotel|h|||3e Katendrechtsehoofd 25|3072AM||1iw|1cd|o
+DoubleTree|h|||Leuvehaven 80|3011EA||1n6|1eq|o
+Emma Next|h|||Eendrachtsplein 12|3012LA||1o9|1cb|o
+F Building|ah|||Burgemeester Oudlaan|3062PA||1op|1ri|o
+Fletcher Boutique Hotel Slaak|h|||Slaak 34|3061CS||1qb|1jb|o
+Floats|h|||Wijnhaven 20A|3011WR||1oe|1g0|o
+Floris|h||||||1p2|17y|o
+Grand Hotel Central|h|||Kruiskade 12|3012EH||1px|1d4|o
+H3 hotel|h|||Witte de Withstraat 30|3012BP||1ny|1dj|o
+Haven Hotel Rotterdam|h|||Leuvehaven 77|3011EA||1n9|1eo|o
+Holiday Inn Express|h||||||1qd|1cs|o
+Home|h||||||1nw|1dd|o
+Hotel Baan|h|||Rochussenstraat 345|||1m5|16l|o
+Hotel Benelux|h|||Beijerlandselaan 47A|3074EB||1j0|1mh|o
+Hotel Bienvenue|h|2||Spoorsingel 24B|3033GL||1rh|1ak|o
+Hotel Emma|h|||Nieuwe Binnenweg 6|3015BA||1o7|1bv|o
+Hotel Light|h|||'s-Gravendijkwal 102|3014EJ||1nt|19f|o
+Hotel New York|h|||Koninginnenhoofd 1|3072AD||1kp|1f9|o
+Hotel Not Hotel|h|||Schaatsbaan 83|3013AR||1q0|19v|o
+Hotel Orion|h|||Zwaerdecroonstraat 40|3021WV||1n2|18x|o
+Hotel Port|h|||Pieter de Hoochweg 115|3024BG||1lk|185|o
+Hotel Santa Maria|h|||Scheepstimmermanslaan 13|3016AC||1mk|1db|o
+Hotel van Walsum|h|||Mathenesserlaan 199|3014HC||1nr|19n|o
+Hotel âme|h|||Eendrachtsweg 19|3012LB||1nz|1ci|o
+Ibis Budget|h|||Rotterdam Airportplein 70|3045AP||1wm|11h|o
+Ibis Styles Rotterdam Ahoy|h|||Jacob Kleiboerweg 80|3084BG||1f2|1h8|o
+Kat Inn Katten Hotel|h|||Tinstraat 25|3067GP||1x2|1w8|o
+King Kong Hostel|ah|||Witte de Withstraat 74|3012BS||1nt|1d1|o
+Le Marin|h||||||1pk|18d|o
+Le Petit Marin|h||||||1p1|17w|o
+Leonardo Hotel Rotterdam Savoy|h|||Hoogstraat 81|3011PJ||1ps|1h9|o
+Man Met Bril Koffie Hotel|h|||Linker Rottekade 12|3034NT||1tb|1gw|o
+Milano|h|||'s-Gravendijkwal 7|3021EA||1op|198|o
+Motel One Rotterdam|h||||||1pd|1f8|o
+NH Atlanta Rotterdam|h|||Aert van Nesstraat 4|3012CA||1pe|1dp|o
+New Ocean Paradise|h|||Parkhaven 21|3016GM||1kk|1a9|o
+Nhow|h|||Wilhelminakade 137|3072AP||1lf|1gf|o
+Novotel Rotterdam Brainpark|h|4|||||1nr|1rs|o
+Pension Barendregt|mh|||Avenue Concordia 70|3062LL||1pv|1n9|o
+Pension Charlois|mh|||Zuidhoek 286B|3082PV||1fw|18s|o
+Postillion|h|||Meent 110|3011JS||1pj|1ea|o
+Recharge Hostel|ah||||||1ny|1dc|o
+Room Mate Bruno|h|||Wilhelminakade 52|3072AR||1lb|1gc|o
+Rooms on Water|h|||Wolfshoek 3|3011TK||1oc|1ey|o
+Rose|h||||||1m8|1dm|o
+STC Safeport|h|||Willemskade 13|3016DK||1m6|1em|o
+Skyline|h||||||1o3|19b|o
+Sparks Hostel|ah|||Westersingel 3|3014GM||1pb|1bk|o
+Stayokay Rotterdam|ah|||Overblaak 85-87|3011MH||1p5|1gy|o
+Suitehotel Pincoffs|h||||||1mk|1iq|o
+Supernova Hotel|h|||'s-Gravendijkwal 68|3014EG||1o5|19b|o
+Teleport hotel|h|||Schiekade 730|3032AL||1rh|1cc|o
+The Bellhop|h|||Witte de Withstraat 77|3012BN||1nu|1cw|o
+The Hyve|h|||Rijstuin 176|3011MA||1pa|1gk|o
+The James|h||||||1pf|1dg|o
+The Middelland Hotel|h|||Mathenesserlaan 314|||1nf|17v|o
+The Usual|h||||||1ob|1dr|o
+Thon Hotel|h|||Willemsplein 1|3016DN||1m8|1eo|o
+Thuis bij Schell|ah|||Oude Binnenweg 148B|3012JH||1oc|1cc|o
+Van der Valk Hotel Rotterdam-Blijdorp|h||||||1r2|13d|o
+Wings|h|||Rotterdam Airportplein 55|3045AP||1wv|11h|o
+a&o Rotterdam City|ah|||Schiekade 658|3032AK||1rj|1ca|o
+citizenM Rotterdam|h|||Gelderseplein 50|3011WZ||1ox|1gw|o
+d'Ouwe Moer|h|||Admiraliteitskade 87|3063EG||1ps|1jd|o
+easyHotel Rotterdam City Centre|h|2||Westblaak 67|3012KE||1od|1d5|o
+Auberge de jeunesse (nom non renseigné)|ah||||||1d2|1aq|mo
+Hôtel (nom non renseigné)|h||||||1kb|15n|mo
+Persian King|ap|||Pupillenstraat 110A-02|3023VZ||1ml|15y|mo
+Wikkelboat|ap|||Wijnhaven 2|||1oi|1go|mo

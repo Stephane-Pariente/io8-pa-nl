@@ -1,0 +1,18 @@
+@nl_deventer|52.1|6.0|nl|Deventer
+finch|h|4|24|Keizerstraat 20|7411HH||16z|18n|o
+Hotel Royal|h||20|Brink 94|7411BZ||16h|18f|o
+De Leeuw|h||9|Nieuwstraat 25|7411LG||16s|16z|o
+Hostel Deventer|ah||7|Nieuwe Markt 3|||168|16o|o
+Deventer Bed & Breakfast|mh||4||||17h|177|o
+B&B De Ankerplaats|mh|||Ankersteeg 14|7411LS||16u|16i|o
+Bed & Breakfast Vischpoorte|mh|||Noordenbergstraat 67|7411NK||16k|16c|o
+Bird|h|||Grote Kerkhof 5-6|7411KT||161|175|o
+Gilde Hotel|h|||Nieuwstraat 41|7411LG||16w|16v|o
+Het groene bed|mh|||Groenestraatje 9|7419CS||15n|130|o
+Holiday Inn Express & Suites Deventer|h|||Maagdenburgstraat 2|7421ZB||12e|1mt|o
+Hotel de Vischpoorte|h|||Nieuwe Markt 40|7411PC||166|16m|o
+Huis Vermeer|h|||Grote Kerkhof 9|7411KT||160|172|o
+Pillows|h|||Worp 2|7419AD||15o|15y|o
+Postillion|h|||Deventerweg 121|7418DA||11q|1cz|o
+Van der Valk Hotel Deventer|h|||Birnieweg 4|7418HH||11a|1ml|o
+Wellness Centre Homestay Dreamtime|mh|||Groenestraatje 12|7419CS||15p|12z|o

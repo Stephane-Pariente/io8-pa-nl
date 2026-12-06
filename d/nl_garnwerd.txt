@@ -1,0 +1,9 @@
+@nl_garnwerd|53.1|6.3|nl|Garnwerd
+'t Woaterbörgje|mh|||Hunzeweg 40|9893PD||1kr|1hz|o
+B&B Brugwachtershuis Hammingh|mh|||Hunzeweg 36|9893PD||1kz|1hw|o
+B&B De Tuinkamer|mh|||Hunzeweg 54|9893PD||1kk|1i1|o
+B&B Regina|mh|||Hunzeweg 46|9893PD||1kq|1i0|o
+B&B Wierumerstee|mh|||Scholleweg 9|9893TD||1bs|1kv|o
+De Blokhut|mh|||Burgemeester Brouwersstraat 36|9893PG||1lc|1hd|o
+De Oude Pastorie|mh|||Burgemeester Brouwersstraat 4|9893PG||1ky|1gw|o
+The Horse Farm Bed and Breakfast|mh|||Scholleweg 2|9893TD||1bb|1l7|o

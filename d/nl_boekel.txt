@@ -1,0 +1,4 @@
+@nl_boekel|51.5|5.5|nl|Boekel
+Bed and Breakfast Boekel|mh|||Gewandhuis 6|5427PW||w2|1bn|o
+Bed and Breakfast Sjatoo|mh|||Julianastraat 13|5427AT||tn|1bx|o
+De Coolhof|mh|||Wanroijseweg 2|5427HH||sy|1ld|o

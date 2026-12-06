@@ -1,0 +1,5 @@
+@nl_someren|51.2|5.5|nl|Someren
+Hotel Centraal|h|||Wilhelminaplein 3|5711EK||1fp|1my|o
+De Heihorsten|ch||||||1ex|18e|mo
+De Strabrechtse Vennen|ch||||||1f1|1bo|mo
+Somerdaal|ch||||||1fd|1cm|mo

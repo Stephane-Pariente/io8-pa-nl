@@ -1,0 +1,4 @@
+@nl_vlaardingen|51.7|4.2|nl|Vlaardingen
+Bastion Hotel Vlaardingen|h|3||Zwembaan 90|3134KN||1m8|1ah|o
+Delta Hotel Vlaardingen|h||||||1j3|13p|o
+Ibis|h|||Westlandseweg 270|3131HX||1od|110|o

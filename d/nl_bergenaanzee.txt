@@ -1,0 +1,9 @@
+@nl_bergenaanzee|52.5|4.5|nl|Bergen aan Zee
+Hotel Prins Maurits|h||22|Van Hasseltweg 7|1865AL||18s|10d|o
+Het Zeehuis|ah||||||1a4|11s|o
+Huize Glory|h||||||19w|13i|o
+Meyer|h||||||18s|106|o
+Pension stormvogel|h||||||18u|10c|o
+Victoria|h||||||18i|10d|o
+Huize Mare|ap||||||18y|108|mo
+Sonneduyn|ap||||||191|10a|mo

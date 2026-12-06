@@ -1,0 +1,20 @@
+@nl_almere|52.2|5.0|nl|Almere
+Bastion Hotel Almere|h|3|132|Audioweg 1|1322AT||15u|1ci|o
+B&B Langenberg|mh||5|David Humeweg 9|1349DA||14e|2ek|o
+Anno|h|||Grote Markt 121|1315JC||1bw|1ok|o
+B&B Heijmans|mh|||Schelvisstraat 10|1317SJ||1gx|1s1|o
+B&B Home by Anita|mh||||||19q|1gb|o
+Bed & Breakfast Sub 7|mh|||Bonairepier 7|1339KG||1hy|2dk|o
+Bed&Breakfast The Mermaid|mh|||Amstelplantsoen 4|1316GV||1f4|1pt|o
+CSmart Hotel|h|||Zeeduinweg 11|1361BG||12h|12k|o
+Haddock|mh||||||11q|1p7|o
+Holiday Inn Express|h|||Baltimoreplein 121|1334KA||1i0|252|o
+Hotel Almere|h|||Veluwezoom 45|1327AK||187|1ya|o
+Hotel Cataleya|h|||Grote Markt 25|1315JA||1bx|1ob|o
+Hotel FINN Almere|h|||Koopmanstraat 3|1315HD||1bt|1o6|o
+Ibis Styles Hotel|h|||Televisieweg 2|1322AC||16r|1he|o
+Ibis Styles Zalencentrum|h||||||16r|1h6|o
+Leonardo Hotel|h|||Koetsierbaan 2|1315SE||1aj|1og|o
+Otto Workforce Housing Units|mo||||||1dt|260|o
+PLAZA Premium Almere|h|||Mandelaplein 1|1314CG||1cw|1om|o
+Seintoren Gooizicht|ap|||Havenhoofd 134|1353PM||10g|1ou|mo

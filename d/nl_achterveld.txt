@@ -1,0 +1,5 @@
+@nl_achterveld|52.0|5.3|nl|Achterveld
+Klein Hoolhof|mh||10|Hessenweg 154b|3791PM||122|1fv|o
+De Roskam|h|||Hessenweg 212|3791PN||11d|1il|o
+Het Ruiterspoor|mh|||Verjaagde Ruiterweg 40|3791VH||12s|1hs|o
+Hofstay 195|mh|||Hessenweg 195|3791PG||13g|1dv|o

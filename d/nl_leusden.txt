@@ -1,0 +1,7 @@
+@nl_leusden|52.0|5.2|nl|Leusden
+Van der Valk Hotel|h|4|173|Philipsstraat 18|3833LC||13w|1od|o
+Bed & ontBijtjes|mh|||Schoolsteeg 4|3831KC||y7|1sm|o
+De Lorem|mh|||Postweg 13|3831SE||xp|28m|o
+De Spaanse Ruiter|mh|||Asschatterweg 233|3831JP||zw|26a|o
+Mon-Chouette|mh|||Leusbroekerweg 27|3831JZ||td|1ti|o
+Veld en Bosch|mh|||Waterlooweg 14|3832RX||vz|1ak|o

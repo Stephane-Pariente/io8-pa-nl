@@ -1,0 +1,7 @@
+@nl_elspeet|52.1|5.6|nl|Elspeet
+Herberg de Zwaan|h||13|Uddelerweg 8|8075CJ||1h4|1g8|o
+B&B Het huis van de dokter|mh||3|Staverdenseweg 105|8075AP||1h8|1cy|o
+Heidezicht bed & breakfast|mh|||Oude Garderenseweg 105|8075PL||1fb|1a3|o
+Hotel Mennorode|h|||Apeldoornseweg 185|8075RJ||1dp|1l7|o
+Hotel Stakenberg|h|||Stakenberg 86|8075RH||1mn|15x|o
+bungalowpark 't Lochtenveld|ch||||||1j6|1c1|mo

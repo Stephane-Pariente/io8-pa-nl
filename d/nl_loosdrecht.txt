@@ -1,0 +1,10 @@
+@nl_loosdrecht|52.0|4.9|nl|Loosdrecht
+Bed And Breakfast De Linde|mh|||Lindelaan 17|1231CH||1jt|1tg|o
+Bed and Breakfast Loosdrecht|mh|||Oud-Loosdrechtsedijk 40|1231NB||1lj|1ot|o
+Fletcher Hotel Restaurant Loosdrecht-Amsterdam|h|4||Oud-Loosdrechtsedijk 253|1231LZ||1ld|1c2|o
+Heineke|h|||Oud-Loosdrechtsedijk 166|1231NE||1li|1f4|o
+Appartement touristique (nom non renseigné)|ap||||||1la|1ch|mo
+Chalet (nom non renseigné)|ch||||||1kw|1io|mo
+Chalet (nom non renseigné)|ch||||||1h5|1k1|mo
+Dutchen Suitelodges Gooiland|ch|||Rading 2a|1231KA||1nb|1t0|mo
+MarinaPark Residentie Nieuw Loosdrecht|ch|||Nieuw-Loosdrechtsedijk 215|1231KT||1g1|1ih|mo

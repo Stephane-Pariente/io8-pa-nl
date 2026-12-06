@@ -1,0 +1,6 @@
+@nl_melderslo|51.3|5.9|nl|Melderslo
+B&B Historia|mh||||||179|1cb|o
+Casa 't Loo|mh||||||194|1eh|o
+Herberg De Lindehoeve|h||||||109|1hu|o
+Vakantiehuis "Aan de Heuvel"|mh|||Heuvelweg 14|5962AE||17p|1d4|o
+Vakantiewoningen Melders Heide|ch||||||19m|1l3|mo

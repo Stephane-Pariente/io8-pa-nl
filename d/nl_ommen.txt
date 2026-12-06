@@ -1,0 +1,22 @@
+@nl_ommen|52.3|6.2|nl|Ommen
+Bed en Breakfast de Gier|mh||2|Lemelerweg 4|7731PR||1i0|1pp|o
+B&B De IJsvogel|mh|||Gerard Doustraat 105|7731MV||1tk|1sq|o
+De Vier Jaargetijden|mh|||Wolfskuil 27|7731AP||1lc|1ls|o
+De Zon|h||||||1o7|1pt|o
+Groepsaccommodatie Emsland|ah|||Emslandweg 17|7731RP||1se|1em|o
+Groepsaccommodatie Olde Vechte|mh|||Zeesserweg 12|7731BG||1nv|1r8|o
+Groepsaccommodatie Zeesse|mh|||Zeesserweg 11|7731BG||1nz|1r8|o
+Hotel Paping|h|||Stationsweg 29|7731AX||1mj|1ow|o
+Jamboreehuis|mh|||Zwolseweg 17a|7731BC||1ni|1jd|o
+Wildthout|h||||||1kw|1p8|o
+de Nieuwe Brug|mh|||Lemelerweg 15|7731PR||1gb|1qg|o
+Bospark Landgoed Junne|ch|||Junnerweg 1|7731TN||1nh|241|mo
+De Blokhut|ch||||||1ld|1ma|mo
+De Jorishoeve|ch||||||1l3|1n2|mo
+De Mowglihut|ch||||||1kv|1n1|mo
+De Repelaerhoeve|ch||||||1ks|1n4|mo
+Het Varsenerveld|ch||||||1tj|1ex|mo
+Landgoed De Lindenbergh|ch||||||1tq|1l5|mo
+Natuurpark Calluna|ch||||||1tk|183|mo
+Trekkershut PSO|ch||||||1o0|1j5|mo
+Trekkershut ZV278|ch||||||1ob|1jl|mo

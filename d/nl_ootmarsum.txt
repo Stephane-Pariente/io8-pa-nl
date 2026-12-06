@@ -1,0 +1,11 @@
+@nl_ootmarsum|52.3|6.7|nl|Ootmarsum
+'t Wapen van Ootmarsum|h||||||tt|1hv|o
+De La Poste|h|||Marktstraat 5|7631BX||u5|1it|o
+De Rozenstruik|h|||Denekamperstraat 15|7631AA||uk|1ji|o
+De Wiemsel|h|||Winhofflaan 2|7631HX||u0|1n2|o
+Erve Höwerboer|mh|||Oldenzaalsestraat 40|7631CV||sg|1it|o
+Lomans Stie|mh|||Denekamperstraat 43|7631AB||up|1lf|o
+Stadshotel Ootmarsum|h|||Westwal 1|7631BM||ts|1i3|o
+Van Der Maas|h|||Grotestraat 7|||tx|1if|o
+Villavelo|h|||Molenstraat 22|7631AZ||ug|1ie|o
+Wyllandrie|h|||Tichelwerk 1|7631CJ||ty|1eu|o

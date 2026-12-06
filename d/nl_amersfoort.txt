@@ -1,0 +1,21 @@
+@nl_amersfoort|52.0|5.2|nl|Amersfoort
+Bastion Hotel|h|3|138|De Windturbine 10|3815KP||1ab|1qf|o
+NH Amersfoort|h|4|114|Stationsstraat 75|3811MH||16w|1dz|o
+Fletcher Hotel-Restaurant Amersfoort|h|4|94|Stichtse Rotonde 11|3818GV||122|17y|o
+Amrâth Berghotel Amersfoort|h|4|88|Utrechtseweg 225|3818EG||13t|19s|o
+Long John's Hotel|h||16|Krankeledenstraat 20|3811BN||171|1g2|o
+Korte Beek|mh||1|Korte Beekstraat 14|3817AH||161|1fs|o
+B&B Vita Nova|h|||Kleine Koppel 11|3812PG||18t|1ea|o
+Bed and Breakfast Amersfoort|mh||||||17u|1g1|o
+Campanile|h||||||1gm|1lo|o
+Hotel Keistad|h|||Lieve Vrouwestraat 12|3811BR||173|1ga|o
+Hotel Pension Randenbroek|h|||Willem van Mechelenstraat 27|3817BB||164|1hg|o
+Hotel de Tabaksplant|h|||Coninckstraat 15|3811WD||17u|1hq|o
+Jamila Suites|mh|||Hendrik van Viandenstraat 9|3817AA||168|1h4|o
+Leerhotel Het Klooster|h|||Daam Fockemalaan 10|3818KG||139|16n|o
+Logement de Gaaper|h|3||Hof 39|3811CK||17f|1gv|o
+Mercure Hotel Amersfoort Centre|h|||De Nieuwe Poort 20|3812PA||182|1dr|o
+The Lake House|mh|||Zwarte Zee 5|3825WL||1hd|1pb|o
+Van der Valk|h|4||Ruimtevaart 22|3824MX||1ic|1ix|o
+Midland Parc|ch||||||179|15s|mo
+Seinhuis post VI|ap|||Machinist 223|3812BZ||17i|18q|mo

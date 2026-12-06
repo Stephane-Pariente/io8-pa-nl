@@ -1,0 +1,4 @@
+@nl_vaassen|52.1|5.8|nl|Vaassen
+Bed en Stal|mh|||Isendoornweg 10|8171PW||1ip|12r|o
+Via Quidam|mh|||Pastoor Hagenstraat 2|8171AH||1gt|1e0|o
+Vakantiepark De Bosrand|ch|||Elspeterweg 45|8171ES||1f2|149|mo

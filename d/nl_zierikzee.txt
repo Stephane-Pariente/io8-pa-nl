@@ -1,0 +1,5 @@
+@nl_zierikzee|51.5|3.7|nl|Zierikzee
+De Verwennerie|mh|||Poststraat 32|4301AD||15q|1oj|o
+Flaauwershof|mh|||Nieuwe Koolweg 5|4301SC||1al|1di|o
+Hotel Mondragon|h|||Oude Haven 11|4301JJ||15d|1qf|o
+Hotel Restaurant Hector|h|||Havenplein 25|4301JD||15m|1pl|o

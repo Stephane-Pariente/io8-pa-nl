@@ -1,0 +1,3 @@
+@nl_arnemuiden|51.4|3.5|nl|Arnemuiden
+Fletcher Hotel-Restaurant Het Veerse Meer|h|||Zeekraal 18|4341RZ||wg|1m2|o
+Kampeerboerderij De Kruitmolen|mh|||Oranjepolderseweg 1|4341PR||v5|1ja|o

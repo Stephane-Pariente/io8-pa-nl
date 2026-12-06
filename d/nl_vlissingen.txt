@@ -1,0 +1,18 @@
+@nl_vlissingen|51.3|3.4|nl|Vlissingen
+Fletcher Hotel-Restaurant Arion|h||78|Boulevard Bankert 266|4382AC||14m|19m|o
+Anna van Chiel|h|||Kleine Markt 13|4381EJ||13x|1cr|o
+Bed en Breakfast Rechtdoor naar Zee|mh|||Verlorenlandstraat 7|4381JP||13n|1b8|o
+Boutique Hotel Lupo|h|||Aagje Dekenstraat 95|4381RN||14l|1ca|o
+City Hostel|ah|||Kerkstraat 10|4381HM||13l|1ca|o
+City2Beach|h|||Badhuisstraat 3|||14e|1bp|o
+Hotel De Zeevaartschool|h|||Boulevard Bankert 156|4382AC||14h|19x|o
+Hotel Piccard|h||||||157|19o|o
+Hotel Zilt|h||||||13f|1d0|o
+Hotel de Ruyter|h||||||142|1bf|o
+Hotel de Timmerfabriek|h|||Albionkade 301|4381KZ||14n|1eu|o
+Hotelboot Koningin Emma|h|||Houtkade 1|4381HA||145|1dv|o
+Michieltje|h||||||13c|1cz|o
+Pension Papillon|mh||||||19n|1ig|o
+Residentie Vlissingen|h|||Walstraat 54|4381EG||13v|1cw|o
+Schelp & Zand|ap||3|Paul Krugerstraat 86|4381WH||156|1bg|mo
+Chalet (nom non renseigné)|ch||||||162|15t|mo

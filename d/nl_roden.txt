@@ -1,0 +1,5 @@
+@nl_roden|53.0|6.3|nl|Roden
+Bed and Breakfast De Zulthe|mh|||Maatlanden 2|9301TZ||13n|ux|o
+Fletcher Hotel Langewold|h|||Ceintuurbaan Noord 1|9301NR||13p|xo|o
+Het Wapen van Drenthe|h|||Heerestraat 1|9301AC||11x|10u|o
+Hotel-Café-Restaurant Onder de Linden|h|||Brink 27|9301JK||11l|10q|o

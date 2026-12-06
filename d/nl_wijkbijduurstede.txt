@@ -1,0 +1,4 @@
+@nl_wijkbijduurstede|51.8|5.2|nl|Wijk bij Duurstede
+Hotel Restaurant OTTO|h||8|Zandweg 8|3962EC||1ci|148|o
+Dijklodges|mh|||Rijndijk 1d|3962MX||1d2|16w|o
+Hotel Brasserie Florian|h||||||1c4|14d|o

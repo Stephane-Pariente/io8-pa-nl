@@ -1,0 +1,8 @@
+@nl_otrobanda|12.0|-69.1|nl|Otrobanda
+Brion City Center & Hotel|h||80|De Rouvilleweg|||ts|19h|o
+Bario Hotel & Bar|h|||Emmastraat 14|||uf|19v|o
+Brion City Hotel|h||||||ts|19g|o
+Marriott|h||||||tz|181|o
+V Lodge|mo||||||ud|18w|o
+Studio Kuki|ap||1|Gravenstraat 4|||u7|18s|mo
+Stichting Leven in Otrobanda|ap|||Bajonetstraat 18 - 20|||ub|18n|mo

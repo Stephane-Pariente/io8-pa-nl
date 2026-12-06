@@ -1,0 +1,5 @@
+@nl_ellemeet|51.6|3.7|nl|Ellemeet
+B&B De Zilte Zeehoeve|mh|||Schelpweg 31|4323TB||wh|z3|o
+Resort Land & Zee|h||||||129|wo|o
+Chaletpark Alles Wisselt|ch|||Nieuweweg 4|4323LD||10g|wa|mo
+Recreatiepark Klaverweide|ch||||||10b|x8|mo

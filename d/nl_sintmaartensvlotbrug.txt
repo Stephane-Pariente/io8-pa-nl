@@ -1,0 +1,8 @@
+@nl_sintmaartensvlotbrug|52.6|4.5|nl|Sint Maartensvlotbrug
+'t Karrespoor|h|||Rijksweg 39|1753EC||1ft|1ld|o
+Bungalowpark Campanula|ch|||Belkmerweg 62|1753KK||1en|1j0|mo
+Bungalowpark De Belkmer Duinen|ch|||Belkmerweg 70|||1fw|1j9|mo
+Bungalowpark De Rusthoeve|ch|||Sint Maartensweg 40|1753BK||1fb|1mz|mo
+Bungalowpark Eureka|ch|||Belkmerweg 68|1753GD||1fc|1jo|mo
+Bungalowpark Zeewaard|ch|||Belkmerweg 83|1753KJ||1ga|1j9|mo
+Villapark Anzelhoef|ch|||Belkmerweg 81|1753GE||1fx|1j3|mo

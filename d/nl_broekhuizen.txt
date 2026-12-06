@@ -1,0 +1,4 @@
+@nl_broekhuizen|51.3|6.0|nl|Broekhuizen
+het Maashotel|h|||Veerweg 9|5872AE||1fw|19v|o
+Het Hilkensberg Park|ch||||||1cw|16a|mo
+Hiepterhof|ap|||Hiepterweg 1|5872CB||1f7|151|mo

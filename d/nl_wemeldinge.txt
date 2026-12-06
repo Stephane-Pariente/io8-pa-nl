@@ -1,0 +1,5 @@
+@nl_wemeldinge|51.4|3.8|nl|Wemeldinge
+Enjoy Strandhotel Wemeldinge|h|||Noordelijke Achterweg 62|4424EG||wz|1hz|o
+Hotel Brasserie Smits|h|||Wilhelminastraat 90|4424BD||ws|1k1|o
+De Stelhoeve|ch|||Stelhoekweg 7|4424NN||yk|1eg|mo
+Villapark de Oesterbaai|ch||||||xw|1hk|mo

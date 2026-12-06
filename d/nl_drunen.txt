@@ -1,0 +1,5 @@
+@nl_drunen|51.5|5.0|nl|Drunen
+D'n Dries|h|||Duinweg 65|5151RK||18c|15a|o
+De Schaapskooi|mh||||||199|147|o
+Veldzicht|ch||||||198|13y|mo
+Weidezicht|ch||||||199|13y|mo

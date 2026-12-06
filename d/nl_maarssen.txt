@@ -1,0 +1,4 @@
+@nl_maarssen|52.0|4.9|nl|Maarssen
+Buitenplaats Geesberge|mh|||Zandpad 23|3601NA||165|11m|o
+De Veenplassen|ch|||Veenkade 3|3601CH||176|165|mo
+De Wilgenplas|ch|||Maarsseveensevaart 7b|3601CC||150|18l|mo

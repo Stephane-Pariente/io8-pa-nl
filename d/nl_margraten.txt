@@ -1,0 +1,6 @@
+@nl_margraten|50.7|5.7|nl|Margraten
+Liberation|mh||2|Pastoor Brouwersstraat 18A|6269BP||x9|xp|o
+Hotel Groot Welsden|h|||Groot Welsden 27|6269ET||10g|vy|o
+Wippelsdaal|h|||Groot Welsden 13|6269ET||107|vx|o
+Buitengoed de Dobbellaar|ch|||Rijksweg 2A|6269AC||x1|wx|mo
+Vakantieboerderij Bruisterbosch|ap||||||tl|su|mo

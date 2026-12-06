@@ -1,0 +1,8 @@
+@nl_rijswijk|51.9|4.2|nl|Rijswijk
+Hoevevoorde Hotel|h||22|van Vredenburchweg 170|2285SE||14c|so|o
+'t Ganzenest|h|||Delftweg 58a|2289AL||122|14l|o
+Bastion Hotel Den Haag Rijswijk|h|3||Polakweg 12|2288GG||11n|111|o
+De Buytenplaets|h|||Sionsweg 1|2286KJ||vf|yy|o
+Margaretha|h|||Geestbrugweg 18|2281CL||17q|12t|o
+PLAZA Premium Grand Winston|h|||Generaal Eisenhowerplein 1|2288AE||12g|yf|o
+Restaurant Hotel & Spa Savarin|h|||Laan van Hoornwijck 27|2289DG||15c|15l|o

@@ -1,0 +1,11 @@
+@nl_emmen|52.6|6.7|nl|Emmen
+De Uil|mh||2|Veldlaan 203|7824VG||1ch|1se|o
+BB Westenesch|h|||Westenesscherstraat 38|7814TA||1fi|1eb|o
+De Koraal|mh|||Koraaldreef 42|7828AM||10h|1ln|o
+Fletcher Hotel-Restaurant ByZoo Emmen|h|||Willinkplein 42|7811DD||1ee|1hi|o
+Stads-hotel Boerland|h|||Hoofdstraat 57C|7811ED||1fs|1hw|o
+Ten Cate|h|||Noordbargerstraat 44|7812AB||1cp|1hc|o
+Berenshoeve|ch|||Oude Wilhelmsweg 13|7814VN||13r|1b5|mo
+Jacuzzihuisje|ch|||Oude Wilhelmsweg 13|7814VN||13t|1b3|mo
+Maison d'hôtes (nom non renseigné)|mh|||Splitting 126|7826CS||1c0|21n|mo
+Parc Sandur|ch|||Sandurdreef 5|7828AA||10j|1k4|mo

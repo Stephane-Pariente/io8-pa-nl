@@ -1,0 +1,6 @@
+@nl_almen|52.0|6.1|nl|Almen
+Villa Rozenhof|h||6|Scheggertdijk 47|7218MZ||1as|1pe|o
+De Hoofdige Boer|h|||Dorpsstraat 38|7218AH||17p|1kc|o
+Ehzerwold|h|||Ehzerallee 14|7218BS||191|1r2|o
+Recreatiepark De Huurne|ch||||||1es|1c1|mo
+Villapark Ehzerburg|ch||||||18u|1qb|mo

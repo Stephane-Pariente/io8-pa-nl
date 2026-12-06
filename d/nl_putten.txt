@@ -1,0 +1,18 @@
+@nl_putten|52.1|5.4|nl|Putten
+'t Hof van Putten|mh||||||198|1n4|o
+Fletcher Hotel-Restaurant Mooi Veluwe|h|||Garderenseweg 154|3881NC||122|1zq|o
+Groepsaccommodatie De Beukhof|h|||Krachtighuizerweg 29|3881PC||12k|1pd|o
+Hof van Putten|h|4||Harderwijkerstraat 14|3881EH||19c|1n2|o
+Kasteel De Vanenburg|h|||Vanenburgerallee 11|3882RH||1bt|19t|o
+Klein Koestapel|mh|||Voorthuizerstraat 145|3881SG||ut|1n2|o
+Peppelhoeve|h|||Peppelerweg 42|3881NA||16a|1o7|o
+Postillion|h|||Strandboulevard 3|3882RN||1ao|10o|o
+''t Hoekje|ch|||Zuiderveldweg 20|3881LJ||1c1|1kq|mo
+'t Ravenest|ch||||||14i|1ol|mo
+Arlerstrand|ch||||||186|ut|mo
+Chalet (nom non renseigné)|ch||||||10r|20b|mo
+Chaletpark De Eyckenhoff|ch|||Poolseweg 27|3881RC||vt|1pl|mo
+Chaletpark De Herdershof|ch||||||zs|23a|mo
+Strandparc Nulde|ch||||||1d8|133|mo
+Summio Parc Heihaas|ch||||||14k|1m8|mo
+VeluwsBospark|ch||||||12k|1mo|mo

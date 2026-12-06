@@ -1,0 +1,7 @@
+@nl_badhoevedorp|52.2|4.6|nl|Badhoevedorp
+Amrâth Apart-Hotel Schiphol|h|||Meidoornweg 2|1171JW||119|1iy|o
+Corendon Village Amsterdam Schiphol Airport|h|||Schipholweg 275|1171PK||zw|1fj|o
+Hotel Herbergh Amsterdam Airport|h|||Sloterweg 259|1171CP||11e|1ca|o
+Ibis Schiphol Amsterdam Airport|h|3||Schipholweg 181|1171PK||yq|1hv|o
+Ibis budget Amsterdam Airport|h|2||Schipholweg 185|1171PK||yx|1hd|o
+Ramada Amsterdam Airport Schiphol|h|||Sloterweg 299|1171VB||112|1bs|o

@@ -1,0 +1,46 @@
+@nl_ouddorp|51.6|3.7|nl|Ouddorp
+Akershoek|h||||||1m7|1tb|o
+Fletcher hotel restaurant duinzicht|h|||Oude Nieuwlandseweg 13|3253LL||1qe|1rc|o
+Hotel-Pension Ouddorp|mh|||Dorpsweg 26|3253AH||1lq|1s2|o
+Bungalowpark De Scheerhoek|ch||||||1mc|1pj|mo
+C13|ch||||||1no|1k8|mo
+C15|ch||||||1no|1ka|mo
+C16|ch||||||1nr|1k7|mo
+C17|ch||||||1np|1kc|mo
+C19|ch||||||1nq|1ke|mo
+C21|ch||||||1nr|1kh|mo
+C23|ch||||||1nr|1kj|mo
+C24|ch||||||1nt|1ke|mo
+C25|ch||||||1nr|1kn|mo
+C26|ch||||||1nt|1kg|mo
+C27|ch||||||1nq|1ko|mo
+C28|ch||||||1nt|1kj|mo
+C30|ch||||||1nt|1km|mo
+C51|ch||||||1nl|1kd|mo
+C52|ch||||||1no|1km|mo
+C55|ch||||||1nh|1kl|mo
+Camping Westduin|ch||||||1j7|1jk|mo
+Chalet (nom non renseigné)|ch||||||1kv|18q|mo
+Chalet (nom non renseigné)|ch||||||1j0|1b8|mo
+Chalet (nom non renseigné)|ch||||||1k2|190|mo
+Chalet (nom non renseigné)|ch||||||1jc|1aq|mo
+Chalet (nom non renseigné)|ch||||||1lc|18y|mo
+Chalet (nom non renseigné)|ch||||||1jn|19x|mo
+Chalet (nom non renseigné)|ch||||||1jo|197|mo
+Chalet (nom non renseigné)|ch||||||1kf|18q|mo
+Chalet (nom non renseigné)|ch||||||1n1|1af|mo
+Chalet (nom non renseigné)|ch||||||1o0|1cc|mo
+Chalet (nom non renseigné)|ch||||||1nd|1ax|mo
+De Blommerstee|ch||||||1jg|1ju|mo
+De Mispel|ch||||||1jv|19q|mo
+De Vrije Ruimte|ch||||||1ni|1be|mo
+Het Oude Nieuwland|ch||||||1q7|1s2|mo
+Holiday home Loevesteijn|ch||||||1jt|19u|mo
+Horrelshoogte|ch||||||1pq|1sh|mo
+Hôtel (nom non renseigné)|h||||||1ko|194|mo
+Jonkerstee|ch||||||1or|1um|mo
+Landal Residence Ouddorp Duin|ap||||||1q1|1mb|mo
+Poolvilla Zilt & Zoet|ch||||||1jk|1a9|mo
+Strandpark Duynhille|ch||||||1pl|1r7|mo
+Strandplevier|ch||||||1nn|1bl|mo
+Studio aan Zee|ch||||||1mu|1ae|mo

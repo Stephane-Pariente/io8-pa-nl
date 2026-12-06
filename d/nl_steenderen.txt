@@ -1,0 +1,4 @@
+@nl_steenderen|51.9|6.0|nl|Steenderen
+Bronckhorster Proeflokaal & Hotel|h|||J.F. Oltmansstraat 5|7221NA||19c|1g0|o
+Groepsaccommodatie De Eek|mh|||Eekstraat 3|7221NC||169|1aj|o
+Camping IJsselstrand|ch||||||10u|19f|mo

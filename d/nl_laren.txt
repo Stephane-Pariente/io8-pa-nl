@@ -1,0 +1,17 @@
+@nl_laren|52.0|5.1|nl|Laren
+Hotel De Achterhoek|h||20|Huenderstraat 1|7245BJ||1hm|9rc|o
+Amsterdamgarden|h||6|Houtweg 25|1251CS||1z1|v2|o
+Maison de Sas|mh||3||||1x3|12o|o
+B&B Deend|mh||2|Verwoldseweg 38|7245VX||1ie|a4s|o
+B&B Verwoldsehof|mh||2|Horstweg 1|7245TB||1pg|9ze|o
+The Livingrooms|mh||2|Kerklaan 9|1251JR||1zl|zm|o
+De Blauwe Deur|mh||1||||1x7|tl|o
+De Fazant Bed and Breakfast|mh||1|Juffersdijk 2|7245TR||1ky|a21|o
+Loes|mh||1||||20m|xo|o
+B&B De Voshaar|mh|||Verwoldseweg 27|7245VW||1ho|9vk|o
+B&B Erve Dimmendael|mh|||Zutphenseweg 27c|7245BK||1gh|9ri|o
+B&B Snooze and Snore|mh|||Dochterenseweg 17|7245NN||1bf|9oz|o
+De Witte Bergen|h||||||1tg|10l|o
+Buytenplaats Gooise Heide|ch||||||26j|13k|mo
+De Bosrand|ch||||||1n2|a6z|mo
+Schoolthof|ap||||||1si|9p1|mo

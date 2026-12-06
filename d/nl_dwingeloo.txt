@@ -1,0 +1,18 @@
+@nl_dwingeloo|52.7|6.2|nl|Dwingeloo
+Boutique Hotel de Drentse Liefde|h||11|Drift 4|7991AA||10e|1ap|o
+B&B 't Blikveld|mh|||Eemster 12|7991PP||168|1e3|o
+B&B An de Esch|mh|||Westeinde 31|7991RT||z9|169|o
+B&B Stelvio|mh|||Leggelerstraat 9|7991TB||1af|1bn|o
+De Juffer van Batinghe|mh|||Brink 38|7991CJ||112|19y|o
+De ster van Dwingeloo|mh|||Heuvelenweg 8|7991CK||114|197|o
+Groepsaccomodatie De Vogelsangh|mh|||Heuvelenweg 29|7991CM||117|18g|o
+Hotel De Brink|h|||Brink 30|7991CH||11d|19y|o
+Hotel Wesseling|h|||Brink 26|7991CH||11b|1a3|o
+Landhotel De Borken|h|||Lhee 76|7991PJ||zn|1hd|o
+Vakantiehuis en Bed & Breakfast De Nieuwe Smederij|mh||||||167|1bc|o
+BoerenBed De Lange Weide|ch||||||16f|1k3|mo
+Chalet (nom non renseigné)|ch||||||1d7|1lm|mo
+Chalet (nom non renseigné)|ch||||||1a4|156|mo
+De Haarsluis|ap|||Het Lot 7a|7991TE||1as|19f|mo
+Het Pothok|ch|||Drift 10|||yv|1bh|mo
+Vakantiepark Zonnetij|ch|||Lhee 88a|7991PK||y8|1hz|mo

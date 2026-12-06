@@ -1,0 +1,41 @@
+@nl_cadzand|51.2|3.2|nl|Cadzand
+De Blanke Top|h||94||||1ef|1j9|o
+Bruist!|mh|||Badhuisweg 58|4506BC||1c4|1kh|o
+De Hemelse Vrede|h|||Mariastraat 22|4506AE||1al|1m6|o
+Erholungswerk|mh||||||1ck|1fb|o
+Erholungswerk Post Postbank Telekom e.V.|ah||||||1cn|1fb|o
+Hotel De Schelde|h|||Scheldestraat 1|4506KL||1d8|1ev|o
+Hotel Noordzee|h|||Noordzeestraat 2|4506KM||1d1|1e6|o
+Panta Rei|h|||Boulevard de Wielingen 29|4506JJ||1di|1gw|o
+Reception Noordzee Résidence Cadzand|mh|||Cavelot 1|4506GD||1cp|1h4|o
+Strandhotel|h||||||1dm|1g0|o
+52|ch||||||1ci|1h6|mo
+Chalet (nom non renseigné)|ch||||||1c9|1fl|mo
+Chalet (nom non renseigné)|ch||||||1ct|1hu|mo
+Chalet (nom non renseigné)|ch||||||1bw|1ga|mo
+Chalet (nom non renseigné)|ch||||||1bl|1fq|mo
+Chalet (nom non renseigné)|ch||||||1b9|1g6|mo
+Chalet (nom non renseigné)|ch||||||1c6|1h2|mo
+Chalet (nom non renseigné)|ch||||||1cn|1gq|mo
+Chalet (nom non renseigné)|ch||||||1br|1f0|mo
+Chalet (nom non renseigné)|ch||||||1cf|1hk|mo
+Chalet (nom non renseigné)|ch||||||1bd|1et|mo
+Chalet (nom non renseigné)|ch||||||1bl|1gr|mo
+Chalet (nom non renseigné)|ch||||||1d8|1i8|mo
+Chalet (nom non renseigné)|ch||||||1c7|1ey|mo
+Chalet (nom non renseigné)|ch||||||1cg|1g6|mo
+Chalet (nom non renseigné)|ch||||||1b7|1ff|mo
+Chalet (nom non renseigné)|ch||||||1cr|1kk|mo
+Chalet (nom non renseigné)|ch||||||1d1|1k5|mo
+D'n Brouwer Aan Zee|ch||||||1bl|1fb|mo
+De Kaap|ch||||||1c4|1f2|mo
+De Wielingen|ap|||Kanaalweg 1|4506KN||1d3|1eb|mo
+EuroParcs Cadzand|ch||||||1d5|1ka|mo
+Faro Greenpark|ch||||||1em|1li|mo
+Imke|ch||||||1bu|1ex|mo
+Maison de la Mer|ch||||||1c5|1gm|mo
+Park Welgelegen|ch||||||1eq|1mi|mo
+Vakantievilla Le Papillon|ch||||||1bo|1fz|mo
+Villa Franka|ch||||||1bu|1f0|mo
+Windhorst|ch|||Mr. P.C. Hennequinlaan 17|4506JR||1dg|1hc|mo
+Zeehuys|ch||||||1c9|1fn|mo

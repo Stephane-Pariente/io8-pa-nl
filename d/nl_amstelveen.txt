@@ -1,0 +1,14 @@
+@nl_amstelveen|52.1|4.7|nl|Amstelveen
+Best Western Plus Hotel Amstelveen|h||99|Grutterij 5|1185ZT||1dx|11f|o
+Abina|h|||Amsterdamseweg 193|1182GW||1mq|14q|o
+Amsterdam Forest Hotel|h|||Amsterdamseweg 465A|1181BR||1of|17k|o
+Aparthotel Adagio Amsterdam City South|h|||Prof. J.H. Bavincklaan 5|1183AT||1op|1bh|o
+Cityden Stadshart|h|||Stroombaan 1|1181VX||1k4|1ax|o
+Cityden Zuidas|h|||Prof. J.H. Bavincklaan 3|1183AT||1oa|1bs|o
+De Veenen|h|||Ouderkerkerlaan 19|||1jp|16c|o
+Diamond Capsule Hotel|h||||||1ov|1dy|o
+Grand Hotel Amstelveen|h|||Bovenkerkerweg 77A|1187XC||1di|12l|o
+Htel|h|||Laan van de Helende Meesters 421|1186AL||1hp|1ba|o
+Ibis budget Amsterdam City South|h|2||Prof. J.H. Bavincklaan 1|1183AT||1o8|1bs|o
+Radisson Amsterdam South|h|4|||||1pi|1ef|o
+Station Amstelveen B&B|mh|||Stationsstraat 28-30|1182JN||1k1|152|o

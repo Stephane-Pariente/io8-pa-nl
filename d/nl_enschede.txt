@@ -1,0 +1,28 @@
+@nl_enschede|52.0|6.6|nl|Enschede
+Hotel Moloko|h||26|De Coöperatie 19|7514JK||1qs|28q|o
+Bed & Breakfast 't Wijntjesbos|mh||2|Weerseloseweg|||21m|24z|o
+B & B Usselo|mh|||Haaksbergerstraat 984|7548PC||1jo|1s7|o
+B&B Aan Het Florapark|mh|||Faberstraat 18|7531BG||1qz|2e7|o
+B&B Hotel|h||||||1nd|1g2|o
+B&B Landgoed Het Horsterveld|mh|||Allemansveldweg 180|7536PE||1h4|2gt|o
+Bed & Breakfast Holter|mh|||Beringstraat 1|7532CP||1o3|2sf|o
+De Lariks|mh|||Broekmaatweg 50|7548RV||1kd|1pw|o
+De Ruif|mh|||Wilminkweg 6|7535PH||1jl|2fy|o
+De oale zessprong|mh|||Boekelosestraat 155|7548AS||1kt|1q7|o
+Emma's Bed & Breakfast|mh|||Emmastraat 29|7513BA||1og|288|o
+Fletcher|h||||||1um|1vn|o
+Hotel - Restaurant Savenije|h|||Dorpsstraat 149|7524CH||1xi|2eg|o
+Huize Hölterhof|h|||Huize Hölterhoflaan 10|7534PH||1ia|2n3|o
+ITC International|h|2||Boulevard 1945 4|7511AE||1oi|28v|o
+Intercity Hotel|h|||Willem Wilminkplein 5|7511PG||1pw|29m|o
+Kotman's spieker B&B|mh||||||1t6|1qx|o
+Little Monkey|ah|||Stadsgravenstraat 17|7511EP||1pi|29x|o
+Op 't Oorbeck B&B en theetuin|mh|||Gerinkhoekweg 31|7547RV||1rm|1mb|o
+Resort Bad Boekelo|h|||Oude Deldenerweg 203|7548PM||1i2|1ee|o
+U Parkhotel|h|||De Veldmaat 8|7522NM||1vj|1yz|o
+Van der Valk Hotel|h|||Zuiderval 140|7543EZ||1kj|28c|o
+de Koepel|mh|||Haaksbergerstraat 707|7545PH||1kx|1w9|o
+B&B Twente|ap|||Zijpendaal 33|7544NS||1ji|258|mo
+Cortenhuys|ch|||Weustinkhoekweg 150|7544RJ||18z|26a|mo
+The Residence|ap|||Walstraat 31|7511GE||1p0|29s|mo
+Vakantiepark Vlinderloo|ch|3||Keppelerdijk 200|7534PA||1m5|2p8|mo

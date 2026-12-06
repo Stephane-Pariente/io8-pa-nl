@@ -1,0 +1,3 @@
+@nl_oostburg|51.2|3.3|nl|Oostburg
+Hotel du Commerce|h||19|Burchtstraat 20|4501BJ||za|1gl|o
+De Eenhoorn|h|||Markt 1|4501CJ||zb|1gs|o

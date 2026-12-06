@@ -1,0 +1,6 @@
+@nl_gees|52.6|6.5|nl|Gees
+Bed en Breakfast Gees|mh||4|Dorpsstraat 40|7863PC||15m|1h1|o
+Geesje|ch||3|Tilweg 72|7863TL||16z|1cy|mo
+Bungalowpark Zuiderveld|ch||||||145|12z|mo
+De Bosuil|ch||||||178|15b|mo
+Groepsaccomodatie De Zwerfkei|ap|||Dorpsstraat 59|7863PB||14j|1gd|mo

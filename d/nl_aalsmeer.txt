@@ -1,0 +1,8 @@
+@nl_aalsmeer|52.1|4.6|nl|Aalsmeer
+Hotel Chariot|h||42|Oosteinderweg 243|1432AT||1e2|1fj|o
+Blue Mansion Hotel|h|||Oosteinderweg 248B|1432BB||1e0|1fu|o
+De Jonge Heertjes|h|3||Raadhuisplein 16|1431EH||1a9|15k|o
+Hotel Aalsmeer|h|||Dorpsstraat 15|1431CA||1ba|14t|o
+Renaissance Amsterdam Schiphol Airport Hotel|h|4||Mr. Jac. Takkade 35|1432CB||1ku|1m7|o
+Chalet (nom non renseigné)|ch||||||19b|10g|mo
+Chariot Retreat|ch|||Linnaeuslaan 78|1431JW||1a2|1cc|mo

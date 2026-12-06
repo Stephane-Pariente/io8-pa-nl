@@ -1,0 +1,141 @@
+@nl_hollum|53.3|5.5|nl|Hollum
+Appartement Het Ree|mh|||Abraham Fockstraat 4|9161ED||133|13u|o
+Bij Hen op Ameland|h|||Westerlaan 9|9161AN||12j|12m|o
+De Welvaart|mh||||||11u|132|o
+Enjoyhotel Hollum Ameland|h|||Yme Dunenweg 1|9161BZ||13e|12i|o
+Fletcher Hotel-Restaurant Amelander Kaap|h|||Oosterhiemweg 1|9161CZ||14t|12x|o
+Scharretje|mh||||||12n|11f|o
+Sier an Zee|ah|||Oranjeweg 59|9161CB||154|xe|o
+Viola|mh||||||12o|11f|o
+1|ch|||Oranjeweg 42B|9161CC||15d|106|mo
+10|ch|||Oranjeweg 42B|9161CC||15g|106|mo
+100|ch|||Oranjeweg 42B|9161CC||15h|10s|mo
+101|ch|||Oranjeweg 42B|9161CC||15i|10w|mo
+102|ch|||Oranjeweg 42B|9161CC||15h|10v|mo
+103|ch|||Oranjeweg 42B|9161CC||15i|10y|mo
+104|ch|||Oranjeweg 42B|9161CC||15h|10y|mo
+105|ch|||Oranjeweg 42B|9161CC||15h|10l|mo
+106|ch|||Oranjeweg 42B|9161CC||15g|10k|mo
+107|ch|||Oranjeweg 42B|9161CC||15e|10l|mo
+108|ch|||Oranjeweg 42B|9161CC||15e|10n|mo
+109|ch|||Oranjeweg 42B|9161CC||15f|10r|mo
+11|ch|||Oranjeweg 42B|9161CC||15h|103|mo
+110|ch|||Oranjeweg|9161CC||15e|10q|mo
+111|ch|||Oranjeweg 42B|9161CC||15e|10t|mo
+112|ch|||Oranjeweg 42B|9161CC||15e|10s|mo
+113|ch|||Oranjeweg 42B|9161CC||15e|10i|mo
+114|ch|||Oranjeweg 42B|9161CC||15d|10g|mo
+115|ch|||Oranjeweg 42B|9161CC||15c|10h|mo
+116|ch|||Oranjeweg 42B|9161CC||15c|10j|mo
+117|ch|||Oranjeweg 42B|9161CC||15d|10l|mo
+118|ch|||Oranjeweg 42B|9161CC||15c|10m|mo
+119|ch|||Oranjeweg 42B|9161CC||15c|10n|mo
+12|ch|||Oranjeweg 42B|9161CC||15h|105|mo
+120|ch|||Oranjeweg 42B|9161CC||15c|10q|mo
+121|ch|||Oranjeweg 42B|9161CC||15b|10o|mo
+122|ch|||Oranjeweg 42B|9161CC||15c|10e|mo
+123|ch|||Oranjeweg 42B|9161CC||15c|10c|mo
+13|ch|||Oranjeweg 42B|9161CC||15i|104|mo
+14|ch|||Oranjeweg 42B|9161CC||15i|101|mo
+15|ch|||Oranjeweg 42B|9161CC||15i|103|mo
+16|ch|||Oranjeweg 42B|9161CC||15j|102|mo
+17|ch|||Oranjeweg 42B|9161CC||15d|109|mo
+18|ch|||Oranjeweg 42B|9161CC||15f|10a|mo
+19|ch|||Oranjeweg 42B|9161CC||15e|10b|mo
+2|ch|||Oranjeweg 42B|9161CC||15d|103|mo
+20|ch|||Oranjeweg 42B|9161CC||15g|10a|mo
+21|ch|||Oranjeweg 42B|9161CC||15h|10c|mo
+22|ch|||Oranjeweg 42B|9161CC||15i|109|mo
+23|ch|||Oranjeweg 42B|9161CC||15i|10b|mo
+24|ch|||Oranjeweg 42B|9161CC||15j|107|mo
+25|ch|||Oranjeweg 42B|9161CC||15j|109|mo
+26|ch|||Oranjeweg 42B|9161CC||15k|105|mo
+27|ch|||Oranjeweg 42B|9161CC||15k|107|mo
+28|ch|||Oranjeweg 42B|9161CC||15f|10d|mo
+29|ch|||Oranjeweg 42B|9161CC||15g|10e|mo
+3|ch|||Oranjeweg 42B|9161CC||15d|100|mo
+30|ch|||Oranjeweg 42B|9161CC||15i|10d|mo
+31|ch|||Oranjeweg 42B|9161CC||15i|10f|mo
+32|ch|||Oranjeweg 42B|9161CC||15k|10d|mo
+33|ch|||Oranjeweg 42B|9161CC||15j|10f|mo
+34|ch|||Oranjeweg 42B|9161CC||15l|10e|mo
+35|ch|||Oranjeweg 42B|9161CC||15a|10d|mo
+36|ch|||Oranjeweg 42B|9161CC||159|10f|mo
+37|ch|||Oranjeweg 42B|9161CC||159|10i|mo
+38|ch|||Oranjeweg 42B|9161CC||159|10k|mo
+39|ch|||Oranjeweg 42B|9161CC||158|10m|mo
+4|ch|||Oranjeweg 42B|9161CC||15d|zx|mo
+40|ch|||Oranjeweg 42B|9161CC||158|10p|mo
+41|ch|||Oranjeweg 42B|9161CC||158|10t|mo
+42|ch|||Oranjeweg 42B|9161CC||158|10v|mo
+43|ch|||Oranjeweg 42B|9161CC||159|10s|mo
+44|ch|||Oranjeweg 42B|9161CC||159|10t|mo
+45|ch|||Oranjeweg 42B|9161CC||15a|10q|mo
+46|ch|||Oranjeweg 42B|9161CC||15b|10s|mo
+47|ch|||Oranjeweg 42B|9161CC||15b|10y|mo
+48|ch|||Oranjeweg 42B|9161CC||15c|10z|mo
+49|ch|||Oranjeweg 42B|9161CC||15c|10x|mo
+5|ch|||Oranjeweg 42B|9161CC||15f|zx|mo
+50|ch|||Oranjeweg 42B|9161CC||15d|10x|mo
+51|ch|||Oranjeweg 42B|9161CC||15d|10v|mo
+52|ch|||Oranjeweg 42B|9161CC||15e|10v|mo
+53|ch|||Oranjeweg 42B|9161CC||15d|112|mo
+54|ch|||Oranjeweg 42B|9161CC||15f|116|mo
+55|ch|||Oranjeweg 42B|9161CC||15f|114|mo
+56|ch|||Oranjeweg 42B|9161CC||15g|115|mo
+57|ch|||Oranjeweg 42B|9161CC||15g|112|mo
+58|ch|||Oranjeweg 42B|9161CC||15g|114|mo
+59|ch|||Oranjeweg 42B|9161CC||15h|113|mo
+6|ch|||Oranjeweg 42B|9161CC||15g|zy|mo
+60|ch|||Oranjeweg 42B|9161CC||15g|110|mo
+61|ch|||Oranjeweg 42B|9161CC||15h|111|mo
+62|ch|||Oranjeweg 42B|9161CC||15g|11b|mo
+63|ch|||Oranjeweg 42B|9161CC||15h|11b|mo
+64|ch|||Oranjeweg 42B|9161CC||15i|11b|mo
+65|ch|||Oranjeweg 42B|9161CC||15j|11b|mo
+66|ch|||Oranjeweg 42B|9161CC||15j|11b|mo
+67|ch|||Oranjeweg 42B|9161CC||15k|11b|mo
+68|ch|||Oranjeweg 42B|9161CC||15l|119|mo
+69|ch|||Oranjeweg 42B|9161CC||15i|116|mo
+7|ch|||Oranjeweg 42B|9161CC||15g|zz|mo
+70|ch|||Oranjeweg 42B|9161CC||15j|117|mo
+71|ch|||Oranjeweg 42B|9161CC||15j|114|mo
+72|ch|||Oranjeweg 42B|9161CC||15k|115|mo
+73|ch|||Oranjeweg 42B|9161CC||15j|113|mo
+74|ch|||Oranjeweg 42B|9161CC||15k|112|mo
+75|ch|||Oranjeweg 42B|9161CC||15l|113|mo
+76|ch|||Oranjeweg 42B|9161CC||15k|110|mo
+77|ch|||Oranjeweg 42B|9161CC||15k|10y|mo
+78|ch|||Oranjeweg 42B|9161CC||15l|110|mo
+79|ch|||Oranjeweg 42B|9161CC||15k|10w|mo
+8|ch|||Oranjeweg 42B|9161CC||15g|107|mo
+80|ch|||Oranjeweg 42B|9161CC||15l|10y|mo
+81|ch|||Oranjeweg 42B|9161CC||15l|10v|mo
+82|ch|||Oranjeweg 42B|9161CC||15k|10t|mo
+83|ch|||Oranjeweg 42B|9161CC||15l|10t|mo
+84|ch|||Oranjeweg 42B|9161CC||15j|10r|mo
+85|ch|||Oranjeweg 42B|9161CC||15l|10q|mo
+86|ch|||Oranjeweg 42B|9161CC||15i|10p|mo
+87|ch|||Oranjeweg 42B|9161CC||15j|10o|mo
+88|ch|||Oranjeweg 42B|9161CC||15i|10l|mo
+89|ch|||Oranjeweg 42B|9161CC||15k|10k|mo
+9|ch|||Oranjeweg 42B|9161CC||15g|104|mo
+90|ch|||Oranjeweg 42B|9161CC||15k|10n|mo
+91|ch|||Oranjeweg 42B|9161CC||15l|10m|mo
+92|ch|||Oranjeweg 42B|9161CC||15l|10j|mo
+93|ch|||Oranjeweg 42B|9161CC||15m|10m|mo
+94|ch|||Oranjeweg 42B|9161CC||15m|10o|mo
+95|ch|||Oranjeweg 42B|9161CC||15n|10r|mo
+96|ch|||Oranjeweg 42B|9161CC||15n|10u|mo
+97|ch|||Oranjeweg 42B|9161CC||15g|10n|mo
+98|ch|||Oranjeweg 42B|9161CC||15h|10q|mo
+99|ch|||Oranjeweg 42B|9161CC||15i|10t|mo
+Beachvilla's West End|ch||||||12u|y9|mo
+Chalet (nom non renseigné)|ch|||Oranjeweg 63|9161CB||14u|we|mo
+Chalet (nom non renseigné)|ch||||||15t|11g|mo
+De Hoge Stoep|ap|||Schoolstraat 2b|9161BE||12i|12u|mo
+De Lange Dunen|ch||||||153|193|mo
+De Witte Reep|ch||||||153|18q|mo
+Parc Koudenburg|ch||||||15t|14d|mo
+Vakantiepark Boomhiemke|ch|||Jan Roepespad 4|9161CT||15r|122|mo
+‘t Roefke|ch|||Oranjeweg 3a|9161CA||13b|122|mo

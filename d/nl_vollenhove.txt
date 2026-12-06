@@ -1,0 +1,4 @@
+@nl_vollenhove|52.5|5.8|nl|Vollenhove
+Groepsaccommodatie de Follenhoegh|h|||Laan van Toutenburgh 2|8325AV||1df|161|o
+Landgoed Oldruitenborgh|h|||Groenestraat 24|8325AZ||1dw|15u|o
+Chalet (nom non renseigné)|ch||||||1ab|1i8|mo

@@ -1,0 +1,13 @@
+@nl_zaandam|52.3|4.6|nl|Zaandam
+Bastion Hotel Zaandam|h|3|80|Wibautstraat 278|1505HR||zx|1va|o
+Living on Water Nauerna|mh||3||||12i|15v|o
+B&B Heerlijck Slaapen|mh|||Kalverringdijk 19|1509BT||1by|1o2|o
+B&B Hotel Amsterdam-Zaandam|h|||Pieter Lieftinckweg 10|1505HX||zt|1um|o
+Best Western Zaan Inn|h||||||12u|1mq|o
+City Trip Hostels|ah|||Gedempte Gracht 3|1506CA||12v|1qb|o
+Golden Zaan Hotel|h||||||12h|1rt|o
+Inntel Hotels Amsterdam Zaandam|h|||Provincialeweg 102|1506MD||12d|1nz|o
+Zaan Hotel|h|||Ebbehout 22|1507EA||12d|1mu|o
+Zaan Inn|h|||Grenehout 22|1507EB||12t|1mo|o
+Zaanse Hostel|ah|||Westzijde 43|1506EB||13l|1pg|o
+easyHotel Amsterdam Zaandam|h|||Ankersmidplein 2|1506CK||12j|1o9|o

@@ -1,0 +1,19 @@
+@nl_mechelen|50.6|5.7|nl|Mechelen
+Boerderijappartement van Melsen|mh|||Bommerigerweg 38|6281BT||1e1|1r1|o
+Boerenhuis Bommerig|mh|||Bommerigerweg 42|6281BT||1dx|1qz|o
+Buitenplaats De Mechelerhof (Vakantiepark)|h||||||1gt|1s7|o
+De Oude Hamer|h|2||Bommerigerweg 28|6281BS||1f6|1ri|o
+Groepshotel De Heerenhof|h|||Heerenhofweg 9|6281AR||1il|1qc|o
+Herberg 't Voshoes|h|||Schweibergerweg 49|6281NE||1dh|1hg|o
+Hoeve de Plei|h|||Overgeul 1|6281BG||1i5|1op|o
+Hof van Bommerig|mh|||Bommerigerweg 30|6281BT||1en|1qy|o
+Hof van Kleeberg|mh|||Bommerigerweg 10|6281BS||1gr|1rb|o
+Hotel Brull|h|||Hoofdstraat 26|6281BD||1i5|1pl|o
+Magalunas|mh||||||1gl|1ul|o
+Villa Witte Lelie|mh|4||Bommerigerweg 46|6281BT||1dk|1r1|o
+de Elset|mh|||Schreursweg 1|6281NX||1gq|1u4|o
+vakantiewoningen-oudbommerich|mh|||Bommerigerweg 34|6281BT||1e2|1r0|o
+De "Ginsterberg" Vakantiewoningen|ap||4|Kleebergerweg 8|6281NM||1g2|1tu|mo
+Buitenverblijf 't Herfse|ap|||Schweibergerweg 68|6281NJ||1f4|1kg|mo
+Bungalowpark Landsrade|ch||||||1f2|1fh|mo
+Vakantiewoningen Thienen|ap||||||1f5|1qs|mo

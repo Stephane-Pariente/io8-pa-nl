@@ -1,0 +1,94 @@
+@nl_otterlo|51.9|5.6|nl|Otterlo
+De Herberg|mh||2|Westenengerdijk 55|6731EC||1le|17f|o
+B&B Velo-Droom|mh||1|Buurtboslaan 9|6731CX||1id|1bo|o
+'t Witte Hoes / Recept 35|h|||Dorpsstraat 35|6731AS||1k2|1ck|o
+B&B 't Achterhuys|mh|||Bovenweg 2|6731AE||1ld|1c1|o
+Bed & Breakfest|ah||||||1mg|181|o
+Boerderij Mossel (groepsaccommodatie)|mh|||Mosselseweg 2|6731SK||195|18s|o
+Boutique Hotel Sterrenberg / Restaurant Timber|h|4||Houtkampweg 1|6731AV||1k7|1dk|o
+De Houtkamp|h|||Houtkampweg 7|6731AV||1kl|1f2|o
+De Veluwse Wijnhoeve|mh|||Lontweg 1|6731EN||1kp|18q|o
+Grand Cafe Hotel Kruller|h|||Dorpsstraat 19|6731AS||1k0|1c6|o
+Groepsaccommodatie De Boomstronk|mh|||Roekelse Bosweg 3|6731SH||1i1|13x|o
+Hoeve Boer & Bleek|mh|||Beekdalseweg 2|||1id|15v|o
+Kampeerboerderij De Woudegge|mh||||||1ho|14b|o
+de Wever Lodge|h|||Onderlangs 35|6731BK||1j9|1dn|o
+Boshuisje Otterlo|ch|||Koeweg 20-1|6731SJ||1hp|18m|mo
+Buntgras|ch|||Vijverlaan 1-BG19|6731CK||1h3|1ek|mo
+Buntgras 1|ch|||Vijverlaan 1-BG1|6731CK||1gs|1ei|mo
+Buntgras 10|ch|||Vijverlaan 1-BG10|6731CK||1h2|1en|mo
+Buntgras 11|ch|||Vijverlaan 1-BG11|6731CK||1gz|1ei|mo
+Buntgras 12|ch|||Vijverlaan 1-BG12|6731CK||1gy|1ej|mo
+Buntgras 13A|ch|||Vijverlaan 1B-G13A|6731CK||1gx|1ej|mo
+Buntgras 13B|ch|||Vijverlaan 1B-G13B|6731CK||1gw|1ej|mo
+Buntgras 13C|ch|||Vijverlaan 1B-G13C|6731CK||1gv|1eh|mo
+Buntgras 14|ch|||Vijverlaan 1-BG14|6731CK||1gx|1eh|mo
+Buntgras 15|ch|||Vijverlaan 1-BG15|6731CK||1gz|1eg|mo
+Buntgras 16|ch|||Vijverlaan 1-BG16|6731CK||1h0|1ef|mo
+Buntgras 17|ch|||Vijverlaan 1-BG17|6731CK||1h1|1eh|mo
+Buntgras 18|ch|||Vijverlaan 1-BG18|6731CK||1h2|1ei|mo
+Buntgras 20|ch|||Vijverlaan 1-BG2|6731CK||1gt|1ek|mo
+Buntgras 21|ch|||Vijverlaan 1-BG21|6731CK||1h6|1ek|mo
+Buntgras 3|ch|||Vijverlaan 1-BG3|6731CK||1gu|1em|mo
+Buntgras 4|ch|||Vijverlaan 1-BG4|6731CK||1gu|1eo|mo
+Buntgras 5|ch|||Vijverlaan 1-BG5|6731CK||1gv|1er|mo
+Buntgras 6|ch|||Vijverlaan 1-BG6|6731CK||1gw|1eq|mo
+Buntgras 7|ch|||Vijverlaan 1-BG7|6731CK||1gy|1ep|mo
+Buntgras 8|ch|||Vijverlaan 1-BG8|6731CK||1gz|1eo|mo
+Buntgras 9|ch|||Vijverlaan 1-BG9|6731CK||1h1|1eo|mo
+Chalet|ch|||Jeneverbes 11|6731CK||1go|1e3|mo
+Chalet (nom non renseigné)|ch||||||1i2|1am|mo
+Chalet (nom non renseigné)|ch|||Jeneverbes 6|6731CK||1gy|1e2|mo
+Ginkel 1|ch|||Vijverlaan 1-G1|6731CK||1h4|1dv|mo
+Jeneverbes|ch|||Vijverlaan 1-JB16|6731CK||1h1|1e2|mo
+Jeneverbes 1|ch|||Vijverlaan 1-JB1|6731CK||1h0|1dx|mo
+Jeneverbes 10|ch|||Vijverlaan 1-JB10|6731CK||1gv|1e3|mo
+Jeneverbes 11|ch|||Vijverlaan 1-JB11|6731CK||1gs|1e2|mo
+Jeneverbes 12|ch|||Vijverlaan 1-JB12|6731CK||1gt|1e4|mo
+Jeneverbes 13|ch|||Vijverlaan 1-JB13|6731CK||1gr|1e2|mo
+Jeneverbes 14|ch|||Vijverlaan 1-JB14|6731CK||1gs|1e4|mo
+Jeneverbes 15|ch|||Vijverlaan 1-JB15|6731CK||1h2|1e0|mo
+Jeneverbes 17|ch|||Vijverlaan 1-JB17|6731CK||1h3|1e2|mo
+Jeneverbes 18|ch|||Vijverlaan 1-JB18|6731CK||1h2|1e3|mo
+Jeneverbes 19|ch|||Vijverlaan 1-JB19|6731CK||1h0|1e4|mo
+Jeneverbes 2|ch|||Vijverlaan 1-JB2|6731CK||1h1|1dz|mo
+Jeneverbes 20|ch|||Vijverlaan 1-JB20|6731CK||1gz|1e4|mo
+Jeneverbes 21|ch|||Vijverlaan 1-JB21|6731CK||1gz|1e6|mo
+Jeneverbes 22|ch|||Vijverlaan 1-JB22|6731CK||1gw|1e5|mo
+Jeneverbes 23|ch|||Vijverlaan 1-JB23|6731CK||1gx|1e7|mo
+Jeneverbes 24|ch|||Vijverlaan 1-JB24|6731CK||1gv|1e6|mo
+Jeneverbes 25|ch|||Vijverlaan 1-JB25|6731CK||1gv|1e9|mo
+Jeneverbes 26|ch|||Vijverlaan 1-JB26|6731CK||1gt|1e6|mo
+Jeneverbes 27|ch|||Vijverlaan 1-JB27|6731CK||1gu|1e9|mo
+Jeneverbes 28|ch|||Vijverlaan 1-JB28|6731CK||1h6|1e5|mo
+Jeneverbes 29|ch|||Vijverlaan 1-JB29|6731CK||1h8|1e6|mo
+Jeneverbes 3|ch|||Vijverlaan 1-JB3|6731CK||1gy|1dz|mo
+Jeneverbes 30|ch|||Vijverlaan 1-JB30|6731CK||1h9|1e7|mo
+Jeneverbes 31|ch|||Vijverlaan 1-JB31|6731CK||1h8|1e9|mo
+Jeneverbes 32|ch|||Vijverlaan 1-JB32|6731CK||1h6|1e7|mo
+Jeneverbes 33|ch|||Vijverlaan 1-JB33|6731CK||1h6|1e6|mo
+Jeneverbes 34|ch|||Vijverlaan 1-JB34|6731CK||1h3|1e7|mo
+Jeneverbes 35|ch|||Vijverlaan 1-JB35|6731CK||1h4|1ea|mo
+Jeneverbes 36|ch|||Vijverlaan 1-JB36|6731CK||1h5|1ec|mo
+Jeneverbes 37|ch|||Vijverlaan 1-JB37|6731CK||1h6|1ed|mo
+Jeneverbes 38|ch|||Vijverlaan 1-JB38|6731CK||1h5|1ee|mo
+Jeneverbes 39|ch|||Vijverlaan 1-JB39|6731CK||1h5|1ee|mo
+Jeneverbes 4|ch|||Vijverlaan 1-JB4|6731CK||1h0|1e2|mo
+Jeneverbes 40|ch|||Vijverlaan 1-JB40|6731CK||1h4|1ee|mo
+Jeneverbes 41|ch|||Vijverlaan 1-JB41|6731CK||1h3|1ec|mo
+Jeneverbes 42|ch|||Vijverlaan 1-JB42|6731CK||1h2|1e9|mo
+Jeneverbes 43|ch|||Vijverlaan 1-JB43|6731CK||1h0|1e8|mo
+Jeneverbes 44|ch|||Vijverlaan 1-JB44|6731CK||1gy|1e9|mo
+Jeneverbes 45|ch|||Vijverlaan 1-JB45|6731CK||1gx|1ea|mo
+Jeneverbes 46|ch|||Vijverlaan 1-JB46|6731CK||1gv|1eb|mo
+Jeneverbes 47|ch|||Vijverlaan 1-JB47|6731CK||1gu|1ee|mo
+Jeneverbes 48|ch|||Vijverlaan 1-JB48|6731CK||1gt|1ee|mo
+Jeneverbes 49|ch|||Vijverlaan 1-JB49|6731CK||1gr|1ef|mo
+Jeneverbes 5|ch|||Vijverlaan 1-JB5|6731CK||1gx|1e0|mo
+Jeneverbes 7|ch|||Vijverlaan 1-JB7|6731CK||1gv|1e1|mo
+Jeneverbes 8|ch|||Vijverlaan 1-JB8|6731CK||1gw|1e3|mo
+Jeneverbes 9|ch|||Vijverlaan 1-JB9|6731CK||1gu|1e1|mo
+Lorkenbos - Noord - Zuid|ch|||Mosselsepad 64|6731SM||1gv|19l|mo
+Natuurpark Hoefbos|ch||||||1ln|1c5|mo
+Park Berkenrhode|ch||||||1jo|z4|mo
+Resort Valley|ch||||||1jp|100|mo

@@ -1,0 +1,6 @@
+@nl_oldeberkoop|52.8|6.0|nl|Oldeberkoop
+Bed en Breakfast Livada|mh||3|Molenhoek 19|8421PK||12q|yh|o
+Bed & Breakfast De Lindevallei|mh|||De Weeme 12B|8421DB||11n|130|o
+Linde Hoeve|mh|||Stellingenweg 19|8421DA||x4|vc|o
+Logis Hotel Lunia|h||||||12m|z0|o
+De Lindevallei|ch|||De Weeme 12B|8421DB||11m|137|mo

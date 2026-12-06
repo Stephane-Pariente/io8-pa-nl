@@ -1,0 +1,10 @@
+@nl_warmond|52.0|4.3|nl|Warmond
+Bed & Breakfast Merenwijk|mh||||||1e3|1l1|o
+Boutique B&B Huys Oud Teylingen|mh|||Dorpsstraat 73|2361AV||1j0|1l8|o
+Kaag Resort|h||||||1gs|1j1|o
+Las Flores|mh||||||1jk|1lf|o
+Warmond Buiten|mh|||Langebrug 1|2362XA||1f8|1uf|o
+EuroParcs Kagerplassen|ch|||Boekhorsterweg 21|2362AH||1k1|1ze|mo
+Hoflee|ch||||||1m5|1og|mo
+Jachthaven/kampeerterrein de Dinsdagse Wetering|ch||||||1lc|1mq|mo
+Rianto|ch|||Oosteinde 11a|2361HB||1lt|1na|mo

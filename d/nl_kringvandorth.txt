@@ -1,0 +1,4 @@
+@nl_kringvandorth|52.1|6.1|nl|Kring van Dorth
+De Tuin van Dorth|mh|||Bathmenseweg 10|7216PB||x1|1bw|o
+Stayokay Gorssel|ah|||Dortherweg 34|7216PT||y8|19c|o
+De Vlinderhoeve|ch||||||x5|18i|mo

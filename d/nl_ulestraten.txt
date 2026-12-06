@@ -1,0 +1,4 @@
+@nl_ulestraten|50.7|5.6|nl|Ulestraten
+B&B Hoeve Waterval|h||||||1ha|1d7|o
+B&B Huisje Boompje Vliekje|mh|||Vliek 3|6235NR||1k4|1c1|o
+Vakantiewoningen De Biesenberg|ch||||||1i6|1a7|mo

@@ -1,0 +1,11 @@
+@nl_mijdrecht|52.0|4.7|nl|Mijdrecht
+Hotel Mijdrecht Marickenland|h|4|61|Provinciale weg 3|3641RS||1o1|1cg|o
+Groene Hart Camping|mh||||||1gm|10l|o
+Molenland|ch||||||1ev|13f|mo
+Montana Residence|ch||||||1fc|12o|mo
+Park Beau Rivage I|ch||||||1eu|11n|mo
+Park Beau Rivage II|ch||||||1ed|12d|mo
+Park Kromme Mijdrecht|ch||||||1em|11y|mo
+Park Verheijen|ch||||||1ek|12g|mo
+Park Zomerlust|ch||||||1dw|130|mo
+Park Zomerlust|ch||||||1dd|13w|mo

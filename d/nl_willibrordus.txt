@@ -1,0 +1,17 @@
+@nl_willibrordus|12.1|-69.2|nl|Willibrordus
+Siberie Apartments|h|4|2|Kaya Sta Brigitta 8|||111|142|o
+Cas Bon Bini|ah|||Villapark Fontein B47|||13v|13g|o
+Cas Iguana|ah|||Villapark Fontein B48|||13u|13h|o
+La Perla Curaçao|mh|||Villapark Fontein B10|||14a|13i|o
+Appartement touristique (nom non renseigné)|ap||||||13h|13d|mo
+Appartement touristique (nom non renseigné)|ap||||||146|13k|mo
+C14|ch|||Villapark Fontein|||147|135|mo
+C14 Villa Flamingo|ap|||Villapark Fontein C14|||147|136|mo
+Chalet (nom non renseigné)|ch|||Villapark Fontein BB04|||146|12z|mo
+Chalet (nom non renseigné)|ch|||Villapark Fontein|||13o|139|mo
+La Pura Vida|ap|||Villapark Fontein C18|||14b|130|mo
+Paradise Apartments Curaçao|ap|||Villapark Fontein C27|||14g|133|mo
+Sonrisa Curaçao, holiday apartments|ap|||Villapark Fontein B39|||147|13c|mo
+The Driftaway|ch|||Villapark Fontein A79|||13s|133|mo
+Villa CinSu|ap|||Fontein A39|||13p|13k|mo
+Villa The Green Mile|ch|||Villapark Fontein BB 11|||149|12s|mo

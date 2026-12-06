@@ -1,0 +1,5 @@
+@nl_posterholt|51.0|5.9|nl|Posterholt
+B & B Postelly|mh||1|Heinsbergerweg 9a|6061AG||wl|12b|o
+Hotel Restaurant Roerdalen|h|||Heinsbergerweg 1|6061AG||wr|127|o
+Kampeerboerderij Holsterhof|mh|||Paalderweg 2|6061NV||11s|12y|o
+Landal Landgoed Aerwinkel|ap||||||xh|u8|mo

@@ -1,0 +1,59 @@
+@nl_maastricht|50.7|5.5|nl|Maastricht
+NH Maastricht Hotel|h||275|Forum 110|6229GV||12a|1nd|o
+Grand Hotel de l'Empereur|h|4|149|Stationsstraat 2|6221BP||15n|1kt|o
+Kruisherenhotel|h|5|60|Kruisherengang 19|6211NW||15b|1f2|o
+Hotel Au Quartier|h||14|Kapoenstraat 32|6211KW||14q|1gu|o
+Cousins Boutique Hotel|h||7|Capucijnengang 12|6211RV||163|1fy|o
+20260409 easyHotel Maastricht City Centre|h|||Het Bat 12|6211EX||152|1i4|o
+Alex|h|||Stationsstraat 17A|||15j|1kl|o
+Au Lion d'Or|h|||Hoogbrugstraat 16|6221CR||14y|1jz|o
+B&B Villaloca|mh|||Brusselseweg 488|6219NP||19p|1bv|o
+Bastion Hotel Maastricht Centrum|h|4||Boschstraat 27|6211AS||174|1gu|o
+Beaumont|h|||Lage Barakken 10|||15l|1js|o
+Botel Maastricht|ah|||Maasboulevard 95|||14e|1iq|o
+Botticelli|h|||Papenstraat 11|6211LG||152|1gc|o
+Boutique Hotel Grote Gracht|h|||Grote Gracht 56|6211SX||15w|1g4|o
+Crowne Plaza|h||||||14v|1j2|o
+De Poshoorn|h|||Stationsstraat 47|6221BN||15i|1jw|o
+Derlon|h|||Onze Lieve Vrouweplein 6|6211HD||153|1ho|o
+Ferme Maastricht B&B|mh|||Demertstraat 112|6227AT||12u|1pk|o
+Fitz Roy Urban Hotel, Bar & Garden|h|||Boschstraat 70|6211AX||16n|1gq|o
+Garner Hotel Maastricht by IHG|h|||P. de Coubertinweg 3|6225XT||181|1o8|o
+Hoogenweerth suites|h||||||xu|1jh|o
+Hotel Beez|h|||Boschstraat 104-106|6221AZ||16c|1gr|o
+Hotel Bigarré|h|||van Hasseltkade 8|6211CC||16r|1hr|o
+Hotel Du Casque|h|||Helmstraat 14|6211TA||15r|1gh|o
+Hotel In den Hoof|h||||||13g|1v2|o
+Hotel Les Charme|h|||Lenculenstraat 18|6211KR||14s|1gg|o
+Hotel Mabi|h|||Kleine Gracht 24|6211CB||16e|1hd|o
+Hotel Monastère|h||||||16p|1gu|o
+Hotel Pastis|h|||Luikerweg 1|6212ET||12z|1g6|o
+Hotel Sansa|h|||Alexander Battalaan 45|6221CB||15n|1kj|o
+Hotel Sint Jacob|h||||||152|1gk|o
+Hotel Trash Deluxe|h|||Boschstraat 55|6211AT||16x|1gu|o
+Hotel d'Orangerie|h|||Kleine Gracht 4|6221CB||16h|1hq|o
+KABOOM Maastricht|h|||Stationsplein 1|6221BT||15i|1kv|o
+Kasteel Vaeshartelt|h||||||1dv|1qr|o
+Le Virage|h|||Cortenstraat 2B|6211HT||14u|1hi|o
+Leonardo Boutique|h|||Stationsstraat 40|||15m|1kb|o
+M-building|mh||||||14p|1b6|o
+Maison Maastricht|h|||Boschstraat 76|6211AX||16k|1gq|o
+Matuchi|h|||Kleine Gracht 34|6211CB||16b|1h8|o
+Merrett|h||||||169|1gy|o
+Novotel|h|||Sibemaweg 10|||14a|1ol|o
+Rozemarijn|mh||||||162|1ru|o
+Saillant Hotel Maastricht|h|||Vrijthof 32|6211LE||15k|1g3|o
+Stayokay Maastricht|ah|||Maasboulevard 101|6211JW||13w|1iv|o
+Teaching Hotel|h|||Bethlehemweg 2|6222BM||1an|1ml|o
+Teikyo|mh|||Brouwersweg 100|6216EG||158|1ao|o
+The Green Elephant|ah|||Sint Maartenslaan 11|6221AV||161|1kg|o
+The Social Hub|h|||Sphinxcour 9A|6211XZ||17g|1gn|o
+Townhouse Apartments Maastricht|h|||Sint Maartenslaan 6|||164|1kg|o
+Townhouse Hotel|h|||Sint Maartenslaan 5|6221AV||162|1kj|o
+Van der Valk Maastricht|h|||Nijverheidsweg 35|6227AL||13i|1p5|o
+Van der Valk Maastricht-Maas|h|||Limburglaan 4|6229GA||135|1k6|o
+Wyck-End|h|||Stationsstraat 29|||15j|1kb|o
+Zenden Design Hotel|h|||Sint Bernardusstraat 5|6211HK||14r|1hy|o
+de la Bourse|h|||Markt 37|6211CK||167|1h6|o
+Bakker & Bed|ap|||Stenenbrug 3|6211HP||14o|1hh|mo
+Dormio Resort Maastricht|ch||||||16r|14j|mo

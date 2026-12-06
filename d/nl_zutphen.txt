@@ -1,0 +1,8 @@
+@nl_zutphen|52.0|6.0|nl|Zutphen
+B&b - 119|mh||3|Laarstraat 119|7201CD||13f|1kn|o
+De Patrones|mh||1|Spittaalstraat 68|7201EE||12a|1jn|o
+'s Gravenhof|h|||'s Gravenhof 6|7201DN||12t|1hy|o
+Broederenklooster|h|||Rozengracht 3|7201JL||13o|1i9|o
+Café Hotel De Prins|h|||Marspoortstraat 19|7201JA||13c|1hj|o
+Fletcher Resort-Hotel Zutphen|h|||De Stoven 37|7206AZ||yk|1ne|o
+Het Sfeerboerderijtje|mh||||||102|1de|o

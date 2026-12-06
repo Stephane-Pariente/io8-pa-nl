@@ -1,0 +1,5 @@
+@nl_velsenzuid|52.3|4.5|nl|Velsen-Zuid
+Fletcher Hotel-Resort Spaarnwoude|h|||Oostbroekerweg 17|1981LR||11p|1da|o
+Plantage Rococo|h|||Rijksweg 116|1981LD||179|159|o
+Villa Zomerdijk|mh|||Genieweg 1|1981LN||140|1g9|o
+EuroParcs Buitenhuizen|ch||||||10c|1lg|mo

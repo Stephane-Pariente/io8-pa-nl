@@ -1,0 +1,11 @@
+@nl_noorbeek|50.6|5.6|nl|Noorbeek
+De Perelaar|mh||||||1fl|1aq|o
+Herberg Sint Brigida|h|||Dorpstraat 36|6255AN||1b2|1n8|o
+Hotel Bon Repos|h|||Bovenstraat 17|6255AT||1b9|1nm|o
+Hotel de Plank|h|||Schilberg 22|6255NR||1az|1vh|o
+Vlinderhöfke|h||||||1i4|1ab|o
+Walnut Lodge Bed & Breakfast|mh|||Bovenstraat 2|6255AV||1b4|1na|o
+Wien ies Wien|mh|||Schey 13-17|6255NL||1bs|1r1|o
+Bungalowpark Het Busschelke|ch||||||1ai|1o6|mo
+Domein de Waufsberg|ch||||||1d0|1td|mo
+paNOORama|ap||||||1bt|1kd|mo

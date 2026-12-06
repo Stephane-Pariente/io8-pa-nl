@@ -1,0 +1,5 @@
+@nl_bunnik|51.9|5.0|nl|Bunnik
+Postillion|h|3|79|Baan van Fectio 1|3981HZ||18u|1l0|o
+Stayokay Utrecht-Bunnik|ah|||Rhijnauwenselaan 14b|3981HH||1az|1d7|o
+Chalet (nom non renseigné)|ch||||||15b|1g6|mo
+Pipowagen Vlierefluit|ch||||||156|1ga|mo

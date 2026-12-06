@@ -1,0 +1,5 @@
+@nl_bilthoven|52.0|5.1|nl|Bilthoven
+Bed and Breakfast|mh||1|Julianalaan 240|3722GW||10v|y7|o
+B&B Bilthoven|mh|||Prins Hendriklaan 91|3721AR||zi|s0|o
+De Spar|ch|||Koudelaan 13|3723ME||1d6|we|mo
+Résidence Lage Vuursche|ch|||Koudelaan 25|3723ME||1cx|vw|mo

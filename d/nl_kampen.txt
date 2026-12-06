@@ -1,0 +1,9 @@
+@nl_kampen|52.4|5.7|nl|Kampen
+B&B IJsselhuys|mh|||IJsselkade 55|8261AG||18g|1o1|o
+Boetiekhotel Kampen|h|||IJsselkade 20|8261AB||17k|1p6|o
+De Ereprijs Bed and Breakfast|mh|||Ereprijs 18|8265GP||16f|1i4|o
+De Zevenster|mh|||Oudestraat 4|8261CP||175|1p2|o
+Gildenhuisje|mh||||||17x|1n7|o
+Hotel van Dijk|h|3|||||17r|1oy|o
+B&B PolderPoort|ap|||Henk Steenbeekhof 33|8264BZ||17f|1g6|mo
+De IJssel Eilanden|ch|||Flevoweg 90|8265PL||124|19k|mo

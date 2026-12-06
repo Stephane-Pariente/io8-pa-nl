@@ -1,0 +1,35 @@
+@nl_arnhem|51.8|5.6|nl|Arnhem
+ibis Styles|h||145|Willemsplein 25|6811KB||1f1|2c4|o
+Bastion Hotel Arnhem|h|4|129|Eusebiusplein 1A|6811HE||1d8|2dt|o
+Hotel Haarhuis|h|4|127|Stationsplein 1|6811KG||1ew|2bx|o
+Hôtel Nouvelle|h||12|Rijnstraat 74|6811EZ||1ee|2cg|o
+De Burgemeester van Arnhem|mh||4||||1gq|2b4|o
+Adelaerthoeve|mh|||Koningsweg 24B|6816TD||1u2|268|o
+Bed & Breakfast 't Nieuwe Plein|mh|||Nieuwe Plein 22A|6811KR||1en|2cb|o
+Bed & Breakfast Drijfpaleis|mh||||||1eh|2ak|o
+Bed and Breakfast Molenbeke|mh|||Adolf van Nieuwenaarlaan 28|6824AN||1fk|2jd|o
+Buitenplaats Petersburg|h|||Deelenseweg 3|6816TR||1ud|27e|o
+City Gîte|mh|||Spijkerstraat 104A|6828DN||1eo|2gj|o
+De Vildtgaard|mh|||Koningsweg 23|6816TD||1so|241|o
+Dudok Studio's|h|||Koningstraat 7-6|6811DE||1ei|2e8|o
+Groot Warnsborn|h|||Bakenbergseweg 277|6816VP||1mg|21q|o
+Holiday Inn Express Arnhem|h||||||1e3|2cn|o
+Hotel Arnhem Centraal|h|||Willemsplein 18|6811KB||1ez|2cf|o
+Hotel Blanc|h|||Coehoornstraat 4-8|6811LA||1ew|2bn|o
+Hotel Modez|h|||Elly Lamakerplantsoen 4|6822BZ||1fn|2fx|o
+Hotel Molendal|h|||Cronjéstraat 15|6814AG||1fn|2d0|o
+Hotel Papendal|h|||Papendallaan 3|6816VD||1mf|1qd|o
+NH Rijnhotel|h|4|||||1f1|275|o
+Nasrin|ah||||||1a9|2cq|o
+Pension Warnsborn|mh|||Schelmseweg 1|6816PA||1ji|25l|o
+Postillion|h|||Europaweg 25|6816SL||1o0|2jt|o
+Stadsboerderij de Teerplaats|mh|||Zijpendaalseweg 40|6814CL||1hy|2a7|o
+Stayokay Arnhem|ah|||Diepenbrocklaan 27|6815AH||1js|2f9|o
+The Church|h|||Spoorwegstraat 10|6828AS||1f8|2f5|o
+Tranquil Green Retreat|mh|||Albert Neuhuysstraat 20|6813GX||1if|24h|o
+Van der Valk|h|||Amsterdamseweg 505|6816VK||1nj|1ox|o
+Apartment Sandra|ap|||Waalstraat 89|6826BM||1fa|2n5|mo
+Chaletpark Lindenhof|ch||||||1lh|1je|mo
+EuroParcs De Hooge Veluwe|ch|||Koningsweg 14|6816TC||1s4|20p|mo
+Kazemat Koningsweg|ch|||Radarpad 60|6816TP||1tm|24r|mo
+Speedy Gonzales|ch||||||1no|1sa|mo

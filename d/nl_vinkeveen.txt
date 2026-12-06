@@ -1,0 +1,11 @@
+@nl_vinkeveen|52.1|4.8|nl|Vinkeveen
+Groepsaccomodatie Het Droogdok|ah|||Herenweg 148B|3645DT||wp|11p|o
+Hotel Borger|h|||Herenweg 240|3645DW||xt|10j|o
+Hotel Café 't Meertje|h|||Achterbos 101|3645CC||z6|xs|o
+Leonardo Hotel|h|||Groenlandse kade 1|3645BA||y8|1ei|o
+Lucky Lake Hostel|ah|||Vinkenkade 75|3645AP||16d|199|o
+VVP Verhuur/Visserslust|mh||||||11a|19d|o
+Villa Lokeend|h|||Groenlandse kade 61|3645BB||10e|1dd|o
+Hôtel (nom non renseigné)|h||||||129|1b8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||wg|128|mo
+Recreatiepark Zonneweide|ch|||Waverveense pad 15|3645CL||y4|w1|mo

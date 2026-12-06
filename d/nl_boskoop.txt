@@ -1,0 +1,7 @@
+@nl_boskoop|51.9|4.5|nl|Boskoop
+Boerderij Reliersdam|mh||||||1g9|1pc|o
+De Wijnberg|mh||||||1ge|12o|o
+Het Oude Rijnhuis|mh||||||1jy|1ko|o
+Kortmann Logies|mh||||||1oq|1gp|o
+Logejo|mh|||Hoogeveenseweg 5H|2771TA||1cu|115|o
+Cozy complete boathouse|ch|||Insteek 58E|2771AB||1hf|1i9|mo

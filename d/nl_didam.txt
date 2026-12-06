@@ -1,0 +1,5 @@
+@nl_didam|51.8|5.9|nl|Didam
+Campanile Hotel|h||||||13b|1ec|o
+De Harmonie|h|||Kerkstraat 2|6941AG||12t|1rd|o
+Guesthouse Banja Hollandia|mh||||||11d|1g2|o
+Foxheuvel vakantieverblijf|ap|||Foxheuvelstraat 9|6941RJ||16z|1iq|mo

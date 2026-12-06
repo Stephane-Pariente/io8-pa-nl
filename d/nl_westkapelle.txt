@@ -1,0 +1,6 @@
+@nl_westkapelle|51.4|3.3|nl|Westkapelle
+Boutique Hotel Charley's|h||||||zd|12l|o
+Hotel Kaap West|h|||Joossesweg 35|4361KG||ws|16w|o
+Pieter de Coninck|h|||Noordkerkepad 10A|4361CK||zv|149|o
+Chalet (nom non renseigné)|ch||||||11l|1ez|mo
+Vakantiepark de Boomgaard|ch|||Korte Prelaatweg 2|4361JM||10x|17z|mo

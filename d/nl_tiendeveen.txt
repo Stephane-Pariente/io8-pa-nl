@@ -1,0 +1,7 @@
+@nl_tiendeveen|52.6|6.4|nl|Tiendeveen
+B&B Olde Skoele|mh|||Schoolweg 13|7936PE||14o|14m|o
+Camping de Stal|mh||||||1ct|17z|o
+Hotel Martensplek|h|||Haarweg 22|7936TP||18s|19j|o
+Chalet (nom non renseigné)|ch||||||1cs|18b|mo
+Chalet (nom non renseigné)|ch||||||1ce|184|mo
+Chalet (nom non renseigné)|ch||||||1d5|184|mo

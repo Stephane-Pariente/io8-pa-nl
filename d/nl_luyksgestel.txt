@@ -1,0 +1,4 @@
+@nl_luyksgestel|51.1|5.1|nl|Luyksgestel
+De Drie Linden|h||18||||1gs|1p5|o
+Bed & Breakfast de Mert|mh|||Mert 5|5575AW||1go|1qa|o
+De Postelhoef|h|||Boscheind 73|5575AA||1dt|1iy|o

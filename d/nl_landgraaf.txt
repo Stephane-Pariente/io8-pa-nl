@@ -1,0 +1,5 @@
+@nl_landgraaf|50.7|5.9|nl|Landgraaf
+Sporthotel Landgraaf|h|4|100|Witte Wereld 1|6372VG||1cd|xb|o
+Armati|h||||||193|ye|o
+Landgoed Overste Hof|h|3||Overstehofweg 14|6372VG||1dw|z8|o
+Winselerhof|h|||Tunnelweg 99|6372XH||1bv|zy|o

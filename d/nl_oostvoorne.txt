@@ -1,0 +1,10 @@
+@nl_oostvoorne|51.8|3.9|nl|Oostvoorne
+'t Wapen van Marion|h|||Zeeweg 60|3233CV||ww|1fy|o
+Bed en Breakfast Van Marion|mh||||||w0|1gh|o
+Motel "Oostvoorne"|mo||||||w6|1k1|o
+Bosland 1|ch||||||z0|1s7|mo
+Bosland 2|ch|||Gorslaan 2|3233XC||yv|1sw|mo
+Bosland 3|ch||||||z2|1td|mo
+Brunotti Beachclub|ch|||Noordoever Oostvoornse Meer 3|3233NC||10v|1dz|mo
+Chalet (nom non renseigné)|ch||||||110|1dz|mo
+Samuel Naardenhuis|ch||||||10z|1nm|mo

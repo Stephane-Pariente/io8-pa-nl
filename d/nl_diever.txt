@@ -1,0 +1,8 @@
+@nl_diever|52.7|6.2|nl|Diever
+Burgers & Buitenlui|mh||8|Hoofdstraat 15|7981AC||180|vq|o
+B&B Kamer 7|mh||5|Kalteren 7|7981LR||17g|s9|o
+B&B Aangenaam Olde Horst|mh|||Hoofdstraat 29|7981AC||17n|w3|o
+Groepsaccommodatie "Het Kasteel"|mh|||Kasteel 19|7981AN||17e|z8|o
+Huntershof|mh|||Van Osstraat 2|7981CA||17b|xo|o
+Landhotel Diever|h||||||18c|11p|o
+Oldendieverhof|mh|||Oldendiever 5|7981LT||15q|w8|o

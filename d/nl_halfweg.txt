@@ -1,0 +1,3 @@
+@nl_halfweg|52.2|4.6|nl|Halfweg
+De Keizerskroon|h|||Amsterdamsestraatweg 38|1165MA||1f0|17a|o
+EuroParcs Spaarnwoude|ch|||Zuiderweg 2|1165NA||1id|16o|mo

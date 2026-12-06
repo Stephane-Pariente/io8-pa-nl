@@ -1,0 +1,8 @@
+@nl_groesbeek|51.6|5.7|nl|Groesbeek
+De Pastorie|mh||3||||1ch|23d|o
+B&B Weidezicht|mh||||||1e8|1rj|o
+Hotel de Oude Molen|h|||Molenweg 48|6561AK||1f4|1t7|o
+Resort De Zeven Heuvelen|h||||||1ei|1uu|o
+Woeste Hoogte|mh|||Biesseltsebaan 12|||1e0|1hm|o
+de Wolfsberg|h|||Mooksebaan 12|6562KB||1ck|1qz|o
+Chalet (nom non renseigné)|ch||||||181|23g|mo

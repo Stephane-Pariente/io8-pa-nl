@@ -1,0 +1,4 @@
+@nl_dongen|51.5|4.8|nl|Dongen
+Aanloop|mh||||||wd|16v|o
+Bed and Breakfast Dongen|mh|||Dorpspad 16|5102XT||116|wu|o
+Bos & Bed|mh|||Hogekant 10|5104PB||wf|16g|o

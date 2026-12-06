@@ -1,0 +1,6 @@
+@nl_burgerbrug|52.6|4.5|nl|Burgerbrug
+Chalet (nom non renseigné)|ch||||||18p|1a9|mo
+Maison d'hôtes (nom non renseigné)|mh|||Belkmerweg 21|1754GB||17h|1cf|mo
+Maison d'hôtes (nom non renseigné)|mh|||Grote Sloot 34|1754JE||14m|1jw|mo
+Maison d'hôtes (nom non renseigné)|mh|||Grote Sloot 78|1754JH||155|1kc|mo
+Vakantiepark Zijpersluis|ch|||Ruigeweg 6a|1754HA||16h|1gj|mo

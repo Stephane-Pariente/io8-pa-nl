@@ -1,0 +1,4 @@
+@nl_termunterzijl|53.2|6.9|nl|Termunterzijl
+Hotel Termunterzijl|h|||Mello Coendersbuurt 39|9948PN||s3|117|o
+Pension 't Viskerhoes|mh|||Mello Coendersbuurt 27|9948PM||ru|10p|o
+De Dijkhuisjes|ch||||||sj|118|mo

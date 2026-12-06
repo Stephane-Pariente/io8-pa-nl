@@ -1,0 +1,11 @@
+@nl_oosterhout|51.5|4.6|nl|Oosterhout
+Heuvelsuites|h||3|Heuvelstraat 6|4901KC||13s|1za|o
+Zzzuite25|mh||1|Bredaseweg 25|4901KN||13m|1y1|o
+B&B Ut Hoeveneind|mh|||Hoeveneind 130|4904SL||101|1ph|o
+Buitenhuis Teteringen|mh|||Meerberg 2A|4904SM||11c|1mk|o
+Gr8 Hotel Oosterhout|h|||Beneluxweg 1|4904SJ||za|22q|o
+Hotel Café 't Zonneke|h||||||13m|21q|o
+Hotel Oosterhout|h|||Waterlooplein 50|4901EN||14i|20u|o
+Hôtel (nom non renseigné)|h||||||11u|1jk|mo
+Katjeskelder|ch||||||10e|1ry|mo
+Landgoed Bergvliet|ch||||||11u|1iz|mo

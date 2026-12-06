@@ -1,0 +1,6 @@
+@nl_hellevoetsluis|51.7|3.9|nl|Hellevoetsluis
+Cape Helius Beachhotel & Resort|h|3||Nieuwe Zeedijk 1|3221LZ||y1|1q5|o
+De Schone Woerd|h|||Westdijk 21|3222ER||12s|1ip|o
+Logement Hellevoetsluis|mh|||Westdijk 31|3222ER||13b|1j8|o
+Resort Città Romana|ch|||Parkweg 1|3221LV||11g|1ht|mo
+Resort Poort van Zeeland|ch||||||129|1ga|mo

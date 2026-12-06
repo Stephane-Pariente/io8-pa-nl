@@ -1,0 +1,7 @@
+@nl_witteveen|52.7|6.5|nl|Witteveen
+Hotel Het Witte Veen|h|2|25|K. Brokweg 16|9439TC||v0|15q|o
+B&B in't Groen|mh|||Mej. A. Talmaweg 4|9439PE||vj|199|o
+Bed & Breakfast ﻿﻿﻿Buitenwereld|mh|||Mr. J.B. Kanweg 31|9439TD||wv|197|o
+Groepsaccommodatie Orvelter Hof|mh|||Mr. J.B. Kanweg 7A|9439TD||10n|1ah|o
+Chalet (nom non renseigné)|ch||||||t1|ti|mo
+Landal Orveltermarke|ch|||Mr. J.B. Kanweg 3|9439TD||11f|193|mo

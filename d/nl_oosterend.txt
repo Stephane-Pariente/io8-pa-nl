@@ -1,0 +1,56 @@
+@nl_oosterend|52.9|4.7|nl|Oosterend
+Wad 'n zicht|mh||2|Ankerstraat 33|1794BH||1f1|1do|o
+Prins Hendrik Hotel & Bugalowpark|h|||Stuifweg 13|1794HA||1np|1iq|o
+'t Roefke|ch|||Duinweg Oosterend 32-5|8897HB||3we|59j|mo
+Albatros|ch|||Oosterend 63K|8897HX||3we|59q|mo
+Alexander|ap|||Oosterend 35-4|8897HX||3w2|58g|mo
+Amalia|ap|||Oosterend 35-3|8897HX||3w2|58h|mo
+Antsje fan Jan|ch|||Duinweg Oosterend 4|8897HB||3vw|55w|mo
+Beach House|ch||||||3vp|54d|mo
+Blik Oer 't Wad|ap|||Oosterend 61A-11|8897HX||3w8|59p|mo
+Bossant|ap|||Oosterend 61a|8897HX||3w7|59o|mo
+Castor|ch|||Lijkweg 3-2|8897HC||3w5|584|mo
+Cranberry Oosterend|ap|||Oosterend 61A-5|8897HX||3wb|59m|mo
+Daaldersplak|ap|||Oosterend 59A|8897HX||3w6|59d|mo
+De Boschplaat|ap|||Badweg Oosterend 4-1|8897HD||3wd|599|mo
+De Dwergstern|ch|||Oosterend 63F|8897HX||3wa|59v|mo
+De Grutto|ap|||Oosterend 61A-12|8897HX||3w8|59n|mo
+De Noordse Stern|ch|||Oosterend 63E|8897HX||3w9|59u|mo
+De Oeltjes|ch|||Oosterend 63T|8897HX||3wa|59z|mo
+De Oostkamer|ap|||Oosterend 61A-9|8897HX||3w9|59o|mo
+De Stins|ch|||Oosterend 63Y|8897HX||3w8|5a0|mo
+De Strandjutter|ch|||Oosterend 63P|8897HX||3we|5a0|mo
+De Wierschuur|ap|||Dwarsdijk 2|8897HE||3w5|5dz|mo
+De Zeekaap|ap|||Duinweg Oosterend 32-3|8897HB||3wg|59e|mo
+De Zeereep|ap|||Duinweg Oosterend 32-2|8897HB||3wg|59f|mo
+De Zilte Rus|ap|||Oosterend 61A|||3w9|59n|mo
+Eagwiid|ch|||Oosterend 13|8897HW||3vx|56d|mo
+Eb en Vloed|ch|||Oosterend 63N|8897HX||3wd|59x|mo
+Elisabeth Stout|ch|||Duinweg Oosterend 6|8897HB||3vw|562|mo
+Heidelôn|ch|||Oosterend 63S|8897HX||3wb|59y|mo
+Hoogtij|ch|||Oosterend 63Z|8897HX||3we|59s|mo
+Huisje Oosterend 1|ch|||Oosterend 1-1|8897HW||3vp|53w|mo
+India|ch|||Oosterend 7|8897HW||3vv|55s|mo
+Maamke|ch|||Oosterend 7-1|8897HW||3vv|55t|mo
+Om Aest - Kaapsdûne|ch|||Oosterend 4|8897HZ||3vr|57r|mo
+Om Aest - Schipsdûne|ch|||Oosterend 6A|8897HZ||3vv|57t|mo
+Oosterom|ap|||Oosterend 61A-10|8897HX||3w8|59p|mo
+Oud Oost|ch|||Oosterend 63I|8897HX||3wc|59q|mo
+Ouwe Tun|ch|||Oosterend 63W|8897HX||3w8|5a4|mo
+Pollux|ch|||Lijkweg 3-3|8897HC||3w5|583|mo
+Residentie Dicht bij Zee|ch|||Duinweg Oosterend 26|8897HB||3wf|58y|mo
+Roversnest|ch|||Oosterend 63C|8897HX||3w7|59t|mo
+Siele Salt Ien|ch|||Oosterend 63Q|8897HX||3wc|5a1|mo
+Siele Salt Twa|ch|||Oosterend 63V|8897HX||3wa|5a2|mo
+Sud Diken|ch|||Oosterend 63M|8897HX||3wg|59r|mo
+Vakantiehuis Helmpolle|ch|||Oosterend 63L|8897HX||3wg|59p|mo
+Vakantiepark Tjermelân|ch|||Oosterend 2|8897HZ||3vj|54m|mo
+Veerhaven Voorhuis|ch|||Oosterend 15-1|8897HW||3vx|56g|mo
+Wadhuske|ap|||Oosterend 35-2|8897HX||3w2|58i|mo
+WadsEb|ch|||Oosterend 3|8897HW||3vn|54i|mo
+Zee van Tijd|ap|||Duinweg Oosterend 32-4|8897HB||3wf|59e|mo
+Zeeden|ch|||Oosterend 63G|8897HX||3wb|59u|mo
+Zeezout|ch|||Oosterend 63J|8897HX||3wd|59t|mo
+Zilte Zee|ap|||Duinweg Oosterend 32-1|8897HB||3wf|59g|mo
+Zilvermeeuw Achterhuis|ch|||Duinweg Oosterend 18-1|8897HB||3we|588|mo
+Zilvermeeuw Voorhuis|ch|||Duinweg Oosterend 18|8897HB||3wd|589|mo

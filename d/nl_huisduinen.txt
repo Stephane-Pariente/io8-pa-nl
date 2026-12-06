@@ -1,0 +1,4 @@
+@nl_huisduinen|52.8|4.6|nl|Huisduinen
+The Baron Crown|h||6|Duinweg 34|1789AS||168|10v|o
+Grand Hotel Beatrix|h|||Badhuisstraat 2|1789AK||16n|ya|o
+Het Torentje|ap|||Zeeweg 10|1789AC||168|xq|mo

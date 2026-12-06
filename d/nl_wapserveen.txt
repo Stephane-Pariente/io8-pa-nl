@@ -1,0 +1,5 @@
+@nl_wapserveen|52.7|6.0|nl|Wapserveen
+Bed & Breakfast Ayo|mh|||van Helomaweg 1|8351HT||x2|1j6|o
+De Kalverweide|ch||||||ss|1ez|mo
+De Vier Eiken|ap|||Oosteinde 14|8351HB||102|20p|mo
+De Vier Eiken|ch||||||z4|20s|mo

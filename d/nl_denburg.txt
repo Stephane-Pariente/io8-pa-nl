@@ -1,0 +1,23 @@
+@nl_denburg|52.9|4.6|nl|Den Burg
+Boutique hotel de Smulpot|mh||||||16z|1is|o
+De Lindeboom|h|||Groeneplaats 14|1791CC||16u|1io|o
+Fletcher Hotel-Restaurant Koogerend|h|3||Kogerstraat 94|1791EV||18c|1h5|o
+Hotel Den Burg|h|3||Emmalaan 2|||168|1kd|o
+Stayokay Texel|ah|||Haffelderweg 29|1791AS||15k|1k9|o
+'t Hutje op de hei|ch||||||1a3|14l|mo
+Bosrandbungalows|ch|||Gerritslanderdijkje 41-45|1791NA||1ai|17w|mo
+Bungalowpark Gortersmient|ch||||||19c|199|mo
+Bungalowpark Uterste Coogh|ch||||||1b2|189|mo
+Bungalowpark de Parel|ch||||||1ay|17w|mo
+Chalet (nom non renseigné)|ch||||||19j|18t|mo
+Chalet (nom non renseigné)|ch||||||1bi|17t|mo
+Chalet (nom non renseigné)|ch||||||1a3|18z|mo
+Chalet (nom non renseigné)|ch||||||1be|18f|mo
+Chalet (nom non renseigné)|ch||||||19t|144|mo
+Chaletpark Dennenlust|ch||||||1ad|17g|mo
+De Rovershut|ch||||||1b6|15k|mo
+Natuurresort Cronulla|ch||||||1af|182|mo
+Tessels Onderdak|ch|||Abbewaal 15|1791||19a|1kc|mo
+Vakantiepark Dennenoord|ch||||||18u|19l|mo
+Vakantiepark de Koorn-aar|ch||||||19q|18l|mo
+Villapark De Witteberg|ch||||||1a0|18h|mo

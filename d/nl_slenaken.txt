@@ -1,0 +1,10 @@
+@nl_slenaken|50.6|5.7|nl|Slenaken
+De La Frontière|h|2||Grensweg 1|6277NA||1as|193|o
+Het Gulpdal|h|||Dorpsstraat 40|6277NE||1bc|18c|o
+Hof van Slenaken|h|||Waterstraat 1|6277NH||1b9|19d|o
+Home at the End of the World|mh||||||1a8|15s|o
+Hotel Klein Zwitserland|h|||Grensweg 11|6277NA||1a8|19g|o
+Hotel Schilberg|h|||Dorpsstraat 34|6277NE||1b6|18k|o
+Hotel de Zevende Heerlijkheid|h|||Grensweg 9|6277NA||1aa|19d|o
+Slenaker Vallei|h|||Dorpsstraat 1|6277NC||1b2|199|o
+Vakantiewoning Bitseelberch|mh|||Maastrichterweg 11|6277NW||1b7|14d|o

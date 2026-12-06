@@ -1,0 +1,3 @@
+@nl_nederweert|51.1|5.6|nl|Nederweert
+Hotel Rosveld|h|||Randweg West 9|6031RS||1df|128|o
+Welkom op de Mildert|mh|||Mildert 4A|6031SM||13a|1ib|o

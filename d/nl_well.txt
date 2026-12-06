@@ -1,0 +1,4 @@
+@nl_well|51.6|5.0|nl|Well
+Bed & Breakfast De Maasstroom|mh||5||||198|1ck|o
+Amadeus|h||3||||194|1du|o
+B&B 't Kreekhuske|mh||2|Wellseindsedijk 1a|5325KD||195|1ct|o

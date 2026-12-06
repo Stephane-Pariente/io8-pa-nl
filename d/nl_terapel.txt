@@ -1,0 +1,6 @@
+@nl_terapel|52.7|6.9|nl|Ter Apel
+B&B aan het bos|mh|||Ruitenkamp 25a|9561LD||1d0|1bj|o
+B&b|mh||||||1d7|1d7|o
+Boerderij 't Ossenschot|mh|||'t Schot 1|9561PG||19l|1ex|o
+Buitengoed Het Achterdiep|mh|||Kloosterveenweg 168|9561AW||1hu|14a|o
+Hotel Boschhuis|h|||Boslaan 6|9561LH||1d0|1cz|o

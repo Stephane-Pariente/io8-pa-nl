@@ -1,0 +1,9 @@
+@nl_hooghalen|52.8|6.4|nl|Hooghalen
+Bed en Breakfast Het Oelenest|mh||2|Smilderweg 3|9414AP||x1|135|o
+Noordoost|mh||2|Oosthalen 4A|9414TG||x7|18i|o
+Bed and Breakfast Smoek|mh||1|Schotelkamp 16|9414BH||xs|12a|o
+Bed & Breakfast Op 7|mh||||||vr|12i|o
+Mooi Vitaal Wellness Bed & Breakfast|mh|||De Drift 20|9414BB||xv|12i|o
+Chalet (nom non renseigné)|ch||||||120|uh|mo
+Landgoed Het Grote Zand|ch||||||yo|165|mo
+Maison d'hôtes (nom non renseigné)|mh|||Hijkerweg 13|9414VA||uo|xr|mo

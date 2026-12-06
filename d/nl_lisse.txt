@@ -1,0 +1,4 @@
+@nl_lisse|52.1|4.4|nl|Lisse
+Hotel Lowietje|h||14|Heereweg 10|2161AG||1br|19n|o
+Halverwege|mh||||||1dn|11r|o
+Hotel De Duif|h||||||18l|16p|o

@@ -1,0 +1,35 @@
+@nl_malmok|12.4|-70.2|nl|Malmok
+Air BnB|mh||||||1i9|184|o
+Diamante 129|mh||||||1jd|17m|o
+Esmeralda 113C|mh|||Esmeralda 113C|||1i9|18j|o
+Esmeralda 119B|mh||||||1i9|18t|o
+Rancho Azul|mh||||||1fu|1ch|o
+Rooi santo 25M|mh||||||1gk|18f|o
+Safir|mh|||Safir 38|||1hx|19j|o
+Swiss Paradise Aruba|h|||Safir 51|||1hl|19d|o
+Tibushi Gardens|h|||Tibushi 30|||1hd|197|o
+West Punt|mh|||West Punt 7B|||1h5|18x|o
+Appartement touristique (nom non renseigné)|ap|||Topaz 73|||1gh|19n|mo
+Appartement touristique (nom non renseigné)|ap|||Esmeralda 126B|||1ii|18i|mo
+Appartement touristique (nom non renseigné)|ap|||Topaz 32|||1h1|19r|mo
+Appartement touristique (nom non renseigné)|ap|||Esmeralda 24B|||1hv|185|mo
+Appartement touristique (nom non renseigné)|ap||||||1hd|17z|mo
+Appartement touristique (nom non renseigné)|ap|||Boroncana 153|||1fe|1bf|mo
+Appartement touristique (nom non renseigné)|ap||||||1jl|187|mo
+Appartement touristique (nom non renseigné)|ap||||||1fi|1bz|mo
+Appartement touristique (nom non renseigné)|ap||||||1j2|180|mo
+Appartement touristique (nom non renseigné)|ap|||Malmokweg 22V|||1je|17b|mo
+Appartement touristique (nom non renseigné)|ap|||Gold Coast 102 102|||1j6|18h|mo
+Appartement touristique (nom non renseigné)|ap|||Esmeralda 39B|||1i3|18p|mo
+Appartement touristique (nom non renseigné)|ap|||Westpunt 52|||1ig|194|mo
+Appartement touristique (nom non renseigné)|ap|||Safir 49|||1ho|19d|mo
+Aruba Cunucu Residence|ap|||Westpunt 13|||1hf|18f|mo
+Gold Coast 122A|ap||||||1jd|17f|mo
+Maison d'hôtes (nom non renseigné)|mh|||Safir 32|||1i2|19n|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1g8|18k|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1gj|17z|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1i1|17w|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1j8|17d|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1j6|17x|mo
+Ruby17|ap|||Ruby 17|||1gs|17t|mo
+White Beach Apartments Noord/Palm Beach|ap||||||1gf|198|mo

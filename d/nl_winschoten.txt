@@ -1,0 +1,4 @@
+@nl_winschoten|53.0|6.9|nl|Winschoten
+City Hotel Winschoten|h|3||Stationsweg 21|9671AL||12s|11t|o
+Moeke Breughel|h|||Oostereinde 10|9672TC||16j|1a0|o
+Victoria|h||||||13i|131|o

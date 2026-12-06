@@ -1,0 +1,8 @@
+@nl_baarlo|51.2|5.8|nl|Baarlo
+B&B Puur-Baarlo|mh||2|Napoleonsbaan Noord 25a|5991NT||11e|2a1|o
+Erfgoedlogies D'Ouffenhoff|mh|||De Berckt 12|5991PD||137|2dy|o
+Fletcher Hotel Château De Raay|h|||Raayerveldlaan 6|5991EN||yt|26h|o
+Groepsaccommodatie Kasteel de Berckt|h|||De Berckt 1|5991PD||13i|2eg|o
+Vakantiehuis Wijnhuis Baarlo|mh|||Bokshout 10|5991PH||11p|2c5|o
+Groepsaccommodatie De Hoeve|ch|||Uiterdijkenweg 59|8372VL||bs2|128|mo
+Groepsaccommodatie PolderZicht en DijkZicht|ch|||Uiterdijkenweg 59a|8372VL||bs6|129|mo

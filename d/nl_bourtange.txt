@@ -1,0 +1,5 @@
+@nl_bourtange|52.9|7.0|nl|Bourtange
+B&B de Friesche Poort|mh||||||ts|1hf|o
+Bed en Breakfast Vesting Bourtange|mh||||||tl|1h5|o
+Restinn Bourtange|h|||Vlagtwedderstraat 33|9545TA||xp|1c9|o
+Vesting Logementen|mh||||||ti|1hc|o

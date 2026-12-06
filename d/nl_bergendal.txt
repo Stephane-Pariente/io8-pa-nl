@@ -1,0 +1,4 @@
+@nl_bergendal|51.7|5.8|nl|Berg en Dal
+Val Monte|h||124|Oude Holleweg 5|6572AA||yl|wf|o
+Holthurnsche Hof|h|||Zevenheuvelenweg 48a|||vv|101|o
+Hotel Erica|h|||Molenbosweg 17|6571BA||xs|u4|o

@@ -1,0 +1,5 @@
+@nl_oudetonge|51.5|4.1|nl|Oude-Tonge
+Chalet (nom non renseigné)|ch|||Suisendijk 14-75|3255LS||1f6|u3|mo
+Park Krammer|ch||||||1ep|tj|mo
+Stern|ch|||Suisendijk 14-76|3255LS||1f5|u2|mo
+Waterrijck Suijssenwaerde|ch||||||1er|uc|mo

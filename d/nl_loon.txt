@@ -1,0 +1,3 @@
+@nl_loon|52.9|6.5|nl|Loon
+De Herberg van Loon|h||5|Gasterenseweg 1|9409TJ||vh|v2|o
+B&B The Four Seasons|mh||3|Peeloërweg 1|9409TS||vf|uu|o

@@ -1,0 +1,4 @@
+@nl_molenschot|51.4|4.7|nl|Molenschot
+B&B Boeren Burgers Buitenlui|mh|||Schoolstraat 27|5124RM||1bi|1ez|o
+B&B Wilgenhart|mh||||||15a|1f9|o
+Capfun Wondermolen|ch||||||1da|1i9|mo

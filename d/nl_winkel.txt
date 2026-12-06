@@ -1,0 +1,4 @@
+@nl_winkel|52.6|4.7|nl|Winkel
+Maison d'hôtes (nom non renseigné)|mh|||Dorpsstraat 11|1731RA||169|1iq|mo
+Maison d'hôtes (nom non renseigné)|mh|||Oude Provincialeweg 5|1731NG||14x|1p9|mo
+Recreatieoord 't Zand|ch|||Zuiderkanaalweg 2a|1731LW||16n|1h4|mo

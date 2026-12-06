@@ -1,0 +1,322 @@
+@nl_willemstad|11.9|-69.2|nl|Willemstad
+Trupial Inn|h||98|Groot Davelaarweg 5|||1pf|2a2|o
+PMI Curacao Villa Star Beach|mh||3|Brakkeput Ariba 162|||1f0|2mp|o
+Villa|mh||3|Nijmegenstraat 59D|||1i5|29k|o
+ABC apartments|h|||Zorgendal 2|||21m|1sp|o
+Academy Hotel Curaçao|h|||Prinsenstraat 80|||1kw|22e|o
+Acoya Hotel Suites & Villas|h|||Hugenholzweg|||1j2|2am|o
+Airbnb Lise|mh|||Floridaweg 40|||1wx|1w7|o
+Amigunan Mini Resort|h|||Kaya Seru Mangusa 9|||1re|2f5|o
+Annidas|h|||Rondeweg 42-44|||1ys|1ss|o
+Apolonia Boutique Hotel|h|||Roodeweg|||1n5|1yz|o
+Atlanta Beach Hotel|h|||Dokter Martin Luther King Boulevard|||1h0|2a9|o
+B&B Sombré di Kabana|h|||Kaya Beethoven 62|||1hm|2n3|o
+Baoase Luxury Resort|h|||Winterswijkstraat 2|||1i3|285|o
+Bario. Hotel World Heritage Ser'i Otrobanda|h||||||1mk|21q|o
+Bayside Boutique Hotel|h|||Section B BP04|||1t5|1o5|o
+Beach House Pietermaai|mh|||Pietermaaiweg 18|||1kd|22v|o
+Bed&Bike|ah||||||1kh|23y|o
+Bienvenidos Apart Hotel|h|||Bankwerkersweg|||1l2|28u|o
+BijBlauw|h|||Kaya Wilson Godett 82-84|||1k6|23s|o
+Blue Bay Beach Villa 17|mh||||||1tm|1of|o
+Blue Bay Lodges|h||||||1um|1np|o
+Bon Bini Seaside Resort|h|||Bapor Kibra|||1g7|2c5|o
+Casarao Guest House|mh|||Bankwerkersweg|||1l6|28z|o
+Celeste|h|||Hugenholzweg|||1jf|29s|o
+City suites hotel|h||||||1kn|22f|o
+Clarion Hotel|h||||||1of|1tl|o
+Clarion Hotel & Suites Curacao|h||||||1og|1tm|o
+Club Seru Coral|h|||Kaya Progreso 10|||1s9|2pd|o
+Curacao Ocean Resort|h|||Bapor Kibra|||1fg|2cg|o
+Curacao Suites|h|3||Langestraat 13|||1m2|216|o
+Curaçao International Airport Hotel|mo|||Franklin Delano Rooseveltweg 524|||26b|1x4|o
+Curaçao Marriott Beach Resort|h|||John F. Kennedy Blvd. 3|||1oo|1sy|o
+Dan & Sher appartments|h||||||23j|1qm|o
+De Herberg|mh|||Arikokweg 18|||1o6|1wf|o
+De Herberg add by Hans.|mh|||Arikokweg 18|||1o5|1we|o
+Dolphin Suites|h|||Bapor Kibra z/n|||1fk|2ce|o
+Drift|h|||Frederikstraat 108-112|||1mh|20v|o
+Floris Suite Hotel|h||||||1p8|1t1|o
+Go-Go Inn & Cafe|h|||Roodeweg|||1n4|1z7|o
+Green Hill Apartments|h|||Biesheuvel 20|||1sv|29k|o
+GreenHouse PSM|h|||Wageningenstraat 74|||1j6|28k|o
+Home|mh||||||1xw|2bm|o
+Hostal Sesteo|ah|||Oosterbeekstraat|||1km|267|o
+Hostel La Creole Curacao|ah|||Kaminda Saliña 2|||1kr|26c|o
+Hotel & Grand Café Mauritz|h|||Landpoortstraat 24|4797AN||8j18|fs7i|o
+Hotel Conlos|h|||Frederikstraat 111|||1me|213|o
+Hotel Pelikaan and Casino|h|||Arubastraat|||1m4|212|o
+Hotel Pelikan|h||||||1m9|212|o
+Hotel Scharloo|h|||Scharlooweg 12|||1lk|22i|o
+Hotel Tropical Curacao|h|||Rio Canarioweg 721|||1w2|24o|o
+Ingang Isla Kiniw|h|||Jan Sofat 169|||1f6|2p9|o
+Isla Kiniw|h|||Jan Sofat 169|||1eh|2q9|o
+Js|mo|||Jan Sofat 289|||1g4|2pa|o
+Kokomo|mh||||||20f|1ic|o
+Kura Botanica|h|||IJzerstraat z/n|||1m3|21i|o
+Limestone Holiday Resort|h|||Brakkeput Ariba BA6|||1ez|2n5|o
+Mangrove Beach Corendon Curacao All-Inclusive Resort, Curio by Hilton|h||||||1m2|1yf|o
+Michiel Bay Inn|mh||||||1u6|1l6|o
+Mondi Lodge|ah|||Klein Sint Michiel 1|||1xh|1oi|o
+Moonlight|mo|||Bramendiweg|||1k9|29a|o
+Overkempe Estate|mh|||Kaya Agrikultura 117a|||1he|2ya|o
+PM78 Boutique Apartments|mh||||||1k6|23r|o
+Pelican Resort|h|||Bapor Kibra|||1ff|2cb|o
+Pietermaai Boutique Hotel|h|||Pietermaaiweg 51|||1kc|23a|o
+Quint's Travelodge|h|||Corriweg|||1tp|2cf|o
+Rembrandt Studio|mh|||Rembrandtstraat 54a|||1n7|214|o
+Renaissance Wind Creek Curacao Resort & Casino|h|||Baden Powellweg 1|||1l5|20h|o
+Residence Pietermaai|h|||Pietermaaiweg 20|||1kd|22w|o
+Royal Resort|h|||Bapor Kibra|||1f7|2c0|o
+Saint Tropez Oceanclub|h|||Kaya Wilson Godett 152|||1k2|243|o
+Salinja View Student Appartments|h|||Dr. Hugenholtzweg|||1j2|2a4|o
+Salinja View appartments|ah|||Dr. Hugenholtzweg|||1j3|2a4|o
+San Marcos Hotel|h|||Columbusstraat|||1kw|226|o
+Scuba Lodge|h|||Kaya Wilson Godett|||1k3|23z|o
+Stoffeerderij|h|||Kraayenhofstraat|||1n4|1yj|o
+The Beach House|h|||Bapor Kibra|||1gg|2b4|o
+The Garden|h||||||1ug|1nk|o
+The Hill|h||||||1to|1ou|o
+The Ocean|h||||||1sy|1nx|o
+The Pyrmont Curacao|h||||||1jz|24h|o
+The Rif at mangrove beach|h|||Pater Euwenswegs 31A|0000||1lv|1yt|o
+The Ritz Hostel|ah|||Scharlooweg 27|||1lj|23s|o
+The Ritz Studios|h|||Scharlooweg 25|||1lm|23r|o
+The Strand|h|||Penstraat z/n|||1jd|25u|o
+The Village|h||||||1tn|1of|o
+Trusten|h|||Voorstraat 47-49|4797BE||8j1k|fs7b|o
+Villa 12|mh|||12|||1th|1od|o
+Villa Amalie|h|||Scharlooweg|||1lh|23m|o
+Villa Ariba|mh|||160|||1f4|2mp|o
+Villa Azul|h|||Berg Altena 136|||1km|26a|o
+Wapen van Willemstad|h|||Benedenkade 12|4797AV||8j22|fs7j|o
+Wave Hotel|h||||||1m7|214|o
+Willemstad|h|||Voorstraat 42|4797BH||8j1l|fs77|o
+den Heyer mansion|mh|||Grote Berg S11|||27t|1l7|o
+steenen koral 4|mh|||Kaminda Opal 3784|||22b|20l|o
+Appartement Sjouk Curaçao|ap||3|Kaya Progreso 10|||1s6|2pb|mo
+2600 button|ap|||Kaya Kent U Zelf 2|||1qb|2mk|mo
+A.D Jonckheer N.V|ap|||Asteroidenweg 21|||1of|2aa|mo
+AMC Cargo flairaweg 4|ap|||Flairaweg 4|||1qf|2io|mo
+Abrahamz 9C|ap|||Kaya Jonas 9C|||1tq|2ld|mo
+Alegria Apartments|ap|||Salina Aboustraat  A 38|||1ku|29v|mo
+Alexander saleh|ap|||Tamanacostraat 24|||1ty|2aw|mo
+Aloe Appartments|ap|||Cas Coraweg|||1re|2do|mo
+Appartement touristique (nom non renseigné)|ap|||C|||1pe|2h3|mo
+Appartement touristique (nom non renseigné)|ap|||Van Gentlaan 11B|||1v6|285|mo
+Appartement touristique (nom non renseigné)|ap|||Kaya Nathan 68|||1uo|2l8|mo
+Appartement touristique (nom non renseigné)|ap|||Kaya Anselmas Dap 137|||1xz|2h7|mo
+Appartement touristique (nom non renseigné)|ap|||Weg naar Santa Catharina 76A|||1s3|2jz|mo
+Appartement touristique (nom non renseigné)|ap|||Kaya Grafito 4|||223|1zi|mo
+Appartement touristique (nom non renseigné)|ap|||Bottelier Kaya A Mirador Apartments, Willemstad, Curaçao, Curazao|||1i6|2ci|mo
+Appartement touristique (nom non renseigné)|ap||||||1he|2ok|mo
+Appartement touristique (nom non renseigné)|ap||||||1qs|2jw|mo
+Appartement touristique (nom non renseigné)|ap||||||1nx|1wy|mo
+Appartement touristique (nom non renseigné)|ap||||||1uu|2uy|mo
+Appartement touristique (nom non renseigné)|ap||||||1t0|2af|mo
+Appartement touristique (nom non renseigné)|ap|||Juan Luis G (Struisvogel Farm) 16|||1sg|2r3|mo
+Appartement touristique (nom non renseigné)|ap||||||1gs|2at|mo
+Appartement touristique (nom non renseigné)|ap||||||1vs|1pm|mo
+Appartement touristique (nom non renseigné)|ap||||||1vu|1q2|mo
+Argusweg 9|ap|||Argusweg 9|||1o0|2b8|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1qe|2ev|mo
+Beau Rivage|ap||||||1jg|25q|mo
+Bergstraat 7|ap||||||1ko|25c|mo
+Beuk horeca|ap|||Schottegatweg West 78|||1to|1xx|mo
+Binnenweg 2|ap|||Binnenweg 2|||1x9|1rv|mo
+Blenchiweg 10C|ap|||Blenchiweg 10C|||1tj|2ar|mo
+Blije Rust|ap||||||1vr|1ps|mo
+Brakkeput Ariba Kavel 19|ap|||Brakkeput Ariba K 19|||1f0|2mf|mo
+Brakkeput abou 102B|ap||||||1fj|2lk|mo
+Brakkeput ariba 21A|ap|||Brakkeput Ariba 21A|||1e4|2nv|mo
+Brakkeput ariba 22|ap|||Brakkeput Ariba 22|||1e7|2nv|mo
+Brakkeput ariba 29|ap|||Brakkeput Ariba 29|||1eq|2mx|mo
+Brakkeput ariba 31|ap|||Brakkeput Ariba 31|||1et|2mw|mo
+Brakkeput ariba 54|ap|||Brakkeput Ariba 54|||1ea|2mn|mo
+Brakkeput ariba kavel 7 N|ap|||Brakkeput Ariba kavel 7-N|||1ev|2n6|mo
+Caribbbean Flower Apartments|ap|||Kaya Andira 22|||1ww|1t5|mo
+Caribbean Flower Apartments|ap|||Kaya Andira 22|||1wx|1t2|mo
+Caribbean executive|ap|||Pos Cabaiweg|||1pv|29j|mo
+Cas coraweg 121|ap|||Cas Coraweg 121|||1rq|2eq|mo
+Casa Cheers|ap|||Lyraweg 118|||1mv|2co|mo
+Cassandraweg 19|ap|||Cassandraweg 19|||1ua|2eg|mo
+Chapman elhage|ap|||Cederstraat 5|||1m3|2ct|mo
+Cheyennestraat 1|ap|||Cheyennestraat 1|||1u3|2b1|mo
+Cheyennestraat 2|ap|||Cheyennestraat 2|||1u8|2b4|mo
+Cheyennestraat 8|ap|||Cheyennestraat 8|||1ua|2b5|mo
+Corporate agents|ap|||Schottegatweg Oost a1 p|||1sg|29u|mo
+Curacao candle factory back|ap||||||1ug|1xb|mo
+Curacao candle factory front|ap||||||1uh|1x4|mo
+Curacao shooters|ap|||Kaya Diodora 2|||1yv|2bl|mo
+Curaçao|ch||||||1ll|2au|mo
+Dienst openbare scholen|ap|||Schottegatweg Oost 10|||1se|29t|mo
+Djonora Marthaweg 17|ap|||Djonora Marthaweg 17|||1q8|2c7|mo
+Dornasolweg 7|ap|||Dornasolweg 7|||1tb|2b0|mo
+Ecuadorweg 27|ap|||Ecuadorweg 27|||1vu|1wh|mo
+El grecoweg 13|ap|||El Grecoweg 13|||1u8|2ez|mo
+El grecoweg 18|ap|||El Grecoweg 18|||1uc|2ey|mo
+El grecoweg 2|ap|||El Grecoweg 2|||1tx|2ex|mo
+El grecoweg 22|ap|||El Grecoweg 22|||1uf|2et|mo
+Entrance opposite Yucatanweg|ap|||Colombiaweg 26|||1xl|1xl|mo
+Esmeraldaweg 13|ap|||Esmeraldaweg 13|||22u|21r|mo
+Essoweg 34 zip3113|ap|||Essoweg 34|||1x8|25i|mo
+Francia 37|ap|||Francia 37|||1se|2al|mo
+Fundashon pro alfa|ap|||Wishi 226|||1qt|1wj|mo
+Gastro medical n.v|ap|||Schottegatweg Oost 185|||1ny|2av|mo
+Gato kavel 34|ap||||||24n|1po|mo
+Gladiolenweg 4|ap|||Gladiolenweg 4|||1pi|2b9|mo
+Green View|ap|||Blue Bay BT56|||1sq|1p7|mo
+Greg Namora Piscadera|ap|||Parasasa 9D|||1pd|1u0|mo
+Herst 26|ap|||Herst 26|||1pt|2l4|mo
+Herst 56|ap|||Herst 56|||1p9|2kv|mo
+Heuvelweg 3|ap|||Heuvelweg 3|||1xj|1ry|mo
+Home by Pillow & Pool|ap|||Snipweg 22c|||1tn|2bi|mo
+Hôtel (nom non renseigné)|h||||||1kw|22d|mo
+Hôtel (nom non renseigné)|h||||||1fz|2by|mo
+Hôtel (nom non renseigné)|h|||Hoogstraat 16|||1mk|21q|mo
+Hôtel (nom non renseigné)|h||||||1li|22h|mo
+Hôtel (nom non renseigné)|h|||Nieuwestraat|||1kg|23c|mo
+Jan sofat 17|ap||||||1g9|2o5|mo
+Jan sofat kavel 35|ap||||||1gh|2o8|mo
+Jennisa Home|ap|||Schonegevelstraat 56-A (Jennisa)|||21m|1xu|mo
+Jonbloedweg 8A|ap|||Jongbloedweg 8A|||1t9|2ec|mo
+Jongbloed 115|ap|||Oost Jongbloedweg 115|||1uw|2f3|mo
+Jongbloed 119|ap|||Oost Jongbloedweg 119|||1uo|2f5|mo
+Jongbloed 150|ap|||Oost Jongbloedweg 150|||1uh|2f8|mo
+Jongbloed 155|ap|||Oost Jongbloedweg 155|||1up|2f7|mo
+Jongbloed 157|ap|||Oost Jongbloedweg 157|||1ur|2fb|mo
+Jongbloed 165|ap|||Oost Jongbloedweg 165|||1v3|2f9|mo
+Jongbloedweg 8F|ap|||Jongbloedweg 8F|||1tm|2eb|mo
+Judibana Bungalow|ch||||||1pl|1tz|mo
+Juliana van stolberglaan|ap|||Juliana van Stolberglaan 24|||1ue|27x|mo
+Kaminda seru waterloo 20|ap|||Kaminda Seru Waterloo 20|||20z|290|mo
+Kaminda seru waterloo 79|ap|||Kaminda Seru Waterloo 79|||22r|28y|mo
+Kaminda seru waterloo AG3 87|ap|||Kaminda Seru Waterloo AG3 87|||22q|292|mo
+Karchi 60+|ap||||||1mx|1xx|mo
+Kas Kalki|ap|||Kinikiniweg 4|||1sg|2c9|mo
+Kas di Laman|ap||||||1mj|21k|mo
+Kata bach 19|ap|||Kaya Bach 19|||1ir|2nb|mo
+Kaya Beethoven 36|ap|||Kaya Beethoven 36|||1hn|2mv|mo
+Kaya Cupido 4|ap|||Kaya Cupido 4|||1w2|2er|mo
+Kaya Janchi Boksaljon 116|ap|||Kaya Janchi Boskaljon 116|||1xu|2cr|mo
+Kaya Piano 57|ap|||Kaya Piano 57|||1ry|2fx|mo
+Kaya Seru kristof 23|ap|||Kaya Seru Kristof 23|||223|295|mo
+Kaya apache 3|ap|||Kaya Apache 3|||1vs|2cq|mo
+Kaya araña 61|ap|||Kaya Araña 61|||23r|1xy|mo
+Kaya araña 81|ap|||Kaya Araña 81|||23h|1y3|mo
+Kaya bach 23|ap|||Kaya Bach 23|||1ip|2nf|mo
+Kaya bach 66|ap|||Kaya Bach 66|||1io|2n8|mo
+Kaya beethoven 28|ap|||Kaya Beethoven 28|||1hx|2mx|mo
+Kaya catania 24|ap|||Kaya Catania 24|||1hs|2m9|mo
+Kaya cederela 5|ap|||Kaya Cederela 5|||1wj|1rs|mo
+Kaya cupido 1|ap|||Kaya Cupido 1|||1vz|2en|mo
+Kaya cupido 8|ap|||Kaya Cupido 8|||1w1|2et|mo
+Kaya elegansia 65|ap|||Kaya Elegansia 65|||1rv|2ne|mo
+Kaya ixora 54|ap|||Kaya Ixora 54|||1r0|2ar|mo
+Kaya kent u zelf 9|ap|||Kaya Kent U Zelf 9|||1rd|2ot|mo
+Kaya kokolishi 62|ap|||Kaya Kokolishi 62|||1zd|2cw|mo
+Kaya kokolishi 99|ap|||Kaya Kokolishi 99|||1yl|2ci|mo
+Kaya kolonchi 30|ap|||Kaya Kolonchi 30|||1qu|2ex|mo
+Kaya konkista 9|ap|||Kaya konkista 9|||1sg|2o3|mo
+Kaya krewchi 18|ap|||Kaya Krewchi 18|||1z3|2c0|mo
+Kaya meiberg 34|ap|||Kaya Meiberg 34|||207|29v|mo
+Kaya meiberg 35|ap|||Kaya Meiberg 35|||20j|29y|mo
+Kaya mendelsohn 20|ap|||Kaya Mendelsohn 20|||1hj|2nl|mo
+Kaya modoc 11|ap|||Kaya Modoc 11|||1u0|2bt|mo
+Kaya muizenberg 111|ap|||Kaya Muizenberg 111|||1zd|235|mo
+Kaya rakaliou 60|ap|||Kaya Rakaliou 60|||1zb|2bb|mo
+Kaya rooi katochi 33|ap|||Kaya Rooi Katochi 32|||1qq|2b3|mo
+Kaya rooi katochi 50|ap|||Kaya Rooi Katochi 50|||1qz|2b9|mo
+Kaya rooi katochi kavel 71|ap|||Kaya Rooi Katochi kavel 71|||1rd|2ah|mo
+Kaya semikok 14|ap|||Kaya Semikok 14|||1r8|2fv|mo
+Kaya seri kalki 21|ap|||Kaya Ser'i Kalki 21|||203|28u|mo
+Kaya seru bayan 22|ap|||Kaya Seru Bayan 22|||1zs|29j|mo
+Kaya seru djuku 1|ap|||Kaya seru djuku 1|||209|28k|mo
+Kaya seru kosta 37|ap|||Kaya Seru Kosta 37|||1zq|28p|mo
+Kaya seru kristof 22|ap|||Kaya Seru Kristof 22|||21r|28z|mo
+Kaya seru mahok ac 20 29|ap|||Kaya Seru Mahok ac 20 29|||21z|29d|mo
+Kaya seru tinta 9|ap|||Kaya Seru Tinta 9|||21y|28q|mo
+Kaya tuturutu 25|ap|||Kaya Tuturutu 25|||1r9|2b7|mo
+Kaya urdal 14|ap|||Kaya Urdal 14|||1rf|2bg|mo
+Kaya viktoria|ap|||Kaya Viktoria 79|||1ss|2n2|mo
+Kaya viktoria 43|ap|||Kaya Viktoria 43|||1sr|2mf|mo
+Kaya viktoria 71|ap|||Kaya Viktoria 71|||1sx|2mu|mo
+Kintjanweg 22 Instalation technologies|ap||||||1kx|291|mo
+Kwartje 23|ap|||Kwartje 23|||1qm|2ms|mo
+La dolce villa|ap|||Brakkeput Ariba|||1e5|2ms|mo
+La joyas villas|ap|||Girouette|||1np|2cn|mo
+Ledaweg 60|ap|||Ledaweg 60|||1vy|2f5|mo
+Ledaweg 81A|ap|||Ledaweg 81A|||1vt|2f3|mo
+Lelieweg 5|ap|||Lelieweg 5|||1q4|2b8|mo
+Lyraweg 18|ap|||Lyraweg 18|||1nt|2by|mo
+Lyraweg 52|ap|||Lyraweg 52|||1o0|2ca|mo
+Lyraweg 55|ap|||Lyraweg 55|||1nz|2ca|mo
+Lysa Apartments|ap|||Ledaweg 89|||1vu|2es|mo
+Maggie Aunty ellma|ap||||||1k2|26m|mo
+Mahaaiweg 17|ap|||Mahaaiweg 17|||1qv|2bs|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1pu|2o1|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kaya Orkidia|||1uj|2sw|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1q5|2ci|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1hk|2o5|mo
+Maison d'hôtes (nom non renseigné)|mh|||Vesuviusstraat 37|||1jl|29r|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kaya Elegansia|||1s9|2n7|mo
+Maison d'hôtes (nom non renseigné)|mh|||Aquariusweg 13|||1p0|2a5|mo
+Maison d'hôtes (nom non renseigné)|mh|||Grote Berg V35|0000||283|1kj|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kaya Viktoria 83|||1st|2n4|mo
+Maroons apartment|ap|||Ronde Klip|||1wx|2ki|mo
+Medical laboratory services sta rosa|ap||||||1pv|2jy|mo
+Misa di bonam|ap||||||1v6|2hj|mo
+Monte Carmelo 41|ap|||Monte Carmelo 41|||1w1|25r|mo
+Monte carmelo 44|ap|||Monte carmelo 44|||1x0|25c|mo
+Muller|ap|||Mahaaiweg 7|||1q5|2bi|mo
+Nabij santa rosa 34|ap||||||1qr|2hr|mo
+Noord jongbloed 225|ap|||Oost Jongbloedweg 225|||1vp|2f0|mo
+Noord jongbloed 25|ap|||Noord Jongbloedweg 25|||1v0|2ep|mo
+Noord zapateer 207|ap||||||1uk|2k5|mo
+Oost sta rosa 87|ap|||Oost sta rosa 87|||1r1|2lx|mo
+Pimpiriweg 37|ap|||Pimpiriweg 37|||1sf|2b7|mo
+Popo 62|ap|||Popo 62|||1vh|2nr|mo
+Promedika|ap||||||1w8|2dd|mo
+Redaweg 74|ap|||Redaweg 74|||1uh|1kk|mo
+Reigerweg 22|ap|||Reigerweg 22|||1rm|2cj|mo
+Reigerweg 6|ap|||Reigerweg 6|||1rq|2bs|mo
+Rheastraat 2|ap|||Rheastraat 2|||1n6|2bc|mo
+Rodini Apartments|ap|||De Savaan 73E|||1vi|1uv|mo
+Roermondstraat 6|ap|||Roermondstraat 6|||1kf|26s|mo
+Ronde klipweg 75|ap||||||1vz|2o4|mo
+Royal gardens|ap||||||1v2|2b8|mo
+Santa Catharina Resort|ap|||Weg naar Santa Catharina|||1ub|2un|mo
+Santa rosa 7|ap|||Santa rosa 7|||1q5|2ic|mo
+Sbn Van Staverenweg|ch|||SBN van Staverenweg 26|||1qq|2d4|mo
+Sbn van staverenweg 40|ap|||SBN van Staverenweg 40|||1qt|2dp|mo
+Schuttersweg 36|ap|||Schuttersweg 36|||1wm|26s|mo
+Seru fortunaweg 26|ap|||Seru Fortunaweg 26|||1zs|1zz|mo
+Seru loraweg 7|ap|||Seru Loraweg 7|||1m5|2c7|mo
+Seru loraweg 9|ap|||Seru Loraweg 9|||1m8|2c7|mo
+Ship lorena 1|ap||||||21s|292|mo
+Ship up|ap|||Roodeweg 86|||1n6|1zh|mo
+Sint michielweg 19|ap|||Sint Michielsweg 19|||1xy|1rt|mo
+Sint michielweg 5|ap|||Sint Michielsweg 5|||1x5|1rg|mo
+Studio Apartment Volterra Curacao|ap|||Blenchiweg 31|||1t0|2af|mo
+Studio Dushi Bida|ap|||Kaya Progreso 10|||1sd|2pn|mo
+Sun Valley W31|ap|||Commandeursweg 110|||20d|28y|mo
+Sylvie Resort|ap|||Kaya Strauss 215|||1hl|2oh|mo
+Tamanacostraat 40|ap|||Tamanacostraat 40|||1u3|2be|mo
+Tamanacostraat 46|ap|||Tamanacostraat 46|||1u5|2be|mo
+Topem|ap||||||214|29m|mo
+Tropicana resort|ap|||Ledaweg A 14|||1vc|2e0|mo
+Vakantiehuis Kas Kaz|ch|||Grote Berg V-35|||283|1kj|mo
+Van dijs auto center|ap|||Chuchubiweg 1|||1rf|2ck|mo
+Villa del Sol|ap|||Section P|||1tk|1oi|mo
+Villa l'Orangerie|ap|||Rondeweg 15|||1yr|1t1|mo
+Villapark Flamboyan|ap|||Kwartje|||1q2|2o1|mo
+Villapark Girouette|ap||||||1n5|2cl|mo
+Villapark girouette 95 4000|ap||||||1nw|2do|mo
+Villas del Sol|ap|||Kaya Dr. Julius Benesch Road 30, Sint Michiel, Curaçao, Curaçao 30|||1wt|1py|mo
+Wanapaweg 24|ap|||Wanapaweg 24|||1oh|1vh|mo
+Welatinaweg 48A|ap|||Welatinaweg 48A|||1v1|1y9|mo
+Willtraco|ap||||||1w3|25v|mo
+Windmill appartments|ap|||SBN van Staverenweg 35|||1qr|2dq|mo
+Wit gele kruis bonam|ap||||||1v5|2he|mo
+Wit gele kruis mahuma|ap|||Schonegevelstraat 21|||20r|1xn|mo
+Wit gele kruis suffisant|ap|||Suffisantweg|||1xp|24j|mo

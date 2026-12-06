@@ -1,0 +1,18 @@
+@nl_oisterwijk|51.4|5.0|nl|Oisterwijk
+De Paddestoel|h||24|Scheibaan 5|5062TM||1c8|1re|o
+Den Heijkant|mh||8||||143|1pb|o
+Bed & Breakfast de Waterput|mh||||||1bg|1sb|o
+Bent|h|||Vennelaan 2-1|5062SR||1bw|1ne|o
+Boshuis de Bedstee|mh||||||1e2|1uc|o
+De 2 Linden|mh|||Kerkstraat 122|5061EL||1dn|1f8|o
+Fletcher Hotel-Restaurant Boschoord|h|||Gemullehoekenweg 143|5062SB||1bm|1ns|o
+Fletcher Hotel-Restaurant Oisterwijk-Tilburg|h|||Almystraat 12|5061PA||1ee|1g4|o
+Hotel de Leijhof|h|4||Heusdensebaan 7|5061PM||1f8|1iw|o
+Kerck Hoeve|mh|||Kerkhovensestraat 59A|5061PJ||1h0|1gu|o
+hotel Stille Wilde|h||||||1b4|1sr|o
+Chalet (nom non renseigné)|ch||||||165|1o7|mo
+Chaletpark Rustiek|ch||||||1bb|1st|mo
+De Lork|ch|||Posthoornseweg 6|5062SZ||1cl|1rz|mo
+Finse Boshuizen|ch|||Duinenweg 5|5062TP||1c8|1s3|mo
+NIVON-natuurvriendenhuis Morgenrood|ch|||Scheibaan 15|5062TM||1ar|1t8|mo
+Recreatiepark Albion|ch|||Duinenweg 3|5062TP||1c5|1rv|mo

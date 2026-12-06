@@ -1,0 +1,16 @@
+@nl_desteeg|51.8|5.9|nl|De Steeg
+Aan de Allee|mh||1|Hoofdstraat 29|6994AC||1pk|19d|o
+De Havick|mh|||Havikerwaard 15|6994JD||1hu|1hy|o
+Landgoed Rhederoord|h|||Parkweg 19|6994CM||1p5|16o|o
+Aa10|ch||||||1mr|170|mo
+Aa11|ch||||||1mr|171|mo
+Aa12|ch||||||1ms|173|mo
+Aa13|ch||||||1mt|175|mo
+Aa4|ch||||||1mm|16p|mo
+Aa5|ch||||||1mm|16r|mo
+Aa6|ch||||||1mo|16u|mo
+Aa7|ch||||||1mo|16v|mo
+Aa8|ch||||||1mp|16x|mo
+Aa9|ch||||||1mq|16y|mo
+Chalet EE10|ch||||||1mk|176|mo
+Z1|ch||||||1mj|16i|mo

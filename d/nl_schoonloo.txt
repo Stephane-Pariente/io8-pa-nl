@@ -1,0 +1,15 @@
+@nl_schoonloo|52.7|6.5|nl|Schoonloo
+B&B De Deelderij|mh|||Hoofdstraat 12|9443TJ||1l8|1ix|o
+B&B de Sloapstee|mh|||Hoofdstraat 38a|9443TK||1dj|1pa|o
+B&B vakantieappartement Schoonloo|mh|||Elperstraat 6|9443TL||1kk|1id|o
+Bed & Breakfast De Warme Bossen|mh|||Warmenbossenweg 7|9443TN||1os|1mb|o
+De Loohoeve Hotel Restaurant|h|||Hoofdstraat 20|9443PA||1ko|1jp|o
+De Strubben (groepsaccomodatie)|mh|||Hoofdstraat 4|9443TJ||1md|1i8|o
+Knollegruun (groepsaccomodatie)|mh|||Hoofdstraat 33|9443PA||1k3|1kh|o
+Pension De Hofstede|mh|||Elperstraat 12|9443TL||1k0|1gi|o
+Boerhaarsveld|ch||||||1od|1ls|mo
+De Eurostee|ap|||Elperstraat 2|9443TL||1ku|1iz|mo
+De Strubben|ch|||Hoofdstraat 4a|9443TJ||1md|1hp|mo
+De Warme Bossen|ch|||Warmenbossenweg 7|9443TN||1on|1ln|mo
+Landgoed De Huynen|ch||||||1mq|1ob|mo
+Maison d'hôtes (nom non renseigné)|mh|||Hoofdstraat 5|9443TJ||1mq|1ia|mo

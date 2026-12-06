@@ -1,0 +1,10 @@
+@nl_een|52.9|6.2|nl|Een
+Groepsaccommodatie 't Eenerveld|mh||15|Amerika 7|9342TC||1hr|19x|o
+Bed & Bikefast|mh||1|Lindelaan 9|9342PK||1d3|1id|o
+B&b|mh||||||1f5|145|o
+Groepsaccomodatie El Rancho de Verano|mh|||Amerika 20|9342TC||1jv|1dq|o
+Buitengoed Drentse Vennen|ch|||Amerika 10|9342TC||1hn|1am|mo
+Maison d'hôtes (nom non renseigné)|mh|||Haulerwijksterweg 32|9342TK||1bf|1co|mo
+Meerzicht Lodge|ch||||||1j4|1dt|mo
+Strandzicht|ch||||||1jl|1d8|mo
+Water Lodge|ch||||||1jd|1dn|mo

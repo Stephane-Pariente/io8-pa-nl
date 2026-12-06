@@ -1,0 +1,7 @@
+@nl_bladel|51.2|5.1|nl|Bladel
+Hotel Bladel|h||9|Beatrixlaan 1B|5531HA||1ak|w8|o
+De Tipmast|h|||Tipmast 48A|5531NG||15e|v3|o
+De Verloren Sinjoor|mh|||Groot Terkooijen 3|5531NV||14s|113|o
+Ten Vorsel|ah|||Ten Vorsel 4|5531ND||157|yn|o
+Ten Vorsel|ah|||Bredasebaan 28|5531NB||15w|101|o
+Gastenverblijf Bladel|ap|||Sniederslaan 58|5531EM||1as|y8|mo

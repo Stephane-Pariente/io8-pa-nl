@@ -1,0 +1,7 @@
+@nl_driebergenrijsenburg|51.9|5.1|nl|Driebergen-Rijsenburg
+Buitenplaats de Bergse Bossen|h||65|Traaij 299|3971GM||196|1m3|o
+Eb&Vloed|h||||||15l|1jh|o
+Kasteel Sterkenburg|mh|||Langbroekerdijk 10|3972ND||yc|1f3|o
+Landgoed de Horst|h|||De Horst 1|3971KR||14v|1iy|o
+B&B Heidestein|ch||||||1al|1bp|mo
+Theehuis Heidestein|ch|||Heidestein 10v-1|3971ND||1bf|1bt|mo

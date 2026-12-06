@@ -1,0 +1,5 @@
+@nl_beesel|51.1|5.9|nl|Beesel
+Herberg de Bongerd|h|3|16|Markt 13|5954BH||1ak|12p|o
+B&B Chambre d'Hotes Beesel|mh|||Hoogstraat 54|5954AD||1bi|15g|o
+Mert 5|h|||Markt 5|5954BH||1am|12l|o
+De Waterval|ch||||||1d5|tq|mo

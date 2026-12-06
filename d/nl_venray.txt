@@ -1,0 +1,5 @@
+@nl_venray|51.4|5.8|nl|Venray
+Asteria|h|4||Maasheseweg 80|5804AD||152|1is|o
+Eurotel|h|||Julianasingel 7|5802AS||zc|1d8|o
+Hotel Hulsman|h|||Henseniusplein 9|5801BB||ym|1ca|o
+Square Boutique Hotel|h||||||z9|1cr|o

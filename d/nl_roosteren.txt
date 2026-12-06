@@ -1,0 +1,3 @@
+@nl_roosteren|50.9|5.7|nl|Roosteren
+Hotel-Restaurant de Roosterhoeve|h|||Hoekstraat 29|6116AW||1fl|w0|o
+trekkershutten Maashoeve|ch||||||1o7|wz|mo

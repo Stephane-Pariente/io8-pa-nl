@@ -1,0 +1,7 @@
+@nl_hippolytushoef|52.8|4.8|nl|Hippolytushoef
+Hotel West Inn|h||8|Beltstraat 79|1777HB||td|18j|o
+Een wijde Blik|mh||||||vi|18v|o
+Hoeve Dijkzicht|mh|||Stroeërweg 48|1777NE||zw|1fv|o
+Wierschuur Nieuwland|h||||||uj|1gz|o
+Appartement touristique (nom non renseigné)|ap||||||yo|1fv|mo
+Recreatiepark Wiringherlant|ch||||||zr|1bl|mo

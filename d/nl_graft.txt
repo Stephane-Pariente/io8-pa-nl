@@ -1,0 +1,4 @@
+@nl_graft|52.4|4.7|nl|Graft
+Mooie Dromen|mh||1|Raadhuisstraat 21|1484EN||190|10m|o
+Bed & Brood De StraVerdonk|mh|||Raadhuisstraat 12|1484EM||18w|10l|o
+EuroParcs De Rijp|ch||||||15e|uu|mo

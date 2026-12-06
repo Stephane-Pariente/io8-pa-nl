@@ -1,0 +1,8 @@
+@nl_oudemirdum|52.7|5.4|nl|Oudemirdum
+Cottage Gaasterland|mh||3|Huningspaed 9A|8567LL||15a|z8|o
+B&B Hoekema|mh|||Kerkstraat 17|8567JE||15u|11s|o
+Bed and Breakfast/Leefboerderij Broersma|mh|||Sminkewei 1|8567JB||16l|14l|o
+Bed en Breakfast|mh||||||1ap|1f7|o
+Hotel Restaurant Boschlust|h|||De Brink 3|8567JD||15h|115|o
+Bekedamster|ch||||||15g|18x|mo
+Het Fonteinbos|ch||||||16j|116|mo

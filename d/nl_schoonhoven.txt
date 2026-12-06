@@ -1,0 +1,10 @@
+@nl_schoonhoven|51.8|4.6|nl|Schoonhoven
+B&B Roosenburg|mh||2||||13x|217|o
+B&B Logies Oude Haven|mh|||Oude Haven 19|2871DG||151|1xx|o
+B&B Zilverstad|mh|||Wal 26c|2871BB||14i|1yo|o
+Belvédère|h|||Lekdijk-West 4|2871MK||13q|1xg|o
+Huizebinnendijks|mh||||||135|23g|o
+Villa Voorncamp|mh||||||15m|1zd|o
+Werkt en Wacht|mh||||||1cg|1f0|o
+Green Tiny House|ch||||||139|21s|mo
+Yellow Tiny House|ch||||||13d|215|mo

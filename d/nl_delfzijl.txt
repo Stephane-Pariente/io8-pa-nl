@@ -1,0 +1,9 @@
+@nl_delfzijl|53.2|6.8|nl|Delfzijl
+Bed & Breakfast Rita|mh|||Oude Schans 27|9934CN||102|z2|o
+Boven Groningen|h||||||110|yp|o
+Eemshotel|h||||||11u|zv|o
+Hotel Klaver Vier|h|3||Oranjestraat 5|9934BB||10r|z3|o
+Hotel aan de Singel|h|||Singel 52|9934BW||109|yf|o
+Pension Delfzijl|mh|||Oude Schans 11|9934CM||10b|ze|o
+Pension Schuitenvaarders|h|||Eemskanaal N.Z. 7A|9934RD||zb|yt|o
+Hôtel (nom non renseigné)|h||24|Handelskade West 12|9934AA||10m|108|mo

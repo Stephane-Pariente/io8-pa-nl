@@ -1,0 +1,4 @@
+@nl_tzand|52.7|4.6|nl|'t Zand
+De Veldwachter|mh|||Korte Belkmerweg 34a|1756CC||10s|1fl|o
+Hotel The Ark|h||||||11x|168|o
+Chalet (nom non renseigné)|ch||||||10j|1tp|mo

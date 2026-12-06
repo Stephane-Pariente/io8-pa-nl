@@ -1,0 +1,15 @@
+@nl_palmbeach|12.4|-70.2|nl|Palm Beach
+Aruba Marriott Resort|h||411|L.G. Smith Boulevard 101|||1e7|17h|o
+Boardwalk Hotel|h|||Bakval 20|||1es|17w|o
+Hyatt Regency Aruba Resort Spa and Casino|h|||J.E. Irausquin Boulevard 85|||1bq|16w|o
+Hyatt Regency Resort / Aruba Beachfront Ressorts|h||||||1bt|172|o
+Playa Linda Beach Resort|h||||||1c5|171|o
+Ritz Carlton|h||||||1ey|17d|o
+Royal Level at Barceló Aruba|h||||||1bc|16u|o
+The Ritz-Carlton, Aruba|h|||L.G. Smith Boulevard 107|||1et|17b|o
+Appartement touristique (nom non renseigné)|ap|||Opal 127|||1gg|17z|mo
+Appartement touristique (nom non renseigné)|ap|||Opal 20 apt 1 to 5|||1fo|18t|mo
+Appartement touristique (nom non renseigné)|ap||||||1bp|17o|mo
+Hôtel (nom non renseigné)|h||||||1ee|17g|mo
+Las Islas Condominiums|ap|||L.G. Smith Boulevard 283P|||1bo|17m|mo
+Maison d'hôtes (nom non renseigné)|mh|||Opal 41A|||1ft|17x|mo

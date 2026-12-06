@@ -1,0 +1,9 @@
+@nl_neede|52.0|6.4|nl|Neede
+Buitenplaats Dennenhoek|ch|||Mengersdijk 9|7161LP||1be|172|mo
+De Bollert|ch|||Aaftinksdijk 4|||198|15i|mo
+De Kolibrie|ch||||||130|1db|mo
+De Rode Wouw|ch||||||132|1d4|mo
+De Viegenzwam|ch||||||132|1db|mo
+De Vlinder|ch|||Bliksteeg 1-13|7161PG||12y|1d8|mo
+The Green Man|ch||||||12w|1d3|mo
+The Pink Lady|ch|||Bliksteeg 1-29|7161PG||12z|1cz|mo

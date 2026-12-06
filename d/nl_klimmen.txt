@@ -1,0 +1,4 @@
+@nl_klimmen|50.7|5.7|nl|Klimmen
+Hotel de Post|mh|||Klimmenderstraat 24|6343AC||1dd|1f6|o
+Huiskenshof|mh|||Putweg 45A|6343PD||1ey|1gd|o
+La Vita Felice|mh|||Klimmenderstraat 39|6343AA||1dc|1ex|o

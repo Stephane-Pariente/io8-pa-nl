@@ -1,0 +1,4 @@
+@nl_leende|51.2|5.4|nl|Leende
+Brouwershuis|mh|||Oostrikkerdijk 1|5595XC||16h|18b|o
+Fletcher Jagershorst|h|||Valkenswaardseweg 44|5595XB||15x|12y|o
+Riestenblik|mh|||Paaldijk 7|5595XL||y7|15j|o

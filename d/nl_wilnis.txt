@@ -1,0 +1,5 @@
+@nl_wilnis|52.0|4.7|nl|Wilnis
+Bed & Breakfast "Het Theepotje"|mh|||Gagelweg 6|3648AV||1e3|1ou|o
+Caravanpark Madeira|ch||||||1ae|18c|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1e8|1d6|mo
+Watertuin|ch||||||1ee|1a8|mo

@@ -1,0 +1,3 @@
+@nl_oosterstreek|52.7|6.0|nl|Oosterstreek
+Bed & Breakfast Upstairs|mh||2|Oosterseveldweg 22|8388MB||1fg|1e9|o
+Het Silverhuys|mh||||||1gf|18h|o

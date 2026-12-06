@@ -1,0 +1,17 @@
+@nl_ruinen|52.6|6.2|nl|Ruinen
+B&B De Achterdiek|mh||3|Ruinerveldweg 1|7963PL||19j|1gc|o
+B&B Heerlijk op Hees|mh||3|Hees 27|7963PA||159|1a0|o
+B&B De Beddestee|mh||2|Bos 5|7963SG||17j|16n|o
+B&B De Meidoornhof|mh||2|Westerstraat 55|7963BB||19f|16v|o
+B&B Hartje Ruinen|mh||2|Mr. Harm Smeengestraat 17|7963BM||18r|189|o
+B&B Het Oliemanshuisje|mh||1|Meppelerweg 16|7963RW||18r|15k|o
+B&B Wijnhoeve Runa|mh||1|Armweide 20|7963RT||1ap|ze|o
+Klein Witteveen|mh||1|Witteveen 1|7963RB||1eb|1a9|o
+B&B De Berghoeve|mh|||Achterma 15|7963PM||18k|1fi|o
+B&B De Blokhut|mh|||Anholt 3a|7963PZ||1bz|1o1|o
+Hotel De Stobbe|h|||Westerstraat 84|7963BE||198|16d|o
+Kuik|h|||Brink 15|7963AA||19d|18p|o
+Buitenplaats De Marke van Ruinen|ch|||Gijsselterweg 30|7963PE||162|1mp|mo
+Bungalowpark Lanka|ch|||Anholt 11|7963PZ||1ct|1mr|mo
+De Luxerij|ch|||Ronde Hoek 4|7963SC||16z|12h|mo
+Recreatiecentrum van Harte|ch||||||11e|1fk|mo

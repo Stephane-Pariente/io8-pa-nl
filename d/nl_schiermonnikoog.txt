@@ -1,0 +1,99 @@
+@nl_schiermonnikoog|53.3|6.0|nl|Schiermonnikoog
+De4dames|h||14|Langestreek 94|9166LG||1du|18b|o
+Om de Noord|h||13|Badweg 117|9166NH||1go|15p|o
+Duinzicht|h|||Badweg 17|9166ND||1ef|18i|o
+Graaf Bernstorff|h|||Reeweg 1|9166PW||1dj|18x|o
+Hotel van der Werff|h|||Reeweg 2|9166PX||1di|18o|o
+It Aude Kolonyhûs|h||||||1fp|177|o
+Kampeerboederij Springfield|ah|||Melle Grietjespad 17|9166LT||1cq|173|o
+Kampeerboerderij De Branding|mh|||Heereweg 2|9166SE||1cz|1dj|o
+La Marea|h|||Langestreek 13|9166LA||1dv|192|o
+Pension Westerburen|mh|||Middenstreek 32|9166LN||1dj|17v|o
+Strandhotel Noderstraun|ap||||||1gx|15p|o
+'t Kieftenest|ch|||Rijspolder 72|9166RZ||1ds|1da|mo
+'t Mouternistjen|ch|||Rijspolder 96|9166RZ||1e0|1d4|mo
+'t Musschenest|ch|||Rijspolder 11|9166RZ||1ds|1cb|mo
+'t Nonnetje|ch|||Rijspolder 29|9166RZ||1ds|1ct|mo
+Aanwaaien|ch|||Rijspolder 2B|9166RZ||1dx|1bn|mo
+Armeria|ch|||Rijspolder 64|9166RZ||1do|1de|mo
+Aurora|ch|||Langestreek 74|9166LE||1dx|18q|mo
+Balkenbrij|ch|||Rijspolder 2D|9166RZ||1dv|1bo|mo
+Bancksheerdt|ch|||Rijspolder 14|9166RZ||1di|1bw|mo
+Boersma`s Appartementen|ap|||Middenstreek 6|9166LN||1dk|18g|mo
+Boszicht|ap||||||1g8|16h|mo
+Buutvrij|ch|||Rijspolder 36|9166RZ||1dk|1cl|mo
+Casa Smilda|ch|||Buterblom 11|9166SJ||1d5|19t|mo
+Chalet (nom non renseigné)|ch|||Middenstreek 15|9166LL||1dh|188|mo
+De Beusenhof|ch|||Rijspolder 78|9166RZ||1dv|1df|mo
+De Kooiplaats|ap|||Kooipad 1|9166SB||1ee|1jg|mo
+De Krimp|ch|||Rijspolder 66|9166RZ||1dq|1dd|mo
+De Meridiaan|ch|||Rijspolder 15|9166RZ||1dp|1cd|mo
+De Schierloper|ch|||Rijspolder 73|9166RZ||1dt|1c3|mo
+De Trekvogels|ch|||Rijspolder 30|9166RZ||1dn|1ce|mo
+De Wissel|ch|||Rijspolder 70|9166RZ||1dt|1d8|mo
+De Zee de Zee|ch|||Rijspolder 8C|9166RZ||1dn|1bs|mo
+Deining|ch|||Rijspolder 33|9166RZ||1dt|1cz|mo
+Dijkzathe|ch|||Rijspolder 18|9166RZ||1di|1c1|mo
+Dune Bep|ch|||Reddingsweg 1A|9166PD||1eh|1ai|mo
+Esra|ch|||Rijspolder 65|9166RZ||1dv|1cb|mo
+Frederik Jan|ch|||Rijspolder 56|9166RZ||1dn|1d8|mo
+Geboeid|ch|||Rijspolder 40|9166RZ||1dk|1cq|mo
+Goudfazant|ch|||Rijspolder 52|9166RZ||1dn|1d2|mo
+Groepsaccommodatie De Aude Schuele|ap|||Badweg 1|9166NC||1e4|18o|mo
+Groepsaccommodatie Eureca|ap|||Heereweg 4|9166SE||1d4|1f7|mo
+Groepsaccomodatie "De Oorsprong"|ap|||Heereweg 8|9166SE||1db|1ig|mo
+Hannekommen|ch|||Rijspolder 2A|9166RZ||1dx|1bp|mo
+Het Willemsduin|ch|||Rijspolder 134|9166RZ||1dy|1bz|mo
+Honderdtwintig|ch|||Rijspolder 120|9166RZ||1e0|1cf|mo
+Hoogtij|ch|||Rijspolder 6|9166RZ||1dr|1bs|mo
+IJsvogel|ch|||Rijspolder 80|9166RZ||1dw|1de|mo
+Jagerskamp|ch|||Rijspolder 74|9166RZ||1ds|1dd|mo
+Jans|ch|||Noorderstreek 22|9166NR||1ec|196|mo
+Jolijn|ch|||Rijspolder 94|9166RZ||1dy|1db|mo
+Kleine beer|ch|||Klein Zwitserland 27|9166RE||1du|14z|mo
+Kompas|ch|||Rijspolder 47|9166RZ||1dx|1cr|mo
+Les Quatre Saisons|ch|||Rijspolder 75|9166RZ||1ds|1c1|mo
+Lilla Edet|ch|||Rijspolder 21|9166RZ||1dq|1cn|mo
+Lytje Hege|ap|||Pathmosstraat 1|9166PG||1dw|19u|mo
+Lytje Mosk|ch|||Molendijk 1A|9166NS||1e4|19a|mo
+Lytse Kabine|ch|||Rijspolder 38|9166RZ||1dk|1co|mo
+Navigator|ch|||Rijspolder 118|9166RZ||1dz|1cf|mo
+Nodewiin|ch|||Noorderstreek 6|9166NR||1ed|19q|mo
+Noorderlicht|ch|||Rijspolder 32|9166RZ||1dm|1cj|mo
+Nunerke|ch|||Karrepad 16|9166RM||1eg|179|mo
+Oase|ch|||Rijspolder 69|9166RZ||1dv|1c1|mo
+Oebele|ch|||Rijspolder 92|9166RZ||1dz|1d9|mo
+Op 'e Dûn|ch|||Noorderstreek 18|9166NR||1ec|19d|mo
+Over 't Wad|ch|||Rijspolder 48|9166RZ||1dm|1cx|mo
+Paardebloem|ch|||Rijspolder 8B|9166RZ||1do|1bs|mo
+Pluspunt|ch|||Rijspolder 42|9166RZ||1dm|1cq|mo
+Resort Schierduin|ap||||||1fj|176|mo
+Samar|ch|||Langestreek om de Noord 20|9166NX||1e2|191|mo
+Schierlicht|ch|||Langestreek 124|9166LH||1dq|17n|mo
+Schierplekkie|ch|||Rijspolder 61|9166RZ||1dw|1cg|mo
+Simmelstouwer|ch|||Rijspolder 110|9166RZ||1dz|1cs|mo
+Smûk|ch|||Rijspolder 54|9166RZ||1dp|1d7|mo
+Storm Stina|ch|||Rijspolder 50|9166RZ||1dn|1cz|mo
+Sukerjantjen|ch|||Rijspolder 77|9166RZ||1ds|1by|mo
+Taetskeshus|ch|||Rijspolder 82|9166RZ||1dz|1dg|mo
+Tietschia|ch|||Langestreek 98|9166LG||1dt|188|mo
+Toch Nog|ch|||Rijspolder 59|9166RZ||1dw|1cm|mo
+Tureluur|ch|||Rijspolder 27|9166RZ||1dr|1cu|mo
+Us Wente|ap|||Middenstreek 47|9166LM||1df|17b|mo
+Valkennest|ch|||Rijspolder 138|9166RZ||1dx|1bv|mo
+Veronique|ch|||Rijspolder 104|9166RZ||1e2|1cx|mo
+Vlinderhuis|ch|||Noorderstreek 21B|9166NP||1e5|194|mo
+Waddenoord|ch|||Rijspolder 2E|9166RZ||1du|1bo|mo
+Warre|ch|||Rijspolder 39|9166RZ||1dx|1d4|mo
+Westhoek|ap|||Middenstreek 56|9166LP||1di|17d|mo
+Wildzicht|ch|||Rijspolder 19|9166RZ||1dq|1cl|mo
+Windwachter II|ch|||Rijspolder 23|9166RZ||1dq|1cq|mo
+Witvink|ch|||Molendijk 8|9166NS||1e6|19c|mo
+Wylde Blom|ch|||Rijspolder 2|9166RZ||1ds|1bp|mo
+Zonnedauw|ch|||Rijspolder 57|9166RZ||1du|1cm|mo
+Zuiderburen|ch|||Rijspolder 24|9166RZ||1dl|1c7|mo
+Zumer|ap|||Stachouwerstraat 1a|9166PH||1ds|19z|mo
+Zw7|ch|||Zwarteduinenweg 7|9166RK||1e5|15p|mo
+de Blauwe Distel|ch|||Molendijk 2|9166NS||1e3|19d|mo
+de Keerkring|ch|||Rijspolder 13|9166RZ||1dr|1cd|mo
+de Lets|ch|||Noorderstreek 4|9166NR||1ef|19w|mo

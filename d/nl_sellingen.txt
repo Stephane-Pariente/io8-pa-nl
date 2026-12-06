@@ -1,0 +1,11 @@
+@nl_sellingen|52.8|7.0|nl|Sellingen
+Bed and Breakfast 't Laudehuus|mh||2|Ter Apelerstraat 25|9551XJ||ym|yp|o
+B&B Op 't Zuidveld|mh|||Zuidveldweg 21|9551XZ||z8|15u|o
+B&B Symphony|mh|||Zuid-esweg 9|9551AA||11d|13n|o
+B&B Ter Borg|mh|||Beetserweg 28|9551VE||13n|w6|o
+Gastenverblijf Velduil|mh|||Jipsingboertangerweg 3|9551TM||1cy|12p|o
+Herberg Sellingen|h|||Dorpsstraat 37|9551AC||14z|166|o
+Hotel de Waalehof|h|||Weenderstraat 4|9551TK||1di|15t|o
+Bungalowpark De Barkhoorn|ch||||||14p|y7|mo
+Camping De Iembarg|ch|||Jipsingboertangerweg 35|9551TN||1ae|v7|mo
+Landal Landgoed Bourtange|ch|||Beetserweg 6|9551VE||14k|zx|mo

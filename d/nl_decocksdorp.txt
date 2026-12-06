@@ -1,0 +1,50 @@
+@nl_decocksdorp|53.0|4.7|nl|De Cocksdorp
+De Smederij|mh||5|Kikkertstraat 47|1795AB||17n|1c1|o
+Natuurlijk|mh||2|Joan Hodshonstraat 8|1795AK||179|1b7|o
+B&B Slufterhoeve|mh|||Slufterweg 200|1795KM||zp|xs|o
+Boutique Hotel Texel|h|||Postweg 134A|1795JS||xt|10n|o
+Herberg de Aanleg|h||||||176|1b8|o
+Hotel het Anker van Texel|h|||Kikkertstraat 22-24|1795AD||17e|1bp|o
+Madura|mh|||Postweg 177A|1795JN||12h|15l|o
+Molenbos|h|||Postweg 224|1795JT||15y|1a2|o
+De Witte Hoek|ch||||||1c8|19g|mo
+Jachtlust Recreatie|ch||||||v8|18h|mo
+Maison d'hôtes (nom non renseigné)|mh|||Langeveldstraat 67|1795AG||17n|19x|mo
+Maison d'hôtes (nom non renseigné)|mh||||||18n|18z|mo
+Mystique 1|ch|||Vuurtorenweg 148|1795LN||1dg|18c|mo
+Nevada 17|ch|||Vuurtorenweg 148|1795LN||1di|18i|mo
+Nevada 18|ch|||Vuurtorenweg 148|1795LN||1di|18f|mo
+Nevada 19|ch|||Vuurtorenweg 148|1795LN||1di|18d|mo
+Nevada 2|ch|||Vuurtorenweg 148|1795LN||1dh|18f|mo
+Nevada 23|ch|||Vuurtorenweg 148|1795LN||1d9|18q|mo
+Nevada 24|ch|||Vuurtorenweg 148|1795LN||1d8|18q|mo
+Nevada 25|ch|||Vuurtorenweg 148|1795LN||1d7|18p|mo
+Nevada 29|ch|||Vuurtorenweg 148|1795LN||1d7|18m|mo
+Nevada 3|ch|||Vuurtorenweg 148|1795LN||1dh|18i|mo
+Nevada 30|ch|||Vuurtorenweg 148|1795LN||1d6|18m|mo
+Nevada 34|ch|||Vuurtorenweg 148|1795LN||1d7|18h|mo
+Nevada 4|ch|||Vuurtorenweg 148|1795LN||1dg|18o|mo
+Nevada 5|ch|||Vuurtorenweg 148|1795LN||1de|18m|mo
+Nevada 6|ch|||Vuurtorenweg 148|1795LN||1de|18l|mo
+Nevada 7|ch|||Vuurtorenweg 148|1795LN||1dc|18l|mo
+Newbay 20|ch|||Vuurtorenweg 148|1795LN||1di|18a|mo
+Newbay 27|ch|||Vuurtorenweg 148|1795LN||1d5|18p|mo
+Newbay 28|ch|||Vuurtorenweg 148|1795LN||1d8|18m|mo
+Newbay 31|ch|||Vuurtorenweg 148|1795LN||1d5|18m|mo
+Newbay 32|ch|||Vuurtorenweg 148|1795LN||1d5|18k|mo
+Newbay 33|ch|||Vuurtorenweg 148|1795LN||1d6|18h|mo
+Newbay 35|ch|||Vuurtorenweg 148|1795LN||1d8|18h|mo
+Newbay 36|ch|||Vuurtorenweg 148|1795LN||1d9|18h|mo
+Newport 10|ch|||Vuurtorenweg 148|1795LN||1dc|18o|mo
+Newport 11|ch|||Vuurtorenweg 148|1795LN||1dd|18p|mo
+Newport 12|ch|||Vuurtorenweg 148|1795LN||1de|18p|mo
+Newport 13|ch|||Vuurtorenweg 148|1795LN||1df|18q|mo
+Newport 14|ch|||Vuurtorenweg 148|1795LN||1di|18p|mo
+Newport 15|ch|||Vuurtorenweg 148|1795LN||1di|18m|mo
+Newport 16|ch|||Vuurtorenweg 148|1795LN||1di|18k|mo
+Newport 21|ch|||Vuurtorenweg 148|1795LN||1db|18r|mo
+Newport 22|ch|||Vuurtorenweg 148|1795LN||1da|18r|mo
+Newport 26|ch|||Vuurtorenweg 148|1795LN||1d5|18s|mo
+Newport 8|ch|||Vuurtorenweg 148|1795LN||1da|18l|mo
+Newport 9|ch|||Vuurtorenweg 148|1795LN||1db|18n|mo
+Schelpenoord|ch||||||1cc|195|mo

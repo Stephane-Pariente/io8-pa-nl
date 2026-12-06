@@ -1,0 +1,4 @@
+@nl_oss|51.6|5.3|nl|Oss
+Hotel-Restaurant Oss|h|4|60|Nelson Mandelaboulevard 22|5342CZ||172|1r1|o
+De Naaldhof|h|||Docfalaan 22|5342LD||14o|1zi|o
+Thuis|ap||||||19q|1ja|mo

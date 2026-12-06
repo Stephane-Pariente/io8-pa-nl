@@ -1,0 +1,9 @@
+@nl_joure|52.8|5.6|nl|Joure
+Bed & Breakfast Joure|mh|||Harddraversweg 89|8501CL||193|1f2|o
+Bed & Breakfast Klaar|mh|||'t Zand 2|8501BB||1bb|1hk|o
+Bed and Breakfast Freule Froukje|mh|||Harddraversweg 40|8501CN||19p|1fk|o
+Cecilia Catharina B&B|mh|||Meenscharweg 5|8501ZG||1gd|1p0|o
+Hajé|h|||Klokmakkerij 1|8501ZS||18c|1mn|o
+Hotel Anne Klare|h|||Zijl 1|8501AZ||1bc|1hg|o
+Hotel Country Rose|h||||||19n|1a4|o
+Op 't Zand|mh|||'t Zand 5a|8501BB||1bc|1ho|o

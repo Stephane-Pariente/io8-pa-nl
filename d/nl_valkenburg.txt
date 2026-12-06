@@ -1,0 +1,48 @@
+@nl_valkenburg|50.7|4.3|nl|Valkenburg
+Hotel Valkenburg by Mercure|h||78|De Leeuwhof 10|6301KZ||1a2|bq8|o
+Hotel Atlanta|h||36|Neerhem 20|6301CH||18q|btu|o
+Hotel 1711|h|3|17|Grendelplein 19|6301BS||193|bsw|o
+Atlas|h|||Nieuweweg 7|6301ES||1aj|btt|o
+B&B Panbos|mh||||||bdj|sv|o
+B&B Restaurant De La Ruïne|mh|||Neerhem 2|6301CH||18y|btk|o
+B&B Welkom|mh||||||bgu|12o|o
+Château St. Gerlach|h|||Joseph Corneli Allée 3|6301KK||1b7|bk8|o
+De Burghoeve|h|||Broekhem 134|6301HL||1bo|bp2|o
+De Geulvallei|h|||Onderstestraat 66|6301KC||1bb|bif|o
+Dionysos|h|||Grendelplein 20|6301BS||196|bst|o
+Dormio Wijnhotel Valkenburg|h|||Stationsstraat 21|6301EZ||1az|btm|o
+Fletcher Hotel-Restaurant Valkenburg|h|||Bosstraat 2-6|6301HM||1bo|br6|o
+Grand Hotel Voncken|h|||Walramplein 1|6301DC||196|btu|o
+Herberg Welgelegen|mh|||'t Boonrak 21|2235ED||bf2|126|o
+Heynen|h|||Broekhem 40|6301HJ||1ba|bry|o
+Hostellerie Valckenborgh|h|||Hovetstraat 3|6301CR||193|btu|o
+Hotel 2000|h|||Broekhem 33|6301HD||1b6|bry|o
+Hotel Botterweck|h|||Bogaardlaan 4|6301CZ||19m|btp|o
+Hotel Courage|h|||Grotestraat Centrum 32|6301CX||19k|bti|o
+Hotel Geste|h|||Neerhem 19|6301CD||18v|bts|o
+Hotel Janssen|h|||Neerhem 13|6301CD||18x|btr|o
+Hotel Lahaye|h|||Sint Gerlach 5|6301JA||1bq|blb|o
+Hotel Leto|h|||Daalhemerweg 22|6301BK||18w|bsx|o
+Hotel Opdeboud|h|||Parallelweg 5|6301XX||1bt|brz|o
+Hotel Palanka|h|||Walramplein 9|6301DC||195|bu2|o
+Hotel Parkzicht|h|3||Wilhelminalaan 63|6301GH||19m|bsz|o
+Hotel Rido|h||||||1d4|bxx|o
+Hotel Schaepkens van St Fijt|h|||Nieuweweg 42|6301EV||1aw|bud|o
+Hotel Walram|h|||Walramplein 37|6301DC||19e|buc|o
+Hotel de Uitkijk|h|||Broekhem 68|6301HK||1bj|br8|o
+Hotel de Wilde Kriek|h||||||1bn|bvx|o
+Hotel- Brasserie Vroenhof|h|||Vroenhof 40|6301KG||1c8|bhs|o
+Hulsman|h|||de Guascostraat 16|6301CT||197|btq|o
+La Piazza|h|||Grendelplein 17|6301BS||194|bsz|o
+Le Baroudeur|h|||Daalhemerweg 140|6301BM||17k|brs|o
+Le Bistro|h|||Grotestraat Centrum 3|6301CV||199|btg|o
+Monopole|h|||Nieuweweg 22|6301ET||1aj|btz|o
+Montagna del Mondo|h|||Grendelplein 15|6301BS||195|bsz|o
+Parkhotel Valkenburg|h|||Neerhem 68|6301CJ||180|bum|o
+Pension Bergrust|h|2||Emmaberg 8|6301ER||1c5|bwv|o
+Riche|h|||Neerhem 26|6301CH||18o|btx|o
+Scheepers|h|||Sint Pieterstraat 18|6301DR||19w|bua|o
+Thermae 2000 hotel|h|||Cauberg 27|6301BT||18c|bra|o
+Villa Voorenburg|h||||||1b2|bse|o
+Villa Warempel|mh||||||19x|bro|o
+Landal Kasteeldomein De Cauberg|ch|||Cauberg 29|6301BT||17h|bqx|mo

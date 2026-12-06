@@ -1,0 +1,95 @@
+@nl_westterschelling|53.2|5.1|nl|West-Terschelling
+Oepkes|h||21|de Ruyterstraat 3|8881AM||182|vu|o
+Hotel Buren|h||16|Burgemeester Mentzstraat 20|8881AL||184|vk|o
+Hostel Terschelling|ah|||'t Land 2|8881GA||1ab|103|o
+Hotel Bornholm|h|||Hoofdweg 6|8881HA||1be|11b|o
+Hotel Schylge|h|4|||||1a8|y6|o
+Landal West Terschelling|h||||||1ad|x8|o
+Paal 8|h|||Badweg West 4|8881HG||1j9|16w|o
+Pension de Wadden|ah||||||18t|w6|o
+WestCord ApartHotel Boschrijck|h|||Sportlaan 5|8881EP||1be|xl|o
+WestCord townhall|h||||||1bg|xo|o
+Huize Brandaris|ap||10|Westerbuurtstraat 6|8881AD||17x|vu|mo
+Appartement Arjensduin|ap||4|Hoofdweg 7-3|8881HA||1bj|11u|mo
+Appartement Grootduin|ap||3|Hoofdweg 7-2|8881HA||1bi|11t|mo
+Appartement Helmduin|ap||3|Hoofdweg 7-1|8881HA||1bh|11u|mo
+'t Mierennest|ch|||West aan Zee 113|8881HB||1ja|17m|mo
+'t Paalhuis|ch|||West aan Zee 179|8881HB||1j1|18x|mo
+Beau Site|ch|||West aan Zee 143|8881HB||1ji|195|mo
+Bolderik|ch|||West aan Zee 172|8881HB||1j8|194|mo
+Bonte Piet|ch|||West aan Zee 117|8881HB||1jf|17t|mo
+Brandaris|ch|||West aan Zee 123|8881HB||1jf|183|mo
+Carrageen|ch|||West aan Zee 149|8881HB||1jc|18e|mo
+Chalet (nom non renseigné)|ch|||West aan Zee 127|8881HB||1jj|18d|mo
+Cypprian|ch|||West aan Zee 107|8881HB||1j6|17d|mo
+Danske|ch|||West aan Zee 119A|8881HB||1jg|17w|mo
+De Aalscholver|ch|||West aan Zee 183|8881HB||1j0|198|mo
+De Alk|ch|||West aan Zee 182|8881HB||1iz|194|mo
+De Badgast|ch|||West aan Zee 162|8881HB||1j8|187|mo
+De Blauwe Stiekel|ch|||West aan Zee 111|8881HB||1jb|17h|mo
+De Kim|ch|||West aan Zee 109|8881HB||1jb|17b|mo
+De Kobbe|ch|||West aan Zee 152|8881HB||1ja|181|mo
+De Kogge|ch|||West aan Zee 125|8881HB||1jj|188|mo
+De Kotter|ch|||West aan Zee 106|8881HB||1j4|17e|mo
+De Reiger|ch|||West aan Zee 175|8881HB||1iy|18r|mo
+De Rietgans|ch|||West aan Zee 178|8881HB||1j0|18u|mo
+De Roerdomp|ch|||West aan Zee 177|8881HB||1iz|18v|mo
+De Wulk|ch|||West aan Zee 126|8881HB||1jg|18b|mo
+De Zeearend|ch|||West aan Zee 184|8881HB||1j4|196|mo
+De Zeekoet|ch|||West aan Zee 181|8881HB||1j2|194|mo
+De Zilvermeeuw|ch|||West aan Zee 180|8881HB||1j2|192|mo
+Doerak|ch|||West aan Zee 167|8881HB||1jb|18v|mo
+Duinroos|ch|||West aan Zee 104|8881HB||1j2|17m|mo
+Duinroosje|ch|||Dellewal 15|8881EG||1a7|z2|mo
+Eersteling|ch|||West aan Zee 101|8881HB||1iz|17g|mo
+Het Baken|ch|||West aan Zee 135|8881HB||1jm|18u|mo
+Hoogtij|ch|||West aan Zee 130|8881HB||1jg|18m|mo
+Inhout|ch|||West aan Zee 138|8881HB||1jm|18z|mo
+Itscasa|ch|||West aan Zee 103|8881HB||1j1|17f|mo
+Kaap West|ch|||West aan Zee 171|8881HB||1j9|198|mo
+Kajak|ch|||West aan Zee 170|8881HB||1jg|195|mo
+Kiekendief|ch|||West aan Zee 176|8881HB||1iz|18r|mo
+Kokkel|ch|||West aan Zee 168|8881HB||1jc|18z|mo
+La Barraka|ch|||West aan Zee 151|8881HB||1jb|185|mo
+Landal Kaap West|ap||||||17l|v4|mo
+Lepelaar|ch|||West aan Zee 155|8881HB||1j7|17o|mo
+Malino|ch|||West aan Zee 159|8881HB||1j4|17u|mo
+Muis|ch|||West aan Zee 110|8881HB||1je|17a|mo
+Nautilus|ch|||West aan Zee 150|8881HB||1jc|189|mo
+Noorderbreedte|ch|||West aan Zee 186|8881HB||1j6|19g|mo
+Noordwester|ch|||West aan Zee 145|8881HB||1jg|18w|mo
+Oostend|ch|||Badweg West 4B|8881HG||1j4|174|mo
+Op 'e Riid|ch|||West aan Zee 139|8881HB||1jn|193|mo
+Paal 9|ch|||West aan Zee 169A|8881HB||1je|196|mo
+Pal Zuid|ch|||West aan Zee 185|8881HB||1j6|19c|mo
+Parnassia|ch|||Longway 28A|8881CM||1bc|w0|mo
+Perspectief|ch|||West aan Zee 161|8881HB||1j7|183|mo
+Petite Fleur|ch|||West aan Zee 119|8881HB||1jd|17t|mo
+Praatpaal|ch|||West aan Zee 158|8881HB||1j3|17r|mo
+Regina Nostra|ch|||West aan Zee 174|8881HB||1j6|18s|mo
+Ruige Hoek|ch|||West aan Zee 165|8881HB||1j9|18k|mo
+Scharrelaar|ch|||West aan Zee 147|8881HB||1jd|18q|mo
+Silhouet|ch|||West aan Zee 140|8881HB||1jo|196|mo
+Skoitegat|ch|||West aan Zee 173|8881HB||1j7|191|mo
+Skylge|ch|||West aan Zee 120|8881HB||1je|17x|mo
+Strandgaper|ch|||West aan Zee 124|8881HB||1jg|186|mo
+Sé Ljurk|ch|||West aan Zee 142|8881HB||1jr|194|mo
+Thalatta|ch|||West aan Zee 166|8881HB||1ja|18s|mo
+Tjuut|ch|||West aan Zee 116|8881HB||1jg|17p|mo
+Toriba|ch|||West aan Zee 153|8881HB||1j9|17x|mo
+Us Taflecht|ch|||West aan Zee 121|8881HB||1jg|17y|mo
+Vakantiepark Dellewal|ap|||'t Land 3|8881GA||1al|10h|mo
+Vossenhol|ch|||West aan Zee 163|8881HB||1j9|18d|mo
+Vuurduin|ch|||West aan Zee 141|8881HB||1jq|190|mo
+Waardenburg|ch|||West aan Zee 114|8881HB||1jc|17o|mo
+Waterman|ch|||West aan Zee 105|8881HB||1j5|17l|mo
+Westend|ch|||Badweg West 4A|8881HG||1j4|170|mo
+Wiekel|ch|||West aan Zee 115|8881HB||1jf|17l|mo
+Wielewaal|ch|||West aan Zee 148|8881HB||1jc|18k|mo
+Windvanger|ch|||West aan Zee 160|8881HB||1j6|17z|mo
+Woelwijk|ch|||West aan Zee 146|8881HB||1je|18t|mo
+Zandhaas|ch|||West aan Zee 144|8881HB||1jh|190|mo
+Zeekaag|ch|||West aan Zee 131|8881HB||1jj|18k|mo
+Zeekraal|ch|||West aan Zee 169|8881HB||1jd|192|mo
+Zuiderkruis|ch|||West aan Zee 136|8881HB||1jj|18u|mo
+trètes|ch|||West aan Zee 154|8881HB||1j8|17t|mo

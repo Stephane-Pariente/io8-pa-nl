@@ -1,0 +1,4 @@
+@nl_zuidland|51.7|4.1|nl|Zuidland
+De Hartewens|mh|||Ring 2|3214AT||xz|191|o
+BenB Zuidoord|ap||||||s5|14y|mo
+Zuytland Buiten|ch||||||yh|1bu|mo

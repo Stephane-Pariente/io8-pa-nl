@@ -1,0 +1,35 @@
+@nl_hellendoorn|52.2|6.2|nl|Hellendoorn
+Fletcher|h||28|Johanna van Burenstraat 9-BEDR|7447HB||1gb|1w6|o
+Steenbergen|mh||4|Holsenerweg 8a|7447RL||1lb|1va|o
+'t Koehuus|mh||2|Koestraat 13|7447CE||1gs|1xg|o
+Hallinkhoeve|mh||1|Stobbelaarweg 2|||1xh|1zx|o
+In de Dorpsstraat|mh||1|Dorpsstraat 57|7447CP||1gt|1ws|o
+Bakker's Bed & Breakfast|mh|||Ninaberlaan 34g|7447AE||1et|1xw|o
+Biej'oons tuus|mh|||Vonkerserve 23|7447VE||1js|1vp|o
+Bosryck Eelen|mh|||Nieuwe Twentseweg 4|7447PM||1m4|1u9|o
+De Bos-hut|mh|||Hellendoornsebergweg 11|7447PA||1ex|1vj|o
+De Bosrand|mh|||Veldhuizenweg 7|7447PN||1ng|1si|o
+De Hooizolder|mh|||Noord Esweg 31|7447GA||1iw|1sv|o
+De Huttert|mh||||||1nh|1i6|o
+De Klaproos|mh|||Stobbelaarweg 4|7447TE||1x2|210|o
+De Reggestee|mh|||Hancateweg-Oost 5|7447TL||1tm|1v4|o
+De Schuilstal|mh|||Hancateweg-West 4|7447TC||1t4|1qf|o
+Harberssteegje|mh|||Voordamweg 11a|7447CA||1gd|1yk|o
+Hellendoorn|mh|||Geerhard Boschstraat 2b|7447HA||1gr|1wk|o
+Hof der Wonderen|mh|||Piksenweg 42-BEDR|7447SE||1n1|26c|o
+Koetshuis onder de Linde|mh|||Elerbergweg 3-BEDR|7447PL||1n3|1p6|o
+Landgoed De Uitkijk|h|||Hellendoornsebergweg 8|7447PA||1ej|1v1|o
+Stee O Kee's|mh|||Kathuizenweg 7a-BEDR|7447PC||1ko|1ks|o
+Tonia's Hoeve|mh|||Knollenhaarweg 1-BEDR|7447PP||1nr|1ru|o
+Villa Vos|mh|||Sanatoriumlaan 10|7447PK||1l1|1os|o
+Weidezicht|mh|||Schaddenveldsweg 11|7447PV||1ra|1ly|o
+B 't Oale Spoor|ch|||Pastoor Rientjesstraat 83|7447GG||1e0|1xi|mo
+Chalet (nom non renseigné)|ch||||||1la|277|mo
+Hof van Salland|ch|||Knollenhaarweg 7|7447PP||1so|1ni|mo
+In de Heuvelrug|ch|||Nieuwe Twentseweg 15|7447PM||1lr|1u8|mo
+Maison d'hôtes (nom non renseigné)|mh|||Katenhorstweg 4c|7447RN||1k2|24o|mo
+Maison d'hôtes (nom non renseigné)|mh|||Reefhuisweg 5-BEDR|7447TA||1uw|1x9|mo
+Maison d'hôtes (nom non renseigné)|mh|||Hellendoornseweg 40a|7447SH||1on|25s|mo
+Maison d'hôtes (nom non renseigné)|mh|||Klumperweg 3-BEDR|7447RT||1ph|1vz|mo
+Vakantiepark Hellendoorn|ch|||Sanatoriumlaan 6-BEDR|7447PK||1lc|1sy|mo
+Vakantiepark Hellendoorn|ch||||||1lr|1t7|mo

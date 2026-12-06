@@ -1,0 +1,9 @@
+@nl_ede|51.9|5.5|nl|Ede
+De Reehorst|h||10|Bennekomseweg 24|6717LM||yg|1bl|o
+B&b|mh|||Schoonenburg 70|6714GD||157|15d|o
+De Bosrand|h|||Bosrand 28|6718ZN||163|1eq|o
+Hotel de Paasberg|h|||Arnhemseweg 20|6711HA||13r|1ca|o
+Bospark Ede|ch||||||1aw|1b9|mo
+Chalet (nom non renseigné)|ch||||||1al|1b0|mo
+Het Horabos|ch||||||xo|1ix|mo
+Landgoed Valkenburg|ch||||||xc|1k0|mo

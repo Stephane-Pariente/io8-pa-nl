@@ -1,0 +1,8 @@
+@nl_monnickendam|52.3|4.8|nl|Monnickendam
+Hotel-Restaurant De Posthoorn|h|||Noordeinde 43|1141AG||18p|1tc|o
+Hôtel (nom non renseigné)|h||||||19g|1tu|mo
+Maison d'hôtes (nom non renseigné)|mh|||Monnickenmeer 4|1141PB||16q|1m6|mo
+Maison d'hôtes (nom non renseigné)|mh|||Oudelandsdijkje 8|1141PH||195|1f4|mo
+Maison d'hôtes (nom non renseigné)|mh|||Margrietstraat 29|1141EV||16u|1tb|mo
+Maison d'hôtes (nom non renseigné)|mh|||Jan Mauwlaan 19|1141HH||176|1vb|mo
+Maison d'hôtes (nom non renseigné)|mh|||Trintel 74|1141DS||14y|1v0|mo

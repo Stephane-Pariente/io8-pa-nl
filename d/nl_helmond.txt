@@ -1,0 +1,5 @@
+@nl_helmond|51.3|5.5|nl|Helmond
+Golden Tulip Hotel West-Ende|h||105|Steenweg 1|5707CD||1dn|15w|o
+Fletcher Wellness-Hotel Helmond|h|4||Scheepsboulevard 2|5705KZ||1b8|18t|o
+Frank's backpackers hostel Helmond|ah|||Beelsstraat 21-23|5701KS||1e0|18w|o
+St. Lambert|h|||Markt 2|5701RK||1dn|17c|o

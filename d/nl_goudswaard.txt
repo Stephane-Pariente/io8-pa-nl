@@ -1,0 +1,5 @@
+@nl_goudswaard|51.6|4.1|nl|Goudswaard
+B&B De Nieuwendijk|mh||||||16y|1pt|o
+Laurettehoeve|ch|||Tiengemeten 1|3267LE||15a|1hu|mo
+Nicolehoeve|ch|||Tiengemeten 2|3267LE||15f|1hh|mo
+Sluiswachterswoning|ch|||Tiengemeten 3|3267LE||157|1i3|mo

@@ -1,0 +1,5 @@
+@nl_westerbork|52.7|6.4|nl|Westerbork
+Hotel Restaurant De Westerburcht|h|||Hoofdstraat 7|9431AB||15n|1lx|o
+Hotel Restaurant Ruyghe Venne|h|||Beilerstraat 24A|9431TA||16l|1g2|o
+Vakantiepark Drentse Lagune|ch|||Gagelmaat 5|9431KV||1aa|1oj|mo
+Vakantiepark Het Timmerholt|ch|||Gagelmaat 4-101|9431KT||1aw|1oh|mo

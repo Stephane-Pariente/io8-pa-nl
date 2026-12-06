@@ -1,0 +1,5 @@
+@nl_diffelen|52.4|6.4|nl|Diffelen
+Herberg Tante Klas|mh||4|Rheezerweg 123|7795DB||117|19c|o
+Hotel de Gloepe|h|||Rheezerweg 84a|7795DA||yi|18k|o
+Chalet (nom non renseigné)|ch||||||v0|15i|mo
+Wood Parcs|ch||||||up|1bs|mo

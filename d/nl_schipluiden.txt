@@ -1,0 +1,8 @@
+@nl_schipluiden|51.8|4.2|nl|Schipluiden
+B&B Rechthuis van Zouteveen|mh|||Vlaardingsekade 57|2636BD||152|xi|o
+Bed & Breakfast Kleyn Hof|mh|||Vlaardingsekade 2|2636BA||1d6|w9|o
+De Weijde Blick|mh|||Zouteveenseweg 12|2636EH||1ac|yi|o
+Pomphuis van Zouteveen|mh|||Vlaardingsekade 57a|2636BD||150|xl|o
+Vlaardingse Schouw|mh|||Vlaardingsekade 57b|2636BD||150|xk|o
+De Dichter|ch|||Abtswoude 46|2636EE||1cr|15n|mo
+De Vogelvlucht|ch|||Zouteveenseweg 6|2636EH||1aw|y5|mo

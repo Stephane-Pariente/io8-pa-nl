@@ -1,0 +1,5 @@
+@nl_kaag|52.1|4.4|nl|Kaag
+Hotel Orion|h|2|24|Julianalaan 19|2159LB||w1|185|o
+De Zonnehoed|mh||||||zl|15o|o
+Watersport academy De Kaag|ah|||Wilhelminalaan 12-16|||vd|17p|o
+Chalet (nom non renseigné)|ch||||||uj|188|mo

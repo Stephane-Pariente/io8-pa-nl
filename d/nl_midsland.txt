@@ -1,0 +1,192 @@
+@nl_midsland|53.2|5.1|nl|Midsland
+De Witte Handt|h||15|Westerdam 10|8891GM||1em|1ez|o
+'t Wapen|h||||||1ew|1g1|o
+De Wadvaarder B&B|mh|||Westerburen 30|8891GP||1et|1ev|o
+Duinland|h|||Duinweg Midsland 95|8891HR||1gi|1az|o
+Hotel Claes Compaen|h|||Heereweg 36|8891HT||1gy|1fh|o
+'T Fort|ap||||||1dv|1fa|mo
+'t Binnenduyn|ch|||Midsland aan Zee 417|8891HV||1kf|1ej|mo
+'t Kuultsje|ch|||Midsland aan Zee 390|8891HV||1kl|1g7|mo
+'t Schellinkje|ch|||Midsland aan Zee 439|8891HV||1kn|1f4|mo
+'t Valckje|ch|||Midsland aan Zee 325|8891HV||1k1|1ff|mo
+'t Zeepaardje|ch|||Midsland aan Zee 435|8891HV||1kk|1ew|mo
+Aeolus|ch|||Midsland aan Zee 348|8891HV||1k3|1g1|mo
+Apenstaartje|ch|||Midsland aan Zee 334|8891HV||1k3|1gk|mo
+Apollo|ch|||Midsland aan Zee 434|8891HV||1kr|1g7|mo
+Aurora Borealis|ch|||Midsland aan Zee 389|8891HV||1kj|1fv|mo
+Bahrein|ch|||Midsland aan Zee 437|8891HV||1kl|1f0|mo
+Basse mer|ch|||Midsland aan Zee 393|8891HV||1kn|1fy|mo
+Bellevue|ch|||Midsland aan Zee 304|8891HV||1jw|1g3|mo
+Beredruif|ch|||Midsland aan Zee 378|8891HV||1ki|1gs|mo
+Bergeend|ch|||Midsland aan Zee 322|8891HV||1k4|1he|mo
+Betelgeuze|ch|||Midsland aan Zee 388|8891HV||1kj|1g5|mo
+Blauwe wimpel|ch|||Midsland aan Zee 432|8891HV||1kv|1g7|mo
+Bon Bini|ch|||Midsland aan Zee 312|8891HV||1jz|1go|mo
+Boschplaat|ch|||Midsland aan Zee 415|8891HV||1kg|1eo|mo
+Branding|ch|||Midsland aan Zee 311|8891HV||1k7|1fu|mo
+Brouwershaven|ch|||Midsland aan Zee 451|8891HV||1kp|1fs|mo
+Bussanova|ch|||Midsland aan Zee 467|8891HV||1kt|1fj|mo
+Calluna|ch|||Duinweg Midsland 104|8891HR||1h9|1g1|mo
+Chalet (nom non renseigné)|ch||||||1kz|1fu|mo
+Chuchubi|ch|||Duinweg Midsland 120|8891HR||1hd|1ga|mo
+Clim|ch|||Midsland aan Zee 459|8891HV||1kx|1fr|mo
+Corry|ch|||Midsland aan Zee 337|8891HV||1ka|1f8|mo
+Cranberry|ch|||Midsland aan Zee 346|8891HV||1k5|1g2|mo
+De Bij|ch|||Midsland aan Zee 342|8891HV||1k0|1g3|mo
+De Boei|ch|||Midsland aan Zee 483|8891HV||1kq|1et|mo
+De Dageraad|ch|||Midsland aan Zee 430|8891HV||1kt|1gb|mo
+De Elzen|ch|||Duinweg Midsland 57|8891HR||1gq|1d7|mo
+De Helmpollen|ch|||Midsland aan Zee 455|8891HV||1kt|1fz|mo
+De Kajuit|ch|||Midsland aan Zee 384|8891HV||1ki|1gc|mo
+De Klump|ch|||Midsland aan Zee 430A|8891HV||1kq|1gb|mo
+De Kooi|ch|||Noordlandweg 21|8891HP||1gu|1gc|mo
+De Lamp|ch|||Midsland aan Zee 353|8891HV||1jy|1f7|mo
+De Lispeltuut|ch|||Midsland aan Zee 328|8891HV||1k6|1h0|mo
+De Moerbei|ch|||Duinweg Midsland 110|8891HR||1h7|1gb|mo
+De Vrijbuiter|ch|||Midsland aan Zee 485|8891HV||1ko|1eq|mo
+De Wieuwk|ch|||Duinweg Midsland 108|8891HR||1h7|1g7|mo
+De Zeven Gouden Appels|ch|||Duinweg Midsland 122|8891HR||1hc|1g7|mo
+Deining|ch|||Midsland aan Zee 385|8891HV||1jx|1eo|mo
+Den Ilp|ch|||Midsland aan Zee 411|8891HV||1ki|1ex|mo
+Diamant|ch|||Midsland aan Zee 327|8891HV||1k0|1fb|mo
+Doornwijck|ch|||Midsland aan Zee 465|8891HV||1kw|1fm|mo
+Duinkorrel|ch|||Midsland aan Zee 407|8891HV||1kh|1f2|mo
+Duinpan|ch|||Midsland aan Zee 408|8891HV||1kz|1h2|mo
+Duinstee|ch|||Midsland aan Zee 374|8891HV||1kk|1h3|mo
+Duinster|ch|||Midsland aan Zee 391|8891HV||1kl|1fy|mo
+Duintje Del|ch|||Midsland aan Zee 475|8891HV||1kr|1fa|mo
+Duinvallei|ch|||Midsland aan Zee 343|8891HV||1k9|1f0|mo
+Duunhoes|ch|||Midsland aan Zee 360|8891HV||1ke|1gt|mo
+Duunt, de|ch|||Midsland aan Zee 443|8891HV||1km|1fc|mo
+Duurzaam Veldzicht|ch||||||1gi|1g3|mo
+Eachweld|ch|||Midsland aan Zee 358|8891HV||1kd|1gn|mo
+Egeltje|ch|||Midsland aan Zee 394|8891HV||1km|1gf|mo
+Egmondia|ch|||Midsland aan Zee 420|8891HV||1ks|1gp|mo
+Erika|ch|||Midsland aan Zee 426|8891HV||1kv|1ge|mo
+Eutopia|ch|||Midsland aan Zee 324|8891HV||1k7|1he|mo
+Fairoglen|ch|||Heereweg 42-54|8891HT||1hi|1fy|mo
+Familiepark Terpstra|ch||||||1gt|1h1|mo
+Fermatina|ch|||Midsland aan Zee 351|8891HV||1jz|1f2|mo
+Flierefluiter|ch|||Midsland aan Zee 436|8891HV||1ko|1g6|mo
+Fuut|ch|||Midsland aan Zee 403A|8891HV||1kf|1fb|mo
+Gele Brem|ch|||Midsland aan Zee 404A|8891HV||1kq|1h3|mo
+Geluksplak|ch|||Midsland aan Zee 409|8891HV||1kf|1ez|mo
+Genista|ch|||Duinweg Midsland 102|8891HR||1h7|1g2|mo
+Gouden Bal|ch|||Midsland aan Zee 310|8891HV||1jy|1gi|mo
+Graspieper|ch|||Duinweg Midsland 106|8891HR||1ha|1g6|mo
+Grutto|ch|||Midsland aan Zee 401A|8891HV||1kh|1ff|mo
+Hangar|ch|||Midsland aan Zee 345|8891HV||1k7|1ew|mo
+Hazeleger|ch|||Midsland aan Zee 362|8891HV||1kf|1gy|mo
+Helmhoeve|ch|||Midsland aan Zee 383|8891HV||1jw|1ek|mo
+Hoeve 't Noord|ch|||Noordlandweg 8|8891HP||1gl|1go|mo
+Hoogerlust|ch|||Midsland aan Zee 366|8891HV||1kf|1h8|mo
+Horizon|ch|||Midsland aan Zee 487|8891HV||1ko|1el|mo
+Huis ter Duin|ch|||Midsland aan Zee 395|8891HV||1ki|1fs|mo
+Huisje Aldabi|ch|||Midsland aan Zee 429|8891HV||1ki|1ei|mo
+Hulot|ch|||Midsland aan Zee 336|8891HV||1k1|1ge|mo
+Idylle|ch|||Duinweg Midsland 35|||1gv|1e0|mo
+Imrama|ch|||Midsland aan Zee 349|8891HV||1k2|1ez|mo
+Jacqueline|ch|||Midsland aan Zee 463|8891HV||1kt|1fq|mo
+Japke|ch|||Midsland aan Zee 302|8891HV||1jv|1fz|mo
+Jong Holland|ch|||Midsland aan Zee 319|8891HV||1k6|1fo|mo
+Kanaän|ch|||Midsland aan Zee 481|8891HV||1kr|1ey|mo
+Karbonkel|ch|||Midsland aan Zee 381|8891HV||1js|1en|mo
+Klaverblad|ch||||||1go|1ds|mo
+Kleine Beer, de|ch|||Midsland aan Zee 326|8891HV||1k7|1h5|mo
+Klimop|ch|||Midsland aan Zee 400|8891HV||1kp|1gt|mo
+Kobbe|ch|||Duinweg Midsland 112|8891HR||1ha|1ga|mo
+Koekoeksnest|ch|||Midsland aan Zee 425|8891HV||1kj|1eb|mo
+Kokkel, de|ch|||Midsland aan Zee 352|8891HV||1kd|1g8|mo
+Konijnehol|ch|||Midsland aan Zee 364|8891HV||1kf|1h3|mo
+Kraaiheide|ch|||Midsland aan Zee 339|8891HV||1kb|1f4|mo
+Kruisbek|ch|||Midsland aan Zee 331|8891HV||1k2|1f4|mo
+Landal Schuttersbos|ch||||||1ge|1bf|mo
+Liberty glo|ch|||Midsland aan Zee 416|8891HV||1kt|1gu|mo
+Liesbeth|ch|||Midsland aan Zee 372|8891HV||1kl|1h7|mo
+Lobke|ch|||Midsland aan Zee 373|8891HV||1jt|1f6|mo
+Longway|ch|||Midsland aan Zee 354|8891HV||1ke|1ge|mo
+Lutine|ch|||Midsland aan Zee 344|8891HV||1k4|1g6|mo
+Marijke|ch|||Midsland aan Zee 397|8891HV||1kj|1fk|mo
+Midsduin|ch|||Midsland aan Zee 398|8891HV||1kp|1go|mo
+Mijn Nederland|ch|||Midsland aan Zee 309|8891HV||1k4|1fu|mo
+Montagne russe|ch|||Midsland aan Zee 306|8891HV||1jx|1g8|mo
+Myosotis|ch|||Duinweg Midsland 114|8891HR||1h7|1gf|mo
+Neeke|ch|||Midsland aan Zee 477|8891HV||1ks|1f6|mo
+Nel|ch|||Midsland aan Zee 433|8891HV||1kj|1es|mo
+Nienke|ch|||Midsland aan Zee 371|8891HV||1jr|1fa|mo
+Nij Jit|ch|||Midsland aan Zee 421|8891HV||1kf|1ec|mo
+Noordvaarder|ch|||Midsland aan Zee 431|8891HV||1kj|1en|mo
+Noordzee|ch|||Midsland aan Zee 303|8891HV||1jy|1fr|mo
+Om 't Noord|ch||||||1ge|1ft|mo
+Om Aest|ch|||Midsland aan Zee 410|8891HV||1l3|1gr|mo
+Om de Noord|ch|||Midsland aan Zee 479|8891HV||1kq|1f3|mo
+Orchis|ch|||Midsland aan Zee 406|8891HV||1ku|1h5|mo
+Paal 11|ch|||Midsland aan Zee 330|8891HV||1k6|1gw|mo
+Panorama|ch|||Midsland aan Zee 491|8891HV||1kn|1eg|mo
+Patria|ch|||Duinweg Midsland 118|8891HR||1hd|1gd|mo
+Pirola|ch|||Midsland aan Zee 424|8891HV||1ks|1gh|mo
+Punkaharju|ch|||Midsland aan Zee 338|8891HV||1k1|1gb|mo
+Rabbit Hill|ch|||Midsland aan Zee 314|8891HV||1k1|1gt|mo
+Roodhalsfuut|ch|||Midsland aan Zee 403|8891HV||1kg|1fa|mo
+Rosse Grutto|ch|||Midsland aan Zee 401|8891HV||1kh|1fe|mo
+Rozemarijn|ch|||Midsland aan Zee 423|8891HV||1kh|1ec|mo
+Roôn|ch|||Duinweg Midsland 116|8891HR||1ha|1gd|mo
+Résidence Terschelling|ch||||||1gc|1f6|mo
+Saffier|ch|||Midsland aan Zee 329|8891HV||1k1|1f7|mo
+Schelpenland|ch|||Midsland aan Zee 361|8891HV||1jv|1fg|mo
+Siesta|ch|||Midsland aan Zee 321|8891HV||1k5|1fm|mo
+Sil|ch|||Midsland aan Zee 453|8891HV||1kq|1fx|mo
+Skierroek|ch|||Midsland aan Zee 396|8891HV||1kp|1gj|mo
+Skylgerduin|ch|||Noordlandweg 8|8891HP||1gs|1gh|mo
+Smalle kust|ch|||Midsland aan Zee 305|8891HV||1k0|1fs|mo
+Smaragd|ch|||Midsland aan Zee 379|8891HV||1js|1er|mo
+Sonnevanck|ch|||Midsland aan Zee 471|8891HV||1kw|1ff|mo
+Spin, de|ch|||Midsland aan Zee 368|8891HV||1kh|1h6|mo
+Springtij|ch|||Midsland aan Zee 405A|8891HV||1ki|1f7|mo
+Sterna|ch|||Midsland aan Zee 323|8891HV||1k2|1fj|mo
+Strandjutter|ch|||Midsland aan Zee 441|8891HV||1km|1f8|mo
+Stransdune|ch|||Midsland aan Zee 428|8891HV||1ky|1ga|mo
+Surplus|ch|||Duinweg Midsland 68|8891HR||1gz|1gg|mo
+Sylt|ch|||Midsland aan Zee 386|8891HV||1kh|1g6|mo
+Tadorna|ch|||Midsland aan Zee 341|8891HV||1kb|1ex|mo
+Takaharju|ch|||Midsland aan Zee 340|8891HV||1k0|1g8|mo
+Tegaare|ch|||Midsland aan Zee 461|8891HV||1ku|1fu|mo
+The Mermaid|ch|||Midsland aan Zee 308|8891HV||1jx|1ge|mo
+Tip|ch|||Midsland aan Zee 333|8891HV||1k6|1f3|mo
+Tipperary|ch|||Midsland aan Zee 347|8891HV||1k5|1ex|mo
+Tjaardekop|ch|||Midsland aan Zee 392|8891HV||1km|1gb|mo
+Top|ch|||Midsland aan Zee 335|8891HV||1k8|1f4|mo
+Topaas|ch|||Midsland aan Zee 369|8891HV||1js|1fe|mo
+Toppunt|ch|||Midsland aan Zee 413|8891HV||1kg|1et|mo
+Trijntje|ch|||Midsland aan Zee 357|8891HV||1jw|1fd|mo
+Troepiaal|ch|||Duinweg Midsland 124|8891HR||1hc|1g4|mo
+Turkoois|ch|||Midsland aan Zee 367|8891HV||1jr|1fi|mo
+Veldzicht|ch|||Noordlandweg 6|8891HP||1gk|1gb|mo
+VillaZes|ch|||Heereweg 42-6|8891HT||1hg|1fg|mo
+Vlakke strand|ch|||Midsland aan Zee 307|8891HV||1k2|1ft|mo
+Vliegende Hollander|ch|||Midsland aan Zee 427|8891HV||1kl|1e9|mo
+Vlindervallei, de|ch|||Midsland aan Zee 445|8891HV||1kn|1fi|mo
+Wadden|ch|||Midsland aan Zee 489|8891HV||1km|1el|mo
+Weer Gelukt|ch|||Midsland aan Zee 320|8891HV||1k4|1h9|mo
+Welkom|ch|||Midsland aan Zee 380|8891HV||1ki|1gn|mo
+West Aleta|ch|||Midsland aan Zee 418|8891HV||1kv|1gq|mo
+West Utopia|ch|||Midsland aan Zee 422|8891HV||1ku|1gl|mo
+Wilma|ch|||Midsland aan Zee 377|8891HV||1jt|1ew|mo
+Wisselend Tij|ch|||Midsland aan Zee 363|8891HV||1k0|1fm|mo
+Witte Brem|ch|||Midsland aan Zee 404|8891HV||1kq|1h2|mo
+Woelig Nest 't|ch|||Midsland aan Zee 370|8891HV||1kh|1ha|mo
+Woeltje|ch|||Midsland aan Zee 414|8891HV||1kt|1h0|mo
+Woelwater|ch|||Midsland aan Zee 449|8891HV||1kn|1fn|mo
+Wollegras|ch|||Midsland aan Zee 399|8891HV||1ki|1fo|mo
+Wollepluis|ch|||Midsland aan Zee 356|8891HV||1kd|1gk|mo
+Woodland|ch|||Midsland aan Zee 402|8891HV||1ko|1gy|mo
+Yn't rest|ch|||Midsland aan Zee 318|8891HV||1k2|1h5|mo
+Zeedroom|ch|||Midsland aan Zee 457|8891HV||1kx|1fy|mo
+Zeeduiker|ch|||Midsland aan Zee 375|8891HV||1ju|1f0|mo
+Zeemeermin|ch|||Midsland aan Zee 313|8891HV||1k9|1fv|mo
+Zeevonk|ch|||Midsland aan Zee 359|8891HV||1jy|1fg|mo
+Zeewinde|ch|||Midsland aan Zee 365|8891HV||1jw|1fl|mo
+Zonnedauw|ch|||Duinweg Midsland 126|8891HR||1hc|1g0|mo
+Zonnegloed|ch|||Midsland aan Zee 301|8891HV||1jw|1fq|mo
+Zonneheuvel|ch|||Midsland aan Zee 473|8891HV||1ks|1fd|mo
+Zonnehof|ch|||Midsland aan Zee 355|8891HV||1jx|1fa|mo

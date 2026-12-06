@@ -1,0 +1,11 @@
+@nl_hengelo|52.1|6.6|nl|Hengelo
+Wapen van Hengelo|h||12|Parallelweg LS 2A|7553LG||18d|1i0|o
+Watertoren Hengelo|mh||3|Watertorenlaan 60|7552TN||17c|1l0|o
+'t Lansink|h|||C.T. Storkstraat 18|7553AR||18d|1en|o
+B&B Van Otten|mh|||Beckumerkerkweg 13|7554PV||uy|13u|o
+Erve Groot Avest|mh|||Oelerschoolpad 14|7554SR||14s|12a|o
+Hof van Beckum|mh|||Bentelerweg 27|7554RB||u7|vf|o
+Leonardo Hotel|h|||B.P. Hofstedestraat 50|7551DG||19f|1ib|o
+Pension De Zevenster|mh||||||11b|18u|o
+Van der Valk Hengelo|h|||Bornsestraat 400|7556BN||1fq|1cf|o
+Chaletpark de Waarbeek|ch|||Twekkelerweg 333|7554SC||13x|1mn|mo

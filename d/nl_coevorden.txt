@@ -1,0 +1,8 @@
+@nl_coevorden|52.5|6.6|nl|Coevorden
+Marktzicht|h||10|Markt 3|7741JM||18n|13f|o
+B&B de Paarse Oase|mh|||Friesestraat 34A|7741GW||191|12m|o
+Bed & Breakfast Klooster|mh|||Klooster 33|7741NB||16s|w4|o
+Hotel Kasteel Coevorden|h|||Kasteel 29|7741GC||195|13a|o
+Hotel Talens|h|||Sallandsestraat 51|7741HN||18n|125|o
+Pakhuis De Vlijt|h|||Kasteel 4A|7741GD||191|13q|o
+De Huttenheugte|ch||||||1cv|1cd|mo

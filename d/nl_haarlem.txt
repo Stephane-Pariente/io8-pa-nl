@@ -1,0 +1,25 @@
+@nl_haarlem|52.2|4.4|nl|Haarlem
+Ambassador City Centre|h||106|Oude Groenmarkt 20|2011HL||1e6|1tz|o
+Grand Hotel Frans Hals|h||81|Damstraat 10|2011HA||1e4|1ub|o
+Metzlr House|h||66||||1ey|1w4|o
+Raecks|h||21|Raaks 1-3|2011VA||1en|1rv|o
+Hotel ML|h||17|Klokhuisplein 5|2011HK||1ea|1u9|o
+1635|h||14||||1en|1so|o
+BBBHaarlem|mh||2|Vijverlaan 12|2012RC||1a6|1t7|o
+B&B Hotel Malts|h|||Zijlstraat 56|2011TP||1en|1sm|o
+B&B Paula|mh|||Leendert Meeszstraat 104|2015JT||1e5|1kq|o
+Bed and Breakfast Groen|mh||||||1bs|1jj|o
+Boutique Hotel 't Vosje|h|||Spanjaardslaan 1|2012NR||19o|1pe|o
+Brasss Haarlem|h|||Korte Veerstraat 1|2011CL||1dx|1u1|o
+Carillon|h|||Grote Markt 27|2011RC||1ef|1tw|o
+Carlton Square Hotel|h|||Baan 7-9|2012DB||1cg|1sb|o
+Haarlem Apart Hotel|h|||Grote Houtstraat 24|2011SN||1e4|1tb|o
+Hannie van Laack|mh|||Engelenburg 489|2036RP||162|1ym|o
+Hello I'm Local|h|||Spaarnwouderstraat 74|2011AE||1dz|1vo|o
+Hotel Amadeus|h|2||Grote Markt 10|2011RD||1ec|1td|o
+Hotel Anegang|h|||Anegang 2|2011HS||1e2|1td|o
+Hotel Haarlem Zuid|h|||Toekanweg 2|2035LC||1b1|1ws|o
+Joops Hotel|h||||||1dy|1tx|o
+Lion D'Or|h|||Kruisweg 34-36|2011LC||1g1|1tq|o
+Turfhuys aan het Spaarne|mh|||Turfmarkt 22|2011CB||1d7|1u9|o
+the niu Dairy|h|||Zijlsingel 1|2013DN||1ey|1rm|o

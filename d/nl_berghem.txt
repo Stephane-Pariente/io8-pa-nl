@@ -1,0 +1,5 @@
+@nl_berghem|51.6|5.4|nl|Berghem
+B&B Berghs Buitenleven|mh|||Burgemeester van Erpstraat 47|5351AS||1cx|1c4|o
+Hotel Berghem|h||||||1d9|1g3|o
+Rowaldhoeve Boerderij|mh||||||1an|1hz|o
+Rowaldhoeve Buitenverblijf|mh||||||1al|1i6|o

@@ -1,0 +1,3 @@
+@nl_noordwelle|51.6|3.6|nl|Noordwelle
+Hof van Renesse|mh|||Lokkershofweg 6|4326SE||vr|1gk|o
+Landhuis Sere|mh|||Wellandweg 10|4326SL||xk|1h0|o

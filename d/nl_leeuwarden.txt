@@ -1,0 +1,22 @@
+@nl_leeuwarden|53.0|5.6|nl|Leeuwarden
+Bastion Hotel Leeuwarden|h|3|68|Legedyk 6|8935DG||1fp|1jr|o
+Sterlogies Leeuwarden|mh||3|Eewal 66|8911GT||1kc|1iy|o
+Alddiel B&B|mh|||Alddiel 12|8926XB||1m7|21v|o
+Alibi Hostel|ah|||Blokhuisplein 40|8911LJ||1jj|1k4|o
+B&B De Ferver|mh|||Camstraburen 31|8917AG||1lh|1iu|o
+Boutique Hotel Catshuis|h|||Nieuwestad 49|8911CJ||1k0|1hc|o
+De Olde Signorie|mh|||Ossekop 13|8911LE||1jn|1jb|o
+Eurohotel|h|||Europaplein 20|8915CL||1l2|1cm|o
+Gastenverblijf De Lyndenhof|mh|||Minnemastraat 47|8911GW||1k9|1iz|o
+Hotel-Café 't Anker|h|||Eewal 73|8911GS||1kf|1j8|o
+Hotel-Paleis Stadhouderlijk Hof|h|||Hofplein 29|8911HJ||1k9|1ib|o
+In De Brouwerij|h|||Zaailand 94|8911BN||1jb|1hi|o
+Leonardo Oranje Hotel Leeuwarden|h|4||Stationsweg 4|8911AG||1is|1hs|o
+Logement Hartje Leeuwarden|mh|||Grote Kerkstraat 240|8911EG||1kl|1ir|o
+Notiz Hotel|h|||Rengerslaan 8|8917DD||1mn|1is|o
+Post-Plaza|h|||Tweebaksmarkt 27|8911KW||1jy|1jq|o
+Van der Valk Leeuwarden|h|||Lynbaan 35|8941BR||18z|1jn|o
+Vie Via|h|||Tweebaksmarkt 23|8911KW||1k3|1jt|o
+Villa Kakelbont|mh|||Huizumerlaan 9|8934BC||1hq|1k0|o
+Westcord WTC Hotel Leeuwarden|h|4||Heliconweg 52|8914AT||1jl|1c1|o
+Het Koetshuis|ch||||||1sl|1p1|mo

@@ -1,0 +1,11 @@
+@nl_schagen|52.6|4.6|nl|Schagen
+B&B Jardin|mh|||Oostersingel 18|1741MR||1fe|1n4|o
+Hotel Marktstad|h|||Markt 22|1741BS||1fq|1il|o
+Hotel van Schagen|h||||||1fr|1ii|o
+Slot Schagen|h||||||1fl|1is|o
+Weidezicht|mh||||||1hx|1nk|o
+Maison d'hôtes (nom non renseigné)|mh|||Het Schip 88|1741LZ||1fl|1ld|mo
+Maison d'hôtes (nom non renseigné)|mh|||Patrijzenhof 46|1742BH||1gc|1f1|mo
+Maison d'hôtes (nom non renseigné)|mh|||Essenlaan 9|1741VL||1iw|1il|mo
+Maison d'hôtes (nom non renseigné)|mh|||Jan van der Benstraat 12|1742SE||1dp|1jz|mo
+Maison d'hôtes (nom non renseigné)|mh|||Tjallewallerweg 8|1742MA||1bt|1gr|mo

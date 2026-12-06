@@ -1,0 +1,72 @@
+@nl_denhoorn|51.8|4.2|nl|Den Hoorn
+Op Diek|h||23|Diek 10|1797AB||9gf|49r|o
+Oomes Huus|mh||4|Zouteland 18|1797BA||9fs|49n|o
+Het Spookhuis|mh||2|Herenstraat 14|1797AH||9ge|494|o
+B&B Hoeve Weltevreden|mh|||Westerweg 34|1797RG||9nj|4cs|o
+B&B Lindehoeve|mh|||Westerweg 32|1797RG||9nk|4cy|o
+Bij Jef|h|||Herenstraat 34|1797AJ||9g7|48q|o
+Bos en Duin|h|||Bakkenweg 16|1797RJ||9o4|485|o
+De Droomhut|mh|||Tramkade 2|2635BA||1jb|106|o
+Groepsaccomodatie de Stolp|mh||||||9fw|4ab|o
+Hotel Delft A4|h|||Peuldreef 3|2635BX||1nb|w3|o
+Loodmans Welvaren|h|||Hoge Achterom 5|1797AZ||9gg|494|o
+De Ark|ap||10|Diek 15|1797AA||9gi|49x|mo
+Chalet (nom non renseigné)|ch||||||9f1|47d|mo
+Chalet (nom non renseigné)|ch||||||9et|47x|mo
+Chalet (nom non renseigné)|ch||||||9em|48s|mo
+Chalet (nom non renseigné)|ch||||||9eg|487|mo
+Chalet (nom non renseigné)|ch||||||9o0|47q|mo
+Geul 1|ch||||||9f3|45f|mo
+Geul 10|ch||||||9f8|45v|mo
+Geul 11|ch||||||9f7|45v|mo
+Geul 12|ch||||||9f6|45v|mo
+Geul 13|ch||||||9f4|45u|mo
+Geul 14|ch||||||9f3|45s|mo
+Geul 15|ch||||||9f5|45r|mo
+Geul 16|ch||||||9f6|45r|mo
+Geul 18|ch||||||9f7|45l|mo
+Geul 19|ch||||||9f7|45o|mo
+Geul 2|ch||||||9f4|45c|mo
+Geul 24|ch||||||9f5|45y|mo
+Geul 25|ch||||||9f3|45z|mo
+Geul 26|ch||||||9f1|45r|mo
+Geul 27|ch||||||9f0|45x|mo
+Geul 28|ch||||||9f0|45z|mo
+Geul 3|ch||||||9f6|45e|mo
+Geul 4|ch||||||9f7|45g|mo
+Geul 5|ch||||||9f7|45j|mo
+Geul 6|ch||||||9f8|45l|mo
+Geul 7|ch||||||9f9|45n|mo
+Geul 8|ch||||||9f9|45q|mo
+Geul 9|ch||||||9f9|45t|mo
+Hors 29|ch||||||9f1|454|mo
+Hors 30|ch||||||9f1|452|mo
+Hors 31|ch||||||9f0|452|mo
+Hors 32|ch||||||9f0|45a|mo
+Hors 33|ch||||||9ez|45c|mo
+Hors 34|ch||||||9f0|45e|mo
+Hors 35|ch||||||9f0|45i|mo
+Hors 37|ch||||||9f1|45l|mo
+Hors 38|ch||||||9ez|45j|mo
+Hors 39|ch||||||9ey|458|mo
+Hors 40|ch||||||9ex|459|mo
+Hors 41|ch||||||9ew|458|mo
+Hors 42|ch||||||9ev|457|mo
+Hors 43|ch||||||9ev|45a|mo
+Hors 44|ch||||||9ew|45c|mo
+Hors 45|ch||||||9ev|45f|mo
+Hors 46|ch||||||9ev|45h|mo
+Hors 47|ch||||||9et|45j|mo
+Hors 48|ch||||||9es|45l|mo
+Hors 49|ch||||||9es|45o|mo
+Hors 50|ch||||||9ex|45g|mo
+Hors 51|ch||||||9ew|45j|mo
+Hors 52|ch||||||9ev|45m|mo
+Hors 53|ch||||||9eu|45p|mo
+Hors 54|ch||||||9ew|45q|mo
+Hors 55|ch||||||9ev|45r|mo
+Hors 56|ch||||||9ew|45x|mo
+Hors 57|ch||||||9ey|45p|mo
+Hors 58|ch||||||9ex|45m|mo
+Hors 59|ch||||||9ew|45t|mo
+Hors 60|ch||||||9ex|45r|mo

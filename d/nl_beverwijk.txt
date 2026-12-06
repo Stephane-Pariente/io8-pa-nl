@@ -1,0 +1,3 @@
+@nl_beverwijk|52.3|4.5|nl|Beverwijk
+B&B De Duinhoek|mh|||Duinwijklaan 55|1943GB||1fd|157|o
+Hotel Restaurant Beverwijk|h|||Noorderkade 5|1948NR||1bz|1ap|o

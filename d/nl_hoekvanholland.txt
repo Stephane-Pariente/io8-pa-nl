@@ -1,0 +1,7 @@
+@nl_hoekvanholland|51.8|4.0|nl|Hoek van Holland
+Hotel Amerika|h||20|Rietdijkstraat 96|3151GK||1df|102|o
+Kuiperduin|h|||Prins Hendrikstraat 193|3151AH||1d0|10u|o
+Mijn Badhuis|h|||Stationsweg 43A|3151HR||1dh|z0|o
+Noordzee|h|||Dirk van den Burgweg 69|3151XM||1fr|106|o
+Duynparc De Heeren van s-Gravensande|ch||||||1j8|127|mo
+Recreatieoord Hoek van Holland|ch||||||1hc|z8|mo

@@ -1,0 +1,6 @@
+@nl_peize|53.0|6.3|nl|Peize
+Bed en Breakfast 't Beschilderde huis|mh||3|Lieverseweg 3|9321XM||10f|1cb|o
+B&B Altema|mh|||Lieverseweg 22|9321XN||10f|1by|o
+Bed and Breakfast Huis ter Hansouwe|mh|||De Horst 21|9321VH||12y|1t6|o
+Natuurhuis De Onlanden|mh|||Zanddijk 3|9321TL||1ar|1mh|o
+de Hooge Stukken|mh||||||113|1xp|o

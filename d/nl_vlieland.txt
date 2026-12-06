@@ -1,0 +1,337 @@
+@nl_vlieland|53.1|4.8|nl|Vlieland
+Appartementen de Kluut|h||||||1j5|24g|o
+B&B De Getijden|mh|||Berkenlaan 15A|8899BP||1j3|24a|o
+Bruin|h|||Dorpsstraat 88|8899AL||1if|22p|o
+De Herhergh van Flielant|h|||Dorpsstraat 105|8899AE||1i9|225|o
+Doniastate|h||||||1j3|21b|o
+Duin en Dal|mh||||||1i2|216|o
+Hotel Zeezicht & Restaurant 't Geuzennest|h|||Havenweg 1|8899BB||1il|242|o
+Hotel de Wadden|h|3||Dorpsstraat 61|8899AD||1ie|22v|o
+Hotelletje de Veerman|h|||Dorpsstraat 173|8899AG||1i1|211|o
+Posthuys|h|||Postweg 4|8899BZ||1ao|1av|o
+Strandhotel Seeduyn|h||||||1kn|1y4|o
+Vlielandhotel|h|||Dorpsstraat 11|8899AA||1ih|23n|o
+Vlierijck|h||||||1iu|242|o
+Vlieduyn|ap||36|Duinkersoord 113|8899BW||1ky|217|mo
+Zeepost|ap||5|Dorpsstraat 120A|8899AM||1ic|228|mo
+'t Hazenduin|ch||4|Duinkersoord 121|8899KC||1l4|21m|mo
+'t Hoge Land|ch|||Vliepark 2|8899KB||1k1|1xd|mo
+'t Hörntje|ch||||||1ks|1za|mo
+'t Kulkje|ch|||Duinkersoord 58A|8899KC||1k9|1ze|mo
+'t Pompeblêd|ch||||||1kv|21j|mo
+'t Tomaatje|ch|||Dorpsstraat 122a|||1id|226|mo
+'t Toppunt|ch|||Duinkersoord 74|8899KC||1k6|1zn|mo
+'t Vliehûs|ch|||Ankerplaats 1|8899KA||1jt|1wn|mo
+'t Wadhuys|ch|||Boereglop 2|8899CA||1ij|230|mo
+'t Witte Huisje|ch||||||1k9|1zx|mo
+'t Witte Nest|ch||||||1ku|1zz|mo
+Aalscholver|ch|||Ankerplaats 10|8899KA||1jk|1w6|mo
+Aan de Kust|ch|||Duinkersoord 58B|8899KC||1kd|1z7|mo
+Aangenaam|ch|||Duinkersoord 58|8899KC||1kb|1z9|mo
+Akelei|ch|||Ankerplaats 28|8899KA||1jp|1w1|mo
+Albatros|ch|||Ankerplaats 20|8899KA||1jo|1wc|mo
+Altyd wadt|ap|||Dorpsstraat 185|8899AG||1i0|20r|mo
+Ammy|ch||||||1l0|20c|mo
+Anders Wad(t)|ch|||Ankerplaats 32|8899KA||1jm|1vs|mo
+Ankerlicht|ch|||Ankerplaats 12|8899KA||1jq|1w9|mo
+Anna|ch|||Duinkersoord 22|8899KC||1k9|1yi|mo
+Arendsnest|ch|||Duinkersoord 138|8899KC||1ku|20f|mo
+Arnica|ch||||||1kz|1zx|mo
+Bakboord|ch|||Ankerplaats 13|8899KA||1jr|1wc|mo
+Beaufort|ap|||Achteromweg 4|8899AX||1id|227|mo
+Belboei|ch|||Vliepark 23|8899KB||1jw|1wr|mo
+Bim|ch|||Duinkersoord 136|8899KC||1kw|20a|mo
+Blanke Top|ch||||||1kt|1zv|mo
+Blauwe Vogel|ch|||Vliepark 13|8899KB||1k3|1wq|mo
+Boeier|ch|||Ankerplaats 14|8899KA||1jt|1wf|mo
+Boekanier|ch||||||1kr|1zm|mo
+Bonte Strandloper|ch|||Badweg 4-1|8899BV||1jo|20s|mo
+Bos & Duin|ch|||Duinkersoord 4|8899KC||1k1|1xw|mo
+Bosrijck|ch|||Badweg 4-15|8899BV||1jn|20v|mo
+Boszicht|ch|||Duinkersoord 103|8899BW||1kn|216|mo
+Boszicht|ch|||Ankerplaats 26A|8899KA||1jj|1vx|mo
+Brander|ch|||Ankerplaats 18|8899KA||1ju|1wi|mo
+Brigantijn|ch|||Ankerplaats 19|8899KA||1jp|1wf|mo
+Buitengewoon|ch|||Dorpsstraat 18B|8899AH||1il|23n|mo
+Buizerd|ch||||||1kl|1yj|mo
+Casarca|ch||||||1ko|1ys|mo
+Chalet (nom non renseigné)|ch|||Vliepark 20|8899KB||1jw|1wv|mo
+Chalet (nom non renseigné)|ch||||||1k8|1ya|mo
+Coccinelle|ch||||||1kz|20g|mo
+Coosje|ch||||||1kf|1yl|mo
+Cranberry Hill|ch|||Ankerplaats 15A|8899KA||1jr|1wi|mo
+D'instuif|ch|||Duinkersoord 51|8899BW||1k4|1yy|mo
+Dalhoeve|ch||||||1km|1yo|mo
+De Atelierwoning|ch|||Dorpsstraat 99A|8899AD||1i6|22d|mo
+De Bark|ch||||||1jv|1we|mo
+De Benteng|ch|||Duinkersoord 11|8899BW||1k2|1ys|mo
+De Beurs|ap|||Dorpsstraat 124A|8899AN||1ib|224|mo
+De Branding|ch|||Duinkersoord 3|8899BW||1k4|1xu|mo
+De Branding|ch|||Dorpsstraat 58|8899AJ||1ii|233|mo
+De Brem|ap|||De Blinkerd 13A|8899CJ||1iz|23s|mo
+De Goudvink|ch||||||1kg|1zb|mo
+De Hemel|ch|||Ankerplaats 25A|8899KA||1jk|1w1|mo
+De Hut|ch|||Vliepark 15|8899KB||1k0|1wi|mo
+De Kabouter|ch||||||1i8|21c|mo
+De Kievit|ap|||De Blinkerd 1A|8899CJ||1j8|23p|mo
+De Lichtboei|ap|||Dorpsstraat 95B|8899AD||1i9|22e|mo
+De Luwte|ch|||Dennenlaan 10A|8899BN||1j3|24x|mo
+De Meerpaal|ap|||Molenglop 4|8899AZ||1if|224|mo
+De Noord|ch|||Badweg 4-8|8899BV||1jn|20t|mo
+De Ontdekking|ch|||Ankerplaats 25|8899KA||1jk|1w0|mo
+De Schulp|ch|||Duinkersoord 82|8899KC||1kr|1zg|mo
+De Steltloper|ch|||Ankerplaats 27A|8899KA||1jk|1vu|mo
+De Tille|ch|||Duinkersoord 39|8899BW||1ki|1yx|mo
+De Uitwijk|ch|||Duinkersoord 70B|8899KC||1ki|1zn|mo
+De Veerman|ap|||Molenglop 1|8899AZ||1ic|224|mo
+De Vlier|ch|||Burgemeester Rablaan 4|8899BL||1iq|24j|mo
+De Vosseburcht|ch|||Dennenlaan 1A|8899BN||1iq|24q|mo
+De Wadloper|ch|||Ankerplaats 27|8899KA||1jk|1vt|mo
+De Windveer|ch|||Sikkelduin 15A|8899CG||1j5|23c|mo
+De Wulk|ch|||Duinkersoord 143|8899KC||1kv|20f|mo
+De Zanding|ch|||Sikkelduin 7A|8899CG||1j7|23h|mo
+De Zandloper|ch|||Vliepark 12|8899KB||1k5|1wu|mo
+Deka|ch|||Vliepark 14|8899KB||1k2|1wm|mo
+Denneheuvel|ch||||||1kv|213|mo
+Dialyse|ch||||||1kp|20u|mo
+Dingena|ch||||||1k9|1yq|mo
+Distelvink|ch|||Duinkersoord 29|8899BW||1ke|1xv|mo
+Dolfijn|ch|||Ankerplaats 11|8899KA||1jp|1w5|mo
+Doorn|ch|||Ankerplaats 38|8899KA||1jr|1w3|mo
+Dorpsstraat 10|ch|||Dorpsstraat 10|8899AH||1ik|23s|mo
+Drosera|ch||||||1kh|20f|mo
+Ds170|ch|||Dorpsstraat 170|8899AP||1i5|21c|mo
+Duinborg|ch|||Duinkersoord 32|8899KC||1kd|1y9|mo
+Duindistel|ch|||Duinkersoord 128|8899KC||1ks|204|mo
+Duinhoeve|ch||||||1k7|1yt|mo
+Duinoord|ch||||||1kv|1zy|mo
+Duinpannetje|ch|||Sikkelduin 3A|8899CG||1j7|23j|mo
+Duinpieper|ch|||Duinkersoord 6|8899KC||1jw|1y8|mo
+Duinroos|ch||||||1kn|1z0|mo
+Duinzand|ap|||De Blinkerd 3A|8899CJ||1j7|23p|mo
+Duinzicht|ch|||Ankerplaats 2|8899KA||1jr|1wm|mo
+Duyn|ch|||Ankerplaats 39A|8899KA||1jt|1w6|mo
+Dwaas|ch|||Vliepark 24|8899KB||1jx|1wm|mo
+Dûnstikel|ch|||Dorpsstraat 20A|8899AH||1il|23m|mo
+Eendracht|ch|||Ankerplaats 35|8899KA||1js|1vp|mo
+Efkes Lens|ch|||Duinkersoord 38|8899KC||1kk|1yr|mo
+Eider|ch|||Duinkersoord 122|8899KC||1kx|1zw|mo
+Elfenbankje|ch||||||1ki|1ze|mo
+Euphrosine|ch|||Duinkersoord 93|8899BW||1ke|20e|mo
+Fauna|ch||||||1kn|20n|mo
+Fazant|ch|||Duinkersoord 43|8899BW||1kb|1ym|mo
+Flevo 1|ap|||Havenweg 16-1|8899BB||1im|24q|mo
+Flevo 2|ap|||Havenweg 16-2|8899BB||1in|24q|mo
+Flevo 3|ap|||Havenweg 16-3|8899BB||1in|24q|mo
+Flevo 4|ap|||Havenweg 16-4|8899BB||1in|24q|mo
+Flevo 5|ap|||Havenweg 16-5|8899BB||1io|24q|mo
+Flevo 6|ap|||Havenweg 16-6|8899BB||1in|24p|mo
+Flierenfluiter|ch||||||1km|1zm|mo
+Frouke|ch||||||1kl|211|mo
+Galei|ch|||Ankerplaats 17A|8899KA||1jw|1wi|mo
+Galjoen|ch|||Ankerplaats 23|8899KA||1jn|1w2|mo
+Gaspel|ch||||||1k7|1zq|mo
+Gertrud|ch||||||1ke|1ze|mo
+Golfzang|ch||||||1k6|1yw|mo
+Gondel I|ch|||Ankerplaats 24|8899KA||1jl|1w3|mo
+Gondel II|ch|||Ankerplaats 24A|8899KA||1jl|1w4|mo
+Grietjebie|ch||||||1kk|20y|mo
+Hagedis|ch||||||1kq|1yv|mo
+Hagersheem|ch|||Duinkersoord 25|8899BW||1k8|1y5|mo
+Hanen ved Sjøn|ch|||Vliepark 7|8899KB||1k4|1xa|mo
+Hellum|ch|||Ankerplaats 38A|8899KA||1jr|1w4|mo
+Herminium|ch|||Vliepark 5|8899KB||1ka|1xc|mo
+Het Baken|ch|||Badweg 4-9|8899BV||1jn|20t|mo
+Hof van Aelden|ch||||||1k4|1yp|mo
+Hoogaars|ch|||Ankerplaats 9|8899KA||1jl|1wc|mo
+Hoogduin|ch||||||1kk|207|mo
+Hou-a-bout|ch|||Badweg 4-21|8899BV||1jm|20x|mo
+Houtsnip|ch||||||1ko|1z9|mo
+In den Grooten Haas|ap|||Dorpsstraat 189|8899AG||1i0|20q|mo
+Insula Flé|ch|||Dorpsstraat 54A|8899AJ||1il|234|mo
+Intermezzo|ch|||Badweg 4-11|8899BV||1jn|20u|mo
+Iris|ch|||Duinkersoord 9|8899BW||1jy|1yf|mo
+It Skûtsje|ch|||Ankerplaats 22|8899KA||1jn|1w6|mo
+Ithaka|ch||||||1l0|20g|mo
+Jan van Gent|ch|||Ankerplaats 21A|8899KA||1jo|1w9|mo
+Jolly Day|ch|||Duinkersoord 106|8899KC||1kp|20x|mo
+Jolé|ch|||Duinkersoord 53|8899BW||1k5|1z8|mo
+Juno|ch||||||1kq|21e|mo
+Juthout|ch||||||1k3|1zc|mo
+Kaap Bol|ch||||||1ko|20q|mo
+Kapmeeuw|ch|||Duinkersoord 45|8899BW||1ke|1yv|mo
+Karekiet|ch|||Duinkersoord 30|8899KC||1kd|1y2|mo
+Kinkhoorn|ch||||||1kd|1yr|mo
+Klamaro|ch|||Duinkersoord 129|8899KC||1kz|203|mo
+Klaproos|ch||||||1kq|1z0|mo
+Klaverblad|ch|||Vliepark 1|8899KB||1jy|1xa|mo
+Klein Marjenburg|ch|||Duinkersoord 105|8899BW||1kq|215|mo
+Kleine Beer|ch||||||1ko|20i|mo
+Klim|ch||||||1k4|1z2|mo
+Klipper|ch|||Ankerplaats 4|8899KA||1jq|1wq|mo
+Koekoek|ch||||||1kg|20o|mo
+Kokkel|ch||||||1ki|203|mo
+Konnet|ch|||Duinkersoord 133|8899KC||1kz|208|mo
+Koperwieck|ch||||||1ku|20r|mo
+Korenbloem|ch|||Duinkersoord 29A|8899BW||1kg|1y0|mo
+Krackesant|ch||||||1ks|1zq|mo
+Kreukel|ch||||||1km|1yv|mo
+Kwikstaart|ch||||||1k5|1y7|mo
+Lahringen|ch|||Badweg 4-3|8899BV||1jo|20s|mo
+Leeuwerik|ch|||Duinkersoord 7|8899BW||1jw|1y9|mo
+Lief Huus|ch|||Ankerplaats 6|8899KA||1jn|1wn|mo
+Lindeval|ch|||Duinkersoord 77A|8899BW||1ke|1zx|mo
+Lydinge|ch|||Duinkersoord 26|8899KC||1k8|1xw|mo
+Mare Canto|ch|||Vliepark 25|8899KB||1k2|1xg|mo
+Margriet|ch|||Duinkersoord 91|8899BW||1kc|208|mo
+Maupertuus|ch||||||1kr|21i|mo
+Meermin|ch|||Vliepark 10|8899KB||1k0|1x3|mo
+Meeuwenduin|ch||||||1k4|1yj|mo
+Merel|ch||||||1kw|201|mo
+Mierennest|ch|||Duinkersoord 16|8899KC||1k3|1yc|mo
+Mijlpaal|ch||||||1kj|1yc|mo
+Monnikskap|ch|||Vliepark 17|8899KB||1jt|1x0|mo
+Nachtegaal|ch||||||1kc|1zu|mo
+Nautilus|ch|||Ankerplaats 17|8899KA||1jw|1wh|mo
+Nijlpaardje|ch||||||1kd|1zp|mo
+Noorderzon|ch|||Betzy Akerslootglop 2|8899AM||1if|22f|mo
+Noordkaap|ch|||Dorpsstraat 50A|8899AJ||1ik|236|mo
+Noordster|ch|||Duinkersoord 131|8899KC||1ks|207|mo
+Noordwester|ch|||Ankerplaats 36|8899KA||1js|1vs|mo
+Notenkraker|ch||||||1kl|1zi|mo
+Op 'e Hichte|ch|||Duinkersoord 1|8899BW||1ka|1xg|mo
+Op e Wenakker|ch|||Vliepark 4|8899KB||1k8|1xg|mo
+Open Zon|ch|||Duinkersoord 56|8899KC||1k6|1zf|mo
+Overstag|ch||||||1kl|1yy|mo
+Paddestoel|ch||||||1kj|1z2|mo
+Pallieter|ch||||||1kn|1zf|mo
+Panorama|ch|||Duinkersoord 17|8899BW||1k2|1y7|mo
+Parel|ch|||Duinkersoord 8|8899KC||1k0|1yc|mo
+Parnassia|ch|||Dorpsstraat 166|8899AP||1i5|21f|mo
+Pelicaan|ch||||||1kk|1yg|mo
+Phoca|ch||||||1kt|20b|mo
+Pierewiet|ch||||||1kn|1zv|mo
+Pimpelmees|ch||||||1kl|1zc|mo
+Pirola|ch||||||1kl|1z7|mo
+Pondok|ch|||Vliepark 16|8899KB||1ju|1x4|mo
+Poolster|ch||||||1k9|1ye|mo
+Poseidon|ch||||||1k7|1zu|mo
+Puur Zee|ap|||Dorpsstraat 133|8899AE||1i6|21o|mo
+Puur Zon|ap|||Dorpsstraat 135D|8899AE||1i4|21n|mo
+Ribosoom|ch|||Vliepark 11|8899KB||1k2|1wy|mo
+Rijd|ch|||Ankerplaats 39|8899KA||1jt|1w6|mo
+Rika|ch||||||1k6|1yl|mo
+Rim|ch||||||1k6|1yc|mo
+Robbesant|ch|||Vliepark 9|8899KB||1k6|1x0|mo
+Rozenbottel|ch|||Duinkersoord 137|8899KC||1kz|205|mo
+Rustenburg|ch|||Duinkersoord 119|8899KC||1ky|21i|mo
+Ruygte|ch|||Ankerplaats 40A|8899KA||1ju|1w9|mo
+Salemander|ch||||||1kp|1zr|mo
+Sam-Sam|ch|||Duinkersoord 92|8899KC||1ke|206|mo
+Sant|ch|||Ankerplaats 40|8899KA||1ju|1w9|mo
+Santé|ch||||||1kn|20b|mo
+Schoener|ch|||Ankerplaats 5|8899KA||1jo|1ws|mo
+Scholekster|ch|||Duinkersoord 10|8899KC||1k0|1ym|mo
+Schuilhof|ch||||||1ka|1zj|mo
+Seal Cottage|ch|||Ankerplaats 15|8899KA||1jr|1wi|mo
+Seepinck|ch|||Lutinelaan 33A|8899BD||1jq|24j|mo
+Simmerdei|ch|||Duinkersoord 135|8899KC||1l0|20a|mo
+Simmersinne|ch|||Badweg 4-20|8899BV||1jm|20w|mo
+Sloep|ch|||Ankerplaats 29|8899KA||1jr|1vz|mo
+Snik 1|ch|||Ankerplaats 30|8899KA||1jq|1vw|mo
+Snik 2|ch|||Ankerplaats 30A|8899KA||1jq|1vx|mo
+Sonnevanck|ch|||Duinkersoord 55|8899BW||1k6|1zd|mo
+Sperwer|ch||||||1ka|205|mo
+Springtij|ch|||Ankerplaats 3|8899KA||1jp|1wm|mo
+Stern|ch||||||1kg|20l|mo
+Stormvloed|ap|||Molenglop 5|8899AZ||1ie|222|mo
+Stormvogel|ch||||||1ki|20j|mo
+Strandhuisje Rim|ch|||Vliepark 21|8899KB||1jx|1wz|mo
+Strandloper|ch|||Duinkersoord 31|8899BW||1kf|1y4|mo
+Strandpluvier|ch||||||1ki|20q|mo
+Struner|ch|||Duinkersoord 134|8899KC||1kw|207|mo
+Studio Arma|ch|||Lutinelaan 11A|8899BD||1jr|241|mo
+Stuifdijk|ch|||Dorpsstraat|||1ik|23t|mo
+Stuurboord|ch|||Ankerplaats 13A|8899KA||1jr|1wc|mo
+Stuurboord No 5|ap|||Dorpsstraat 5|8899AA||1ii|23r|mo
+Summum|ch|||Duinkersoord 70A|8899KC||1ki|1zi|mo
+Suomi|ch|||Vliepark 6|8899KB||1k7|1x7|mo
+Sweltsje|ch|||Duinkersoord 47|8899BW||1kc|1z1|mo
+Thalassa|ch|||Ankerplaats 8|8899KA||1jl|1wf|mo
+Thalia|ch|||Duinkersoord 95|8899BW||1kf|20j|mo
+Thuisje|ch|||Duinkersoord 88|8899KC||1kd|202|mo
+Tjalk|ch|||Ankerplaats 31|8899KA||1jq|1vs|mo
+Tobbedanser|ch||||||1kg|1zu|mo
+Tomare|ch|||Duinkersoord 52A|8899KC||1k2|1z4|mo
+Ton Ton|ch|||Vliepark 22|8899KB||1jy|1wv|mo
+Tormentil|ch|||Duinkersoord 27|8899BW||1ka|1xs|mo
+Tranquilizer|ch|||Vliepark 19|8899KB||1ju|1wr|mo
+Tuinhuisje|ap|||Dorpsstraat 181B|8899AG||1hz|20t|mo
+Tureluur|ch||||||1kv|21f|mo
+Turkse Tortel|ch||||||1ko|1zz|mo
+Turmalijn|ch|||Dorpsstraat 26|8899AH||1ij|23k|mo
+Uitblinkerd|ap|||De Blinkerd 15A|8899CJ||1ix|23s|mo
+Uithof|ch|||Duinkersoord 40|8899KC||1kh|1yq|mo
+Us Mearke|ch||||||1k8|1zk|mo
+Us Wente|ch||||||1k5|1y2|mo
+Ut Endt 1-6|ap|||Dorpsstraat 183A|8899AG||1i0|20r|mo
+Ut en Thús|ch|||Duinkersoord 59|8899BW||1kf|1z4|mo
+Vallei|ap|||Dorpsstraat 161A|8899AG||1i1|217|mo
+Virgo|ch|||Dorpsstraat 166A|8899AP||1i6|21e|mo
+Vlieden|ap|||Dennenlaan 16B|8899BN||1ja|24r|mo
+Vliehoven|ch||||||1kk|1zv|mo
+Vlienest|ch|||Badweg 4-18|8899BV||1jm|20v|mo
+Vlier op de Kaap|ch|||Duinkersoord 132|8899KC||1ku|205|mo
+Vlieree|ch|||Vliepark 3|8899KB||1k3|1xk|mo
+Vlierus|ch|||Dorpsstraat 104|8899AM||1id|22f|mo
+Vliezicht|ch|||Badweg 4-7|8899BV||1jn|20t|mo
+Vluchtheuvel|ch||||||1l1|20r|mo
+Vluchtheuvel Vlieland|ch|||Duinkersoord 110A|8899KC||1kv|20r|mo
+Volare|ch||||||1k4|1xz|mo
+Voor Anker|ch|||Ankerplaats 34|8899KA||1jp|1vo|mo
+Vooronder|ch|||Sikkelduin 13A|8899CG||1j6|23d|mo
+Vrijbuiter|ch|||Duinkersoord 25A|8899BW||1k8|1y0|mo
+Vuurtoren|ch|||Badweg 4-2|8899BV||1jo|20s|mo
+Wadkuip|ch|||Dorpsstraat 68|8899AK||1ig|22z|mo
+Wakend Oog|ch|||Duinkersoord 94|8899KC||1kh|20f|mo
+Wantij|ch||||||1ke|1yz|mo
+Westerkim|ch|||Vliepark 8|8899KB||1k4|1x4|mo
+Westeynde|ap|||Dorpsstraat 191|8899AG||1i0|20p|mo
+Wildzang|ch||||||1kh|1ym|mo
+Wilgenhof A2|ap|||Willem de Vlaminghweg 61A|8899AT||1ih|218|mo
+Wilgenhof A3|ap|||Willem de Vlaminghweg 61|8899AT||1ih|218|mo
+Wilgenhof B1|ap|||Willem de Vlaminghweg 61B|8899AT||1ih|218|mo
+Wilgenhof B4|ap|||Willem de Vlaminghweg 61C|8899AT||1ih|218|mo
+Wilhelmina|ch||||||1k4|1yf|mo
+Windekind|ch|||Ankerplaats 11A|8899KA||1jp|1w6|mo
+Windroos|ch|||Duinkersoord 5|8899BW||1jy|1y1|mo
+Windstilte|ch|||Ankerplaats 33|8899KA||1jo|1vq|mo
+Winje-Wanje|ch|||Duinkersoord 110B|8899KC||1kl|20h|mo
+Wirianne|ch|||Dennenlaan 12A|8899BN||1j5|24w|mo
+Woestduin|ch||||||1kp|219|mo
+Yn 'e Tûn|ch|||Dorpsstraat|||1i8|21g|mo
+Yn 't Dún|ch|||Duinkersoord 98|8899KC||1kk|20m|mo
+Zandruiter|ch|||Duinkersoord 32A|8899KC||1kc|1xx|mo
+Zee Van Tijd|ch|||Badweg 4-10|8899BV||1jn|20u|mo
+ZeeWind|ch|||Duinkersoord 112|8899KC||1l1|211|mo
+Zeebries|ch||||||1kw|204|mo
+Zeedistel|ch|||Vliepark 18|8899KB||1jp|1ww|mo
+Zeedrift|ap|||De Blinkerd 11A|8899CJ||1j0|23s|mo
+Zeejonker|ch|||Duinkersoord 87E|8899BW||1kl|202|mo
+Zeekraal|ch|||Duinkersoord 87D|8899BW||1kh|1zy|mo
+Zeekrab|ch||||||1kn|1zr|mo
+Zeester|ch||||||1ko|1z5|mo
+Zeezicht|ch|||Ankerplaats 26|8899KA||1jj|1vw|mo
+Zenith|ch|||Ankerplaats 7|8899KA||1jm|1wj|mo
+Zilte Zee|ch|||Berkenlaan 17-1|8899BP||1j5|249|mo
+Zilvermeeuw|ch||||||1kb|200|mo
+Zomertaling|ch|||Duinkersoord 100|8899KC||1kk|20t|mo
+Zomerzon|ch||||||1j5|248|mo
+Zonnebloem|ch||||||1kq|1zx|mo
+Zonnedauw|ch|||Duinkersoord 127|8899KC||1kt|201|mo
+Zonrondom|ch|||Duinkersoord 57|8899BW||1k6|1zg|mo
+Zuidenwind|ch|||Dorpsstraat 141|8899AG||1i5|21j|mo
+Zuidwester|ch|||Ankerplaats 37|8899KA||1jt|1vw|mo
+de Kwartjes-pikker|ch||||||1kt|20d|mo
+de Steenloper|ch|||Betzy Akerslootglop 1|8899AM||1ie|22f|mo
+de Vliestroom|ch||||||1kx|20g|mo

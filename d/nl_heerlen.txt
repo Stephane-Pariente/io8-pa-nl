@@ -1,0 +1,8 @@
+@nl_heerlen|50.7|5.8|nl|Heerlen
+Kasteel TerWorm|h|4|40|Terworm 5|6411RV||1gn|15m|o
+B&B The Project|mh|||Sittarderweg 81|6412CC||1i3|1c1|o
+Bastion Hotel Heerlen|h|3||In de Cramer 199|6412PM||1jw|125|o
+Natuurvriendenhuis Eikhold|h|||Valkenburgerweg 72|6419AV||1ek|1a4|o
+Stadshotel Heerlen|h|||Geleenstraat 1|6411HP||1g0|1dr|o
+Tulip Inn Heerlen City Centre|h|||Wilhelminaplein 17|6411KW||1gf|1e8|o
+Van der Valk Hotel Heerlen|h|4||Terworm 10|6411RV||1hi|171|o

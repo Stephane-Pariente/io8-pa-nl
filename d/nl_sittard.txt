@@ -1,0 +1,11 @@
+@nl_sittard|50.8|5.7|nl|Sittard
+Merici Hotel|h||86|Oude Markt 5-7|6131EN||1jc|1b8|o
+B&B Casa Mia Sittard|mh||||||1j3|19t|o
+B&B Gemmahof|mh|||Gemmahof 1|6132JZ||1hg|1bq|o
+B&B Het Bakhoes|mh||||||1n5|wk|o
+Bezinningshuis Regina Carmeli|mh||||||1i7|1co|o
+DoubleTree by Hilton Sittard|h|4||Parklaan 4|6131KG||1iw|19w|o
+Hoeve Hub Notermans|mh||||||1nm|wy|o
+Hotel de Prins|h|||Rijksweg Zuid 25|6131AL||1j5|194|o
+Oranje Hotel|h|||Rijksweg Zuid 23|6131AK||1j7|198|o
+Stadsboerderij Sittard|mh||||||1jf|1c2|o

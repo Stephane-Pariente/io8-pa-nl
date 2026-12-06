@@ -1,0 +1,14 @@
+@nl_tilburg|51.4|4.9|nl|Tilburg
+Bastion Hotel Tilburg|h|4|105|Kempenbaan 2|5018TK||163|1mm|o
+Auberge du Bonheur|h||||||18b|11q|o
+Bed and Breakfast Tilburg|mh|||Tivolistraat 22|||182|1ii|o
+City Hotel|h|||Heuvelring 128|5038CL||17q|1h4|o
+De Postelse Hoeve|h|||Dr. Deelenlaan 10|5042AD||1cw|19f|o
+De Rooi Pannen|h|||Doctor Ahausstraat 1|5042EK||1b0|19e|o
+Het Wapen van Tilburg|h|||Spoorlaan 362|5038CD||18d|1fu|o
+Hostel Roots|ah|||Stationsstraat 41|5038EC||17y|1ei|o
+Hotel Tilburg|h|||Dokter Bloemenlaan 8|5022KW||13v|1ml|o
+Ibis|h|3||Dr. Hub van Doorneweg 105|5026RB||13e|15x|o
+Mercure|h||||||17n|1h1|o
+Sparrenhof|mh|||Bredaseweg 530|5036NB||188|yd|o
+Stadsslaperij|mh|||Fatimastraat 91|5021AM||15v|1ji|o

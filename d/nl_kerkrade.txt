@@ -1,0 +1,4 @@
+@nl_kerkrade|50.7|5.9|nl|Kerkrade
+Abdij Rolduc|h|||Heyendallaan 82|6464EP||1aq|1eh|o
+Fletcher Hotel Erenstein|h|4||Kerkradersteenweg 4|6468PA||1b4|16o|o
+Fletcher Hotel-Restaurant Parkstad-Zuid Limburg|h|4||Roda J.C. Ring 59|6466NH||17g|tk|o

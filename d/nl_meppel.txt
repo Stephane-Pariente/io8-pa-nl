@@ -1,0 +1,6 @@
+@nl_meppel|52.5|6.0|nl|Meppel
+City Hotel Meppel|h||9|Melkstraatje 6|7941NB||1ii|1ik|o
+Bed and Breakfast Reestdal|mh|||Hoogeveenseweg 26|7943KA||1fs|1ln|o
+De Poort van Drenthe|h|||Parallelweg 25|7941HH||1hj|1it|o
+Meppel's Inn|ah|||Leonard Springerlaan 14|7941GW||1gw|1ic|o
+MyHotel Meppel|h||||||1i5|1jy|o

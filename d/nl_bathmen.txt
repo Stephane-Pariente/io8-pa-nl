@@ -1,0 +1,4 @@
+@nl_bathmen|52.1|6.2|nl|Bathmen
+B&B Klein Arkelsteijn|mh||||||18m|15h|o
+Erve Dikkeboer|mh|||Schapespikke 1|7437RL||17m|w8|o
+de Bolle|ap|||Baarhorsterdijk 1|7437RH||14h|ut|mo

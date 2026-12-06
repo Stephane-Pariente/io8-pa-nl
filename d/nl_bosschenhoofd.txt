@@ -1,0 +1,4 @@
+@nl_bosschenhoofd|51.4|4.4|nl|Bosschenhoofd
+De Zellebergen|h||||||1ii|x4|o
+Fletcher Hotel "De Reiskoffer"|h|4|||||19i|145|o
+Hotel de Reiskoffer|h|4||Pastoor van Breugelstraat 45|4744AA||19i|142|o

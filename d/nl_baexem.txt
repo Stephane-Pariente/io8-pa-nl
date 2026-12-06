@@ -1,0 +1,7 @@
+@nl_baexem|51.1|5.7|nl|Baexem
+Kasteel Baexem|h||6|Kasteelweg 7|6095ND||wv|1f5|o
+B&B Bergheide|ch|||Vestjenshoek 4|6095NT||12g|18a|mo
+B&B Bie Os Aan Hoes|ch|||Parallelweg 15|6095NL||10y|1cp|mo
+B&B Opde Soursehof|ch|||Kasteelweg 13|6095ND||wu|1ev|mo
+Hoeve de Schoor|ch|||Schoorstraat 8c|6095NW||128|1co|mo
+Met de Kippen op Stok|ch|||Reijndersstraat 9|6095NJ||zn|1c5|mo

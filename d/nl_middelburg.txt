@@ -1,0 +1,25 @@
+@nl_middelburg|51.3|3.4|nl|Middelburg
+Hotel St. Joris|h||54||||1k0|1no|o
+Bruno|h||6|Varkensmarkt 1|4331LA||1il|1mp|o
+De Carper|mh||1|Singelstraat 7|4331SR||1k6|1or|o
+B&B 't Zeeuwse Kloppertje|mh|||Bree 3|4331EA||1k3|1nc|o
+Cityhotel Wood|h|||Achter de Houttuinen 8|4331NJ||1j6|1l6|o
+Copper and Co|h|||Stationsstraat 2|4331JB||1io|1o6|o
+De Huifkar|h|||Markt 19|4331LJ||1j7|1my|o
+De Koornzak1708|mh|||Kinderdijk 8|4331HG||1j6|1ox|o
+De kleine stadhuys kamer|mh|||Keldermansstraat 3|4331AE||1ja|1mt|o
+Fletcher Hotel Arneville-Middelburg|h|||Buitenruststraat 22|4337EH||1h4|1os|o
+Frankk|mh||||||1it|1nx|o
+Het Princenjagt|h|2||Nederstraat 2|4332AZ||1jv|1q1|o
+Het Zevende Continent|mh||||||1jz|1p3|o
+Hotel Loskade 45|h|||Loskade 45|4331HX||1iu|1p0|o
+Hotel Middelburg|h|||Paukenweg 3|4337WH||1dv|1tz|o
+Hotel Middelburg|h|||Bosschaartsweg 2|4336PB||1en|1qd|o
+Hotel de Nieuwe Doelen|h|||Loskade 5|4331HV||1im|1oh|o
+Hotel de Sprenck|h|||Seissingel 4|4333GV||1ks|1lq|o
+Hotel-Restaurant Middelburg|h|||Loskade 1|4331HV||1il|1oe|o
+Le Penseur|mh||||||1ij|1mr|o
+Number 9|mh||||||1iu|1ny|o
+The Roosevelt|h|||Nieuwe Burg 42|4331AH||1jb|1nh|o
+Vers 1 en 2|mh||||||1d6|1ir|o
+Vakantiehuis Middelburg4you|ap|||Rotterdamsekaai 3|4331GM||1jz|1pb|mo

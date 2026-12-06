@@ -1,0 +1,9 @@
+@nl_borger|52.8|6.6|nl|Borger
+Hotel Bed & Breakfast De Poffert|mh||6||||x2|1hu|o
+Onder De Eik|mh||2|Marslandenweg 3A|9531JS||zh|1i9|o
+B&B Molenerf|mh|||Torenlaan 18|9531JJ||yk|1i8|o
+De Trechterbeker|mh|||Marslandenweg 2|9531JS||zl|1hz|o
+Hotel Bieze|h|||Hoofdstraat 21|9531AA||yp|1h5|o
+Lentehof|mh|||Stroetendijk 2|9531TD||yg|11y|o
+Vakantieappartementen Nuuverstee|mh|||Rolderstraat 4|9531TC||z3|1cn|o
+Lunsberger|ch||||||118|15s|mo

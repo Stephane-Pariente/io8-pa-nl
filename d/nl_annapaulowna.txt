@@ -1,0 +1,9 @@
+@nl_annapaulowna|52.7|4.6|nl|Anna Paulowna
+Bed en Breakfast Kleihorst|mh|||Veerweg 7|1761JM||18n|1z7|o
+Bloemenlust|h||||||1gi|1kh|o
+Boerderij De Waard|mh|||Veerweg 9|1761JM||19v|20o|o
+Hotel Pension van Ewijcksluis|h|||van Ewijckspad 1|1761JN||1ek|25o|o
+Camping Zeezicht|ch||||||1ib|2ew|mo
+Vakantiestolp|ch|||Boermansweg 21|1761LL||18m|1d6|mo
+Wad Zout 't|ch||||||1i0|2f1|mo
+Watersportcamping Lutjestrand|ch||||||1fx|2fo|mo

@@ -1,0 +1,4 @@
+@nl_sgravenzande|51.9|4.0|nl|'s-Gravenzande
+Boutique Hotel Armada|h||6|Langestraat 137|2691BD||sk|18r|o
+De Sluiswachter|mh|||Sluiswachterstraat 31|2694CA||tl|184|o
+Hotel de Gravin|h||||||tc|183|o

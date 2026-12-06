@@ -1,0 +1,5 @@
+@nl_eastermar|53.0|5.9|nl|Eastermar
+Hotel Breedsicht|h|||Elte Martens Beimastrjitte 15|9261VG||1cl|17z|o
+Chaletpark onder de Linde|ch|||Joerelaan 1|9261XD||1hb|1bm|mo
+GROEI Friesland|ch|||Skûlenboargerwei 5|9261XA||1gv|1ap|mo
+Kleastermar|ap||||||1cs|17n|mo

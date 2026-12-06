@@ -1,0 +1,9 @@
+@nl_pieterburen|53.2|6.2|nl|Pieterburen
+Waddenhoes Gastenverblijven|mh||6|Hoofdstraat 102|9968AH||1jd|1yz|o
+Dorpslogement Pieterburen, Bed and Breakfast|mh|||Hoofdstraat 105|9968AC||1jl|1ys|o
+Hostellerie de Broekstermaar|mh|||Broeksterkleiweg 3|9968TG||1ea|1pv|o
+Hotel Waddenweelde|h||||||1jk|1y9|o
+Hotel het Klooster|h||||||1gc|1hn|o
+Noordkus|mh|||Frederiksoordweg 9|9968AK||1jt|1yp|o
+Pieterburen|ah|||Broeksterweg 24|9968TJ||1ho|1pv|o
+Waddengenot|h|||Hoofdstraat 84|9968AG||1jj|1yf|o

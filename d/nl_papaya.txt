@@ -1,0 +1,134 @@
+@nl_papaya|12.4|-70.2|nl|Papaya
+Ayo 29G|mh|||Ayo 29G|00000||11u|1pe|o
+Ayo15e|mh||||||119|1q6|o
+C27j|mh|||Catiri 27J|||14b|1ex|o
+Catiri 3 G|mh|||Catiri 3G|||13t|1e5|o
+M133|mh|||Moko 133|||15t|1gh|o
+Modanza 118|mh|||Modanza 118|||11n|1fe|o
+Nuñe|mh|||Nune 2N|||12i|1gy|o
+P65s|mh|||Paradera 65S|||12w|1ig|o
+Paradera Park Appartments|h||||||13j|1it|o
+Piedra plat|mh|||Piedra Plat 41 M|||108|1lw|o
+S7k|mh|||Soledad 7k|||155|1ez|o
+Sp13c|mh|||Seroe Pita 13c|||zp|1n9|o
+Tl 297e|mh|||Tanki Leendert 297E|||13s|1cx|o
+Tl155c|mh|||Tanki Leendert 155C|||13j|1cf|o
+casibari 8E|mh|||Casibari 8E|00000||10n|1kq|o
+jaburibari 4H|mh|||Jaburibari 4H|00000||147|1j3|o
+piedra plat 41U|mh||||||106|1m7|o
+scol soeur juliette|mh|||Ayo 29g|00000||11t|1pf|o
+sero pita 49L|mh|||Seroe Pita 49L|00000||10h|1op|o
+tanki leendert 126i|mh|||Tanki Leendert 126i|00000||12r|1e5|o
+Appartement touristique (nom non renseigné)|ap|||Caya Hyacintha Thomas.Erasmus 14|||12j|1f9|mo
+Appartement touristique (nom non renseigné)|ap|||Paradera 131J|||11m|1i6|mo
+Appartement touristique (nom non renseigné)|ap|||Paradera 103M|||12j|1ji|mo
+Appartement touristique (nom non renseigné)|ap|||Seroe Pita 52R|||10t|1ov|mo
+Appartement touristique (nom non renseigné)|ap|||Seroe Pita 47J|||zu|1os|mo
+Appartement touristique (nom non renseigné)|ap|||Seroe Pita 4G|||ze|1o8|mo
+Appartement touristique (nom non renseigné)|ap|||Babijn 63|||13v|1l9|mo
+Appartement touristique (nom non renseigné)|ap|||Tamarijn 56B|||11l|1lx|mo
+Appartement touristique (nom non renseigné)|ap|||Seroe Pita 13Q|||zy|1n7|mo
+Appartement touristique (nom non renseigné)|ap|||Nuñe 15J|||13l|1ih|mo
+Appartement touristique (nom non renseigné)|ap|||Jaburibari 23B|||16k|1id|mo
+Appartement touristique (nom non renseigné)|ap|||Tanki Leendert 98M|||120|1ed|mo
+Appartement touristique (nom non renseigné)|ap|||Kudawecha 96|||17c|1gb|mo
+Appartement touristique (nom non renseigné)|ap|||Tanki Leendert 65P|||126|1d1|mo
+Appartement touristique (nom non renseigné)|ap|||Nuñe 102|||12d|1hm|mo
+Appartement touristique (nom non renseigné)|ap|||Papaya 6O|||146|1fr|mo
+Appartement touristique (nom non renseigné)|ap|||Florin 1|||14c|1hc|mo
+Appartement touristique (nom non renseigné)|ap|||Moko 139|||15t|1ga|mo
+Appartement touristique (nom non renseigné)|ap|||Paraguana 12P|||15h|1e5|mo
+Appartement touristique (nom non renseigné)|ap|||Baranca 19|||10x|1mj|mo
+Appartement touristique (nom non renseigné)|ap|||Tanki Leendert 54|||12h|1da|mo
+Appartement touristique (nom non renseigné)|ap|||Papaya 13L|||13x|1gr|mo
+Appartement touristique (nom non renseigné)|ap|||Tanki Leendert 131K|||12r|1ck|mo
+Appartement touristique (nom non renseigné)|ap|||Babijn 27|||14e|1kn|mo
+Appartement touristique (nom non renseigné)|ap|||Matividiri 41A|||144|1pc|mo
+Appartement touristique (nom non renseigné)|ap|||Tanki Leendert 130G|||12k|1ev|mo
+Appartement touristique (nom non renseigné)|ap|||Matadera 9P|||14r|1cm|mo
+Appartement touristique (nom non renseigné)|ap||||||14i|1g4|mo
+Appartement touristique (nom non renseigné)|ap|||Tanki Leendert 185M|||13m|1cl|mo
+Appartement touristique (nom non renseigné)|ap|||Catiri 3X|||13p|1ev|mo
+Appartement touristique (nom non renseigné)|ap||||||10n|1pd|mo
+Appartement touristique (nom non renseigné)|ap||||||14k|1gz|mo
+Appartement touristique (nom non renseigné)|ap|||Paradera 115X|||11t|1ju|mo
+Appartement touristique (nom non renseigné)|ap||||||11z|1f4|mo
+Appartement touristique (nom non renseigné)|ap|||21|||15f|1j1|mo
+Appartement touristique (nom non renseigné)|ap|||15|||15o|1ib|mo
+Appartement touristique (nom non renseigné)|ap|||4g|||165|1fn|mo
+Appartement touristique (nom non renseigné)|ap|||Papaya 17Y|||148|1gg|mo
+Appartement touristique (nom non renseigné)|ap|||Nune 30B|||143|1ib|mo
+Appartement touristique (nom non renseigné)|ap|||Fuerte 55|||14z|1gt|mo
+Appartement touristique (nom non renseigné)|ap|||Paradera 99E|||12x|1k5|mo
+Appartement touristique (nom non renseigné)|ap|||142b|||10l|1ir|mo
+Appartement touristique (nom non renseigné)|ap|||Seroe Pita 45N|||zx|1nr|mo
+Appartement touristique (nom non renseigné)|ap|||Nuñe 9 E|||136|1h7|mo
+Appartement touristique (nom non renseigné)|ap|||Paradera 83 L|||12i|1ik|mo
+Appartement touristique (nom non renseigné)|ap|||Sero Lopez 10 J|||117|1lp|mo
+Appartement touristique (nom non renseigné)|ap|||Seroe Pita 32 H|||10s|1mz|mo
+Appartement touristique (nom non renseigné)|ap|||Caya Tusa 27|||15r|1hs|mo
+Appartement touristique (nom non renseigné)|ap||||||10g|1os|mo
+Appartement touristique (nom non renseigné)|ap|||Ayo 44 D|||11v|1qr|mo
+Appartement touristique (nom non renseigné)|ap|||Soledad 4|||14p|1em|mo
+Appartement touristique (nom non renseigné)|ap|||Tamarijn 61H|||11y|1l8|mo
+Appartement touristique (nom non renseigné)|ap|||Paradera 65 M|||12z|1ik|mo
+Appartement touristique (nom non renseigné)|ap|||Piedra Plat 41 P|||105|1lz|mo
+Appartement touristique (nom non renseigné)|ap|||Nuña 19|||13r|1h9|mo
+Appartement touristique (nom non renseigné)|ap|||Tamarijn 27 F|||114|1m6|mo
+Appartement touristique (nom non renseigné)|ap|||Babijn 17d|||12p|1ko|mo
+Appartement touristique (nom non renseigné)|ap|||Saliña 11 A|||15i|1fv|mo
+Appartement touristique (nom non renseigné)|ap|||Jaburibari 12 H|||15w|1j8|mo
+Appartement touristique (nom non renseigné)|ap|||Moko 50 N|||168|1hj|mo
+Appartement touristique (nom non renseigné)|ap|||Calbas 22 K|||17i|1ik|mo
+Appartement touristique (nom non renseigné)|ap|||Matadera 24 d|||16c|1dd|mo
+Appartement touristique (nom non renseigné)|ap|||Papaya 1 B|||133|1fl|mo
+Appartement touristique (nom non renseigné)|ap|||Jaburibari 1 E|||143|1iz|mo
+Appartement touristique (nom non renseigné)|ap|||Tanki Leendert 289 F|||14a|1ch|mo
+Appartement touristique (nom non renseigné)|ap|||Tanki Leendert 194 F|||147|1df|mo
+Appartement touristique (nom non renseigné)|ap|||Nuñe 29 W|||14g|1ir|mo
+Appartement touristique (nom non renseigné)|ap|||Jaburibari 28 B|||16l|1iv|mo
+Appartement touristique (nom non renseigné)|ap|||Paradera 81C|||12o|1iz|mo
+Appartement touristique (nom non renseigné)|ap|||Paradera 129 E|||11r|1in|mo
+Appartement touristique (nom non renseigné)|ap|||Tanki Leendert 94A|||124|1di|mo
+Appartement touristique (nom non renseigné)|ap|||Papaya 7X|||137|1gm|mo
+Appartement touristique (nom non renseigné)|ap|||Matividiri 35C|||14a|1pw|mo
+Appartement touristique (nom non renseigné)|ap|||Seroe Pita 40A|||10h|1nv|mo
+Appartement touristique (nom non renseigné)|ap|||Tamarijn 9S|||11l|1mp|mo
+Appartement touristique (nom non renseigné)|ap|||Babijn 38I|||136|1ko|mo
+Appartement touristique (nom non renseigné)|ap|||Matividiri 26C|||137|1pv|mo
+Appartement touristique (nom non renseigné)|ap|||Papaya 9V|||13r|1g5|mo
+Appartement touristique (nom non renseigné)|ap|||Tanki Leendert 279A|||140|1cx|mo
+Appartement touristique (nom non renseigné)|ap|||Piedra Plat 45|||107|1ml|mo
+Cashero|ap||||||zh|1qo|mo
+Florin 7|ap|||Florin 7|||14c|1gz|mo
+Fuerte 1|ap||||||14h|1ga|mo
+Maison d'hôtes (nom non renseigné)|mh|||Roncado 107|||12s|1i3|mo
+Maison d'hôtes (nom non renseigné)|mh|||Paraguana 7H|||157|1e5|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kudawecha 78|||176|1g7|mo
+Maison d'hôtes (nom non renseigné)|mh|||Babijn 17f|||12o|1ks|mo
+Maison d'hôtes (nom non renseigné)|mh|||Gurdein 21|||14g|1hg|mo
+Maison d'hôtes (nom non renseigné)|mh|||Baranca 30|||112|1mm|mo
+Maison d'hôtes (nom non renseigné)|mh|||caya hanico 25|||16g|1ig|mo
+Maison d'hôtes (nom non renseigné)|mh|||Papaya 17P|||14g|1gb|mo
+Maison d'hôtes (nom non renseigné)|mh|||Paradera 65Y|||12n|1iq|mo
+Maison d'hôtes (nom non renseigné)|mh|||Florin 21|||14p|1gx|mo
+Maison d'hôtes (nom non renseigné)|mh|||Nuña 29S|||14b|1it|mo
+Maison d'hôtes (nom non renseigné)|mh|||Matividiri 37C|||143|1pk|mo
+Maison d'hôtes (nom non renseigné)|mh|||Matadera 10J|||153|1ct|mo
+Maison d'hôtes (nom non renseigné)|mh|||Calbas 18A|||17j|1hs|mo
+Maison d'hôtes (nom non renseigné)|mh|||Moko 195|||15u|1gk|mo
+Maison d'hôtes (nom non renseigné)|mh|||Ayo 50K|||11o|1qq|mo
+Maison d'hôtes (nom non renseigné)|mh|||Seroe Pita 49p|||10g|1ov|mo
+Maison d'hôtes (nom non renseigné)|mh|||Tamarijn 27D|||113|1m6|mo
+Maison d'hôtes (nom non renseigné)|mh|||Shiribana 8D|||121|1gi|mo
+Maison d'hôtes (nom non renseigné)|mh|||Moko 50J|||162|1hg|mo
+Mondi|ap|||Fuerte 1|||14q|1gb|mo
+Nuñe|ap|||Nuñe 102 apt|||12d|1hl|mo
+Paradera 131 h|ap|||Paradera 131 h|||11j|1i3|mo
+Paradera 306|ap|||Paradera 306|||13k|1iq|mo
+Sebrina's resort|ap||||||15g|1dx|mo
+Solo y Salo Project|ap|||Papaya 12X|||13c|1gg|mo
+Tanki Leendert 110-C|ap||||||12u|1ew|mo
+Tanki leendert 35 b|ap|||Tanki Leendert 35B|||12g|1cr|mo
+Tropical Oasis Happy Days|ap|||Tanki Leendert 279 A|||140|1cx|mo
+seroe pita 45T|ap||||||zn|1o1|mo

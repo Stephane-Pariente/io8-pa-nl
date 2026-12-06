@@ -1,0 +1,22 @@
+@nl_zuidlaren|52.9|6.5|nl|Zuidlaren
+B&B Het Groene Hart|mh||1|Tiphofweg 3a|9471EV||1ib|1fp|o
+B&B Hoeve de Vredenhof|mh|||De Millystraat 15|9471AG||1i8|1g4|o
+B&B Huize Lions|mh|||Hofakkers 18|9471HB||1hr|1cf|o
+B&B In Het Voorhuys|mh|||Groningerstraat 17|9471AP||1jr|1gm|o
+Bed and Breakfast Zuidlaren|mh|||Telefoonstraat 17|9471EK||1if|1ez|o
+Brinkhotel Zuidlaren|h|||Brink Oostzijde 6|9471AE||1hv|1g7|o
+De Keizerskamer|mh|||Schipborgerweg 11|9471PN||1g8|1a3|o
+Pension 't Zwaantje|mh|||Stationsweg 79|9471GM||1h7|1d7|o
+Wachtershof|mh|||Havenstraat 38|9471AM||1jh|1ij|o
+De Hoffte|ap||1|De Millystraat 31B|9471AG||1i9|1gh|mo
+Buitenlust park 2|ch||||||1iz|18j|mo
+Buitenlust park 3|ch||||||1i0|15s|mo
+Chalet (nom non renseigné)|ch||||||1ib|1fp|mo
+Chalet (nom non renseigné)|ch||||||1mh|1in|mo
+De Kampen|ch||||||1ji|19h|mo
+De Vijftig Bunder|ch||||||1jg|17y|mo
+Rendez-Vous|ch|||Tienelsweg 33B|9471PA||1ip|17k|mo
+Slootsbergen|ch||||||1ga|17r|mo
+T.O.G. Oost|ch||||||1j7|188|mo
+T.O.G. West|ch||||||1ig|15x|mo
+Weltevreden|ch||||||1j4|187|mo

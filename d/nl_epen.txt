@@ -1,0 +1,19 @@
+@nl_epen|50.6|5.8|nl|Epen
+Berghoeve|h||||||1cr|tf|o
+Creusen|h|||Wilhelminastraat 50|6285AW||1c4|vm|o
+Eperland|h|||Kapelaan Houbenstraat 12|6285AB||1d7|uv|o
+Geuldal|h|||Wilhelminastraat 19|6285AS||1cv|vc|o
+Groepsverblijf Het Bovenste Bos|mh||||||17o|ua|o
+Herberg De Smidse|h||||||1bu|wp|o
+Hotel Berg en Dal|h|||Roodweg 18|6285AA||1d9|v8|o
+Hotel Inkelshoês|h|3|||||1ai|vu|o
+Landgoed Schoutenhof|h||||||1d2|wu|o
+Ons Epen|h|||Wilhelminastraat 1|6285AS||1d5|vb|o
+Peerboom|h|||Wilhelminastraat 11|6285AS||1d0|vb|o
+Terpoorten|h||||||1bo|wh|o
+Wandelhotel In 't groene dal|h|||Wilhelminastraat 68|6285AW||1bv|vs|o
+de Vier jaargetijden|h|||Wilhelminastraat 43|6285AT||1c9|vm|o
+Hoeve de Vrijheerlijkheid|ap||4|Kuttingerweg 5|6285NL||181|xi|mo
+Appartementen Ons Krijtland|ch||||||1co|sr|mo
+Hoeve Vernelsberg|ch||||||1a9|y3|mo
+Wingbergermolen|ap|||Terpoorterweg 4|6285NH||1c4|xg|mo

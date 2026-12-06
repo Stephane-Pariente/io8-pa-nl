@@ -1,0 +1,15 @@
+@nl_alkmaar|52.5|4.6|nl|Alkmaar
+Alkmaarse Bed and Breakfast|mh||||||104|179|o
+Amrâth Hotel|h|||Geestersingel 15|1815GA||115|12l|o
+College Hotel Alkmaar|h||||||11b|142|o
+Com-In|mh||||||zp|15h|o
+Familiehotel Alkmaar|h|||Payglop 17|1811HM||108|159|o
+Fletcher Hotel-Restaurant De Oude Gevangenis-Alkmaar|h|||Prins Bernhardlaan 16|1815JG||z2|102|o
+Grand Hotel Alkmaar|h|||Gedempte Nieuwesloot 36|||10t|14u|o
+Groen Lokaal|mh||||||106|15z|o
+Hotel Alkmaar|h|4||Arcadialaan 6|1813KN||w9|13l|o
+Hotel Stad en Land|h|||Stationsweg 92-94|||128|13h|o
+Kings Inn|h|||Pieterstraat 1|1811LW||10w|15z|o
+Luttik Boutique Hotel|h||||||10c|165|o
+Wolf|h||||||10b|15u|o
+City Cottage Alkmaar|ch|||Nieuwlandersingel 37|1814CJ||zd|14z|mo

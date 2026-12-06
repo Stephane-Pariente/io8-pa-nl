@@ -1,0 +1,23 @@
+@nl_egmondaanzee|52.5|4.5|nl|Egmond aan Zee
+Atlantis|h||||||xk|xs|o
+BoulevardSuites|h||||||xj|xs|o
+De Trintel|h||||||xc|xq|o
+De Vassy|h||||||x6|xv|o
+De Zandtaart|mh|||Voorstraat 42|1931AM||x1|10r|o
+Golfzang|h||||||xh|xr|o
+Graaf van Egmont|h||||||xw|xx|o
+Helmduin|h||||||xd|xq|o
+Hotel De Boei|h|||Westeinde 6|1931AB||ws|xo|o
+Mare Liberum|h|||Voorstraat 66|1931AM||x0|103|o
+Neptunus|h||||||wb|zl|o
+Residence Seeduyne|h||||||y1|xw|o
+Residence Zeezicht|h||||||x8|xq|o
+Sonnevanck|h||||||xm|ye|o
+Sterflat|h||||||xo|xw|o
+Zeeblaau|mh|||Karel Doormanlaan 17Z|1931VT||vx|z1|o
+Zonnehoek|h||||||xe|xq|o
+Zuiderduin|h|4||Zeeweg 52|1931VL||wc|yq|o
+Duinpark Egmond|ch||||||xd|14h|mo
+Kustpark Egmond aan Zee|ch||||||xo|133|mo
+Kustpark Egmond aan zee|ch|||Nollenweg 1|1931AV||xv|127|mo
+La Chatelaine|ap|||Smidstraat 7|1931EX||wu|xw|mo

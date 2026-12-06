@@ -1,0 +1,4 @@
+@nl_fluitenberg|52.6|6.3|nl|Fluitenberg
+Hertenhoef Bed & Breakfast|mh||4|Fluitenbergseweg 50|7931TB||125|171|o
+Hotel Hoogeveen|h||||||x8|18z|o
+Ristorante Da Luca|h||||||14k|19s|o

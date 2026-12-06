@@ -1,0 +1,4 @@
+@nl_meterik|51.3|5.8|nl|Meterik
+Groepsaccommodatie "Op de Meterik"|h|||Crommentuijnstraat 53|5964NL||168|1o3|o
+Groepsaccomodatie De Zandberg|ah|||Bergsteeg 7|5964NJ||17t|1jf|o
+Chalet (nom non renseigné)|ch|||St. Jansstraat 58|5964AD||17k|1su|mo

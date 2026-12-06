@@ -1,0 +1,4 @@
+@nl_marum|53.0|6.1|nl|Marum
+Boetiek Hotel Marum|h|||Wendtsteinweg 5|9363AK||14z|1cd|o
+Bospark Trimunt|ch||||||12k|ut|mo
+Bungalowpark Trimunt|ch||||||134|vb|mo

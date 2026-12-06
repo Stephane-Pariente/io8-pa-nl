@@ -1,0 +1,6 @@
+@nl_strijen|51.6|4.4|nl|Strijen
+B&B Watertoren Strijen|mh||3|Schelpweg 46|3291EM||126|18q|o
+Salem|mh|||Kerkstraat 67a|3291AK||146|15w|o
+Het Polderhuisje I|ch|||Ritselaarsdijk 20g|3291KA||1ff|vg|mo
+Het Polderhuisje II|ch|||Ritselaarsdijk 20h|3291KA||1fc|vg|mo
+Le Garaazje|ch||||||16q|1kh|mo

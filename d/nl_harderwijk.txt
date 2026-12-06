@@ -1,0 +1,10 @@
+@nl_harderwijk|52.2|5.5|nl|Harderwijk
+B&B De Stadstuin|mh|||Bruggestraat 26|3841CP||15r|wi|o
+B&B Logeren bij Lies|mh|||Stationslaan 15|3844GA||12p|xj|o
+Bella Ciao|h||||||15u|w3|o
+Hotel Baars|h|||Smeepoortstraat 52|3841EJ||15a|w4|o
+Hotel Marktzicht|h|||Markt 8|3841CE||15m|wz|o
+Monopole|h||||||15t|vz|o
+Van der Valk Hotel Harderwijk|h|4||Leuvenumseweg 7|3847LA||10l|13e|o
+De Strokel|ch||||||ya|zr|mo
+Vacation park Het Verscholen Dorp|ch||||||zb|10t|mo

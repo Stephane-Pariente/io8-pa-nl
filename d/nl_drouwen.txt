@@ -1,0 +1,5 @@
+@nl_drouwen|52.8|6.6|nl|Drouwen
+Gastenverblijf De Hulshoek|mh||1|Hoofdstraat 24B|9533PK||15r|1j8|o
+De Kwartjesberg|ah||||||182|1fp|o
+Drouwenerzand|h||||||16h|1go|o
+Vakantiepark Drouwenerzand|ch|||Gasselterstraat 7|9533PC||16y|1ft|mo

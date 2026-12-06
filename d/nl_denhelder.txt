@@ -1,0 +1,13 @@
+@nl_denhelder|52.8|4.6|nl|Den Helder
+Hotel Wienerhof|h|3|43|Parallelweg 7|1781EA||17n|18x|o
+Forest Hotel|h||25|Julianaplein 43|1781HA||17v|18p|o
+Bed & Breakfast Flissinger|mh||3|Cornelis Ditostraat 67|1782TP||18l|16b|o
+B&B De RijksWerf|mh||2||||18x|1bf|o
+B&B Boerderij Rust|mh||||||yq|16e|o
+Bbstudio3|mh|||Brakkeveldweg 164|1782AL||15q|18a|o
+Bosch Duin Strand|h|||Jan Verfailleweg 622A|1783BW||10w|y7|o
+De Admiraal|ah|||Nieuweweg 4|1782AZ||147|16o|o
+De Werf|h|||Weststraat 83|1781BX||18a|1ai|o
+Hotel Den Helder|h|||Marsdiepstraat 2|1784AP||16b|14r|o
+Hotel Lands End|h|||Havenplein 1B|1781AB||19r|1db|o
+Pakhuys Lodge|mh||||||x2|173|o

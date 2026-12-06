@@ -1,0 +1,4 @@
+@nl_simpelveld|50.7|5.8|nl|Simpelveld
+Simplevei|h|||Hennebergweg 1|6369BL||11h|1c6|o
+Vallonnée|h|||Dr. Poelsplein 33|6369AT||11o|1du|o
+Chalet (nom non renseigné)|ch||||||zq|1d7|mo

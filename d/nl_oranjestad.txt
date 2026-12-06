@@ -1,0 +1,268 @@
+@nl_oranjestad|12.3|-70.2|nl|Oranjestad
+Renaissance Aruba Resort & Casino|h||296|L.G. Smith Boulevard 82|||1ou|195|o
+Renaissance Marina Tower|h||260|L.G. Smith Boulevard 82|||1os|193|o
+Renaissance Ocean Suites Tower|h||210|L.G. Smith Boulevard 9|||1nw|19f|o
+Central Boutique Hotel|h||15|Elleboogstraat 23|99999||1pa|19k|o
+113a|mh||||||1xz|170|o
+A2a|mh|||Angochi 2A|||1or|1sz|o
+Amsterdam Manor Resort|h|||J.E. Irausquin Boulevard|||1yl|14g|o
+B119q|mh|||Bubali 119q|||1xi|16d|o
+Blue Village|h|||Cunucu Abao|||1wj|17e|o
+Bubali 123 N|mh|||Bubali 123N|||1y0|16c|o
+Buffam's Tropical Haven|mh|||Pos Abao 34|||1vp|15j|o
+C52|mh|||Cochinilla 52|||1lu|1n0|o
+C77v|mh|||Cumana 77V|||1pg|1go|o
+Carlos y Ana Luidens|mh|||Paradera 48G|||1s5|1gv|o
+Cataleya Appartement|mo||||||1ow|1av|o
+Caya musica 14b|mh|||Caya Musica 14B|||1x3|16h|o
+Coba Lodo 13B|mh|||Coba Lodo 13B|00000||1o4|1ty|o
+Coba Lodo 19|mh|||Coba Lodo 19|00000||1nu|1ul|o
+Coba lodo 15G|mh||||||1np|1ug|o
+Divi Dutch Village Beach Resort|h|||J.E. Irausquin Boulevard 47|||1sh|147|o
+Dr henriquezstraat 22|mh||||||1p1|1bj|o
+Eagle Resort and Casino|h||||||1xs|14w|o
+Grand Ma|mh|||Boliviastraat 13|||1q0|191|o
+H98c apt|mh|||Hooiberg 98C|||1na|1ms|o
+Hooiberg 50 f|mh|||Hooiberg 50F|||1o8|1j3|o
+Horizons Bar|h||||||1yl|14e|o
+Hostel Room Aruba|ah|||Van Walbeeckstraat 15A|||1ot|1ag|o
+Hotel California|h|||Caya G.F. Betico Croes|||1ou|1bk|o
+Hubadastraat|mh|||Hubadastraat 18|||1rk|1b4|o
+Hyatt Place|h|||Wayaca 6B|||1kl|1i1|o
+Jupiterstraat|mh|||Jupiterstraat 48|||1q0|1d9|o
+Kamerlingh Villa|mh|||Kamerlingh Onnesstraat 50|||1r7|1bb|o
+Kdp41g|mh|||Cas di Paloma 41g|||1i0|1i3|o
+Kwibus Apartment|mh||||||1r0|1ps|o
+La Cabana Beach Resort & Casino|h||||||1xw|14j|o
+Lagoon Studios|h|||Zoutmanstraat 35|||1of|1a1|o
+M 23|mh|||Montaña 23|||1ml|1fu|o
+M6j|mh|||Montaña 6j|||1mr|1fv|o
+Mammaloe's Bed & Breakfast|h|||Balashi 24 B|||1h8|1r9|o
+Mireto Aruba|mh|||Adriaan Lacle Boulevard 2A|||1nc|1b6|o
+Mon pos|mh|||Mon Pos 2Z|||1qf|1si|o
+Monastery Estate|h|||De La Sallestraat 13|||1qe|1ad|o
+Mp 1m apt|mh|||Mon Pos 1M|||1q7|1rw|o
+Naomi's Place|mh|||Wabistraat 17|||1si|1bc|o
+P15l|mh|||Parkietenbos 15l|||1h7|1j4|o
+P34d|mh|||Papillon 34D|||1k5|1n4|o
+P69u|mh|||Ponton 69u|||1ur|1at|o
+P91c|mh|||Papillon 91c|||1ki|1mw|o
+Papilon 505|mh|||Papillon 505|||1ku|1nf|o
+Pavia|mh|||Pavia 31Q|||1q2|1jo|o
+Pista Q|ah|||Wilhelminastraat 86-88|||1on|1at|o
+Quality Apartments|h||||||1up|15d|o
+RH Boutique Hotel Aruba|h|||Caya Maquey 10|0000||1tq|19x|o
+Rooi bosal|mh|||Rooi Bosal 70B|||1it|1oo|o
+S9|mh|||Seneblar 9|||1v8|19q|o
+Sabana grandi 124|mh|||Sabana Grandi 124|00000||1ir|1of|o
+Sb 184|mh|||San Barbola Complex 184|||1pz|1fo|o
+Sb54d|mh|||Sabana Grandi 54d|||1ix|1og|o
+Sm8c|mh|||Santa Marta 8c|||1kv|1k6|o
+Suerte Kwihi Inn|h||||||1lo|1ov|o
+Tamarijn|h||||||1sz|13t|o
+Tamarijn Divi Aruba|h||||||1tf|142|o
+U1d|mh|||Urataka 1d|||1ml|1s9|o
+V14|mh|||Verano 14|||1nw|1im|o
+VOCO Surfside  Aruba by IHG|h|||L.G. Smith Boulevard 2|||1m8|1br|o
+Villa Sky deck San Miguel|mh|||San Miguel 58F|00000||1z7|16c|o
+Wonders Boutique Hotel|h|||Rudolf Arendstraat|||1rh|19b|o
+Wr 262a|mh|||Wayaca 262A|||1kr|1j8|o
+cas ariba 3E|mh||||||1mv|1qb|o
+caya betico croes 210A|mh|||Caya G.F. Betico Croes 210A|||1ox|1d1|o
+caya betico croes 211|mh|||Caya G.F. Betico Croes 211-T lok 6|00000||1pe|1e2|o
+hooiberg 45B|mh|||Hooiberg 45B|00000||1ol|1ix|o
+lauren costerstraat 63|mh||||||1q7|1bs|o
+macuarima 70 m|mh|||Macuarima 70 m|00000||1jy|1q7|o
+papilon 74F|mh|||Papillon 74F|00000||1l3|1oq|o
+piedra plat 129E|mh|||Piedra Plat 129E|00000||1qa|1mx|o
+piedra plat 187Z|mh||||||1q2|1nx|o
+piedra plat 3G|mh||||||1rk|1ko|o
+sabana grandi 124|mh|||Sabana Grandi 124|00000||1ib|1od|o
+sabana grandi 134|mh|||Sabana Grandi 134|00000||1ia|1ok|o
+seneblar 5|mh|||Seneblar|||1v8|19x|o
+urataka 31B|mh||||||1m9|1tc|o
+walishali 5d|mh||||||1v1|1a9|o
+Villa san barbola 234|ap||3|San Barbola 234|||1qg|1f0|mo
+Appartement touristique (nom non renseigné)|ap|||Balashi 29 B apt|||1h0|1r0|mo
+Appartement touristique (nom non renseigné)|ap|||Wayaca 349|||1ko|1io|mo
+Appartement touristique (nom non renseigné)|ap|||Brusca 5|||1ur|1ae|mo
+Appartement touristique (nom non renseigné)|ap|||Monte Verde 90|||1n0|1im|mo
+Appartement touristique (nom non renseigné)|ap|||Monte Verde 30|||1ml|1if|mo
+Appartement touristique (nom non renseigné)|ap|||Pavia 6M|||1ox|1i0|mo
+Appartement touristique (nom non renseigné)|ap|||Bubali 119X|||1xi|16c|mo
+Appartement touristique (nom non renseigné)|ap|||Tanki Leendert 31L|||1u0|1bv|mo
+Appartement touristique (nom non renseigné)|ap|||Seroe Compa 1D|||1og|1rh|mo
+Appartement touristique (nom non renseigné)|ap||||||1ma|1ir|mo
+Appartement touristique (nom non renseigné)|ap|||Papillon 60J|||1km|1nz|mo
+Appartement touristique (nom non renseigné)|ap|||Santa Cruz 3C|||1ne|1nd|mo
+Appartement touristique (nom non renseigné)|ap|||Sabana Grandi 25G|||1j5|1np|mo
+Appartement touristique (nom non renseigné)|ap|||Picaron 19G|||1jy|1ua|mo
+Appartement touristique (nom non renseigné)|ap|||Papillon 34E|||1kd|1n4|mo
+Appartement touristique (nom non renseigné)|ap|||Papillon 123R|||1ku|1mc|mo
+Appartement touristique (nom non renseigné)|ap|||Coba Lodo 29D|||1o8|1u7|mo
+Appartement touristique (nom non renseigné)|ap|||Rooi Bosal 24E|||1hi|1pw|mo
+Appartement touristique (nom non renseigné)|ap|||Macuarima 26K|||1jl|1r8|mo
+Appartement touristique (nom non renseigné)|ap|||Piedra Plat 5J|||1rh|1ku|mo
+Appartement touristique (nom non renseigné)|ap|||Bringamosa 3L|||1h9|1td|mo
+Appartement touristique (nom non renseigné)|ap|||Rooi Bosal 1D|||1h8|1q6|mo
+Appartement touristique (nom non renseigné)|ap|||Papillon 94B|||1kw|1n4|mo
+Appartement touristique (nom non renseigné)|ap|||Cochinilla 7|||1lo|1md|mo
+Appartement touristique (nom non renseigné)|ap|||Seroe Blanco 16J|||1q8|1dd|mo
+Appartement touristique (nom non renseigné)|ap|||Cumana 78O|||1oe|1gc|mo
+Appartement touristique (nom non renseigné)|ap|||Hooiberg 41T|||1oo|1j4|mo
+Appartement touristique (nom non renseigné)|ap|||Warawara 25|||1k3|1rj|mo
+Appartement touristique (nom non renseigné)|ap|||Urataka 5A|||1ma|1rh|mo
+Appartement touristique (nom non renseigné)|ap||||||1re|1z7|mo
+Appartement touristique (nom non renseigné)|ap|||Primavera 50|||1mb|1hd|mo
+Appartement touristique (nom non renseigné)|ap|||Piedra Plat 46P|||1q9|1l5|mo
+Appartement touristique (nom non renseigné)|ap|||Cunucu Abao 24G|||1wd|16x|mo
+Appartement touristique (nom non renseigné)|ap|||Tanki Leendert 60P|||1sw|1dt|mo
+Appartement touristique (nom non renseigné)|ap|||Cunucu Abao 18H|||1wv|16m|mo
+Appartement touristique (nom non renseigné)|ap|||Danza 33B|||1ww|15z|mo
+Appartement touristique (nom non renseigné)|ap|||Balashi 7G|||1gu|1rf|mo
+Appartement touristique (nom non renseigné)|ap|||Urataka 24L|||1lc|1to|mo
+Appartement touristique (nom non renseigné)|ap|||Paradera 58M|||1sc|1hh|mo
+Appartement touristique (nom non renseigné)|ap|||Sero Patrishi 34L|||1s1|1fg|mo
+Appartement touristique (nom non renseigné)|ap|||Caya Binti Binti 21|||1g7|1pm|mo
+Appartement touristique (nom non renseigné)|ap|||Sabana Grandi 17T|||1j2|1oo|mo
+Appartement touristique (nom non renseigné)|ap|||Hooiberg 98G|||1ne|1mw|mo
+Appartement touristique (nom non renseigné)|ap|||Macuarima 70L|||1k0|1q5|mo
+Appartement touristique (nom non renseigné)|ap|||Tanki Leendert 139G|||1ut|1bv|mo
+Appartement touristique (nom non renseigné)|ap|||Cas Ariba 27E|||1mr|1qp|mo
+Appartement touristique (nom non renseigné)|ap||||||1q9|1wd|mo
+Appartement touristique (nom non renseigné)|ap||||||1ic|1qb|mo
+Appartement touristique (nom non renseigné)|ap||||||1ny|1i4|mo
+Appartement touristique (nom non renseigné)|ap|||Balashi 36|||1gt|1ql|mo
+Appartement touristique (nom non renseigné)|ap||||||1sn|1da|mo
+Appartement touristique (nom non renseigné)|ap||||||1he|1ud|mo
+Appartement touristique (nom non renseigné)|ap||||||1r2|1kl|mo
+Appartement touristique (nom non renseigné)|ap||||||1td|1es|mo
+Appartement touristique (nom non renseigné)|ap||||||1hh|1oq|mo
+Appartement touristique (nom non renseigné)|ap||||||1hx|1r0|mo
+Appartement touristique (nom non renseigné)|ap||||||1nk|1j8|mo
+Appartement touristique (nom non renseigné)|ap|||Piedra Plat 71B|||1rd|1lp|mo
+Appartement touristique (nom non renseigné)|ap|||Sero Preto 27G|||1r4|1jc|mo
+Appartement touristique (nom non renseigné)|ap||||||1pt|1k1|mo
+Appartement touristique (nom non renseigné)|ap||||||1ni|1ih|mo
+Appartement touristique (nom non renseigné)|ap||||||1sg|1go|mo
+Appartement touristique (nom non renseigné)|ap||||||1r3|1ck|mo
+Appartement touristique (nom non renseigné)|ap|||Pos Abao 20D|||1vy|16c|mo
+Appartement touristique (nom non renseigné)|ap|||Tibushi 30|||1ik|1ud|mo
+Appartement touristique (nom non renseigné)|ap|||Tibushi 30|||1k2|1tg|mo
+Appartement touristique (nom non renseigné)|ap|||Tanki Leendert 44b|||1ss|1cs|mo
+Appartement touristique (nom non renseigné)|ap|||Paramira 43A|||1rf|1bw|mo
+Appartement touristique (nom non renseigné)|ap|||22l|||1x3|17h|mo
+Appartement touristique (nom non renseigné)|ap|||54g|||1qz|1d9|mo
+Appartement touristique (nom non renseigné)|ap|||Solo 28|||1pl|1dt|mo
+Appartement touristique (nom non renseigné)|ap|||Pavilla 187|||1q2|1ig|mo
+Appartement touristique (nom non renseigné)|ap|||Sero Patrishi 120G|||1sj|1e6|mo
+Appartement touristique (nom non renseigné)|ap|||Santa Marta 1|||1lr|1kd|mo
+Appartement touristique (nom non renseigné)|ap|||Cumana 103H|||1pb|1gd|mo
+Appartement touristique (nom non renseigné)|ap|||Pitastraat 38D|||1t2|1a7|mo
+Appartement touristique (nom non renseigné)|ap|||365|||1oo|1o6|mo
+Appartement touristique (nom non renseigné)|ap|||89b|||1k2|1mp|mo
+Appartement touristique (nom non renseigné)|ap|||16h|||1o7|1h8|mo
+Appartement touristique (nom non renseigné)|ap|||Sero Patrishi 38 A|||1rj|1fj|mo
+Appartement touristique (nom non renseigné)|ap|||Hooiberg 25 Y|||1pv|1jn|mo
+Appartement touristique (nom non renseigné)|ap|||Seroe Blanco 42 A|||1qd|1dx|mo
+Appartement touristique (nom non renseigné)|ap|||Montaña 26|||1mg|1fr|mo
+Appartement touristique (nom non renseigné)|ap|||Sero Biento 24 R|||1ml|1jj|mo
+Appartement touristique (nom non renseigné)|ap|||Barcelona 3|||1ni|1f4|mo
+Appartement touristique (nom non renseigné)|ap|||Sero Biento 25 D|||1n4|1jl|mo
+Appartement touristique (nom non renseigné)|ap|||Pavilla 227|||1ps|1iv|mo
+Appartement touristique (nom non renseigné)|ap|||Tanki Leendert 6b|||1sc|1ch|mo
+Appartement touristique (nom non renseigné)|ap|||Patiastraat 41|||1n2|1eu|mo
+Appartement touristique (nom non renseigné)|ap|||Rooi Afo 33K|||1s2|1hs|mo
+Appartement touristique (nom non renseigné)|ap|||Paradera 36 Y|||1sv|1h8|mo
+Appartement touristique (nom non renseigné)|ap|||Sero Patrishi 29 e|||1st|1ex|mo
+Appartement touristique (nom non renseigné)|ap|||Seroe Blanco 80 G|||1r3|1dy|mo
+Appartement touristique (nom non renseigné)|ap|||Morgenster 54B|||1nr|1hk|mo
+Appartement touristique (nom non renseigné)|ap|||Sero Biento 53  C|||1n7|1lc|mo
+Appartement touristique (nom non renseigné)|ap|||Tanki Leendert 40 F|||1sf|1cv|mo
+Appartement touristique (nom non renseigné)|ap|||Meiveld 47 M|||1py|1hl|mo
+Appartement touristique (nom non renseigné)|ap|||Cumana 20|||1oy|1fj|mo
+Appartement touristique (nom non renseigné)|ap|||Sabana Blanco 69 q|||1mq|1gu|mo
+Appartement touristique (nom non renseigné)|ap|||Yanana 23P|||1q8|1et|mo
+Appartement touristique (nom non renseigné)|ap|||Solo 3|||1pa|1dk|mo
+Appartement touristique (nom non renseigné)|ap|||San Barbola 60I|||1r6|1g5|mo
+Appartement touristique (nom non renseigné)|ap|||San Barbola 54D|||1rr|1g0|mo
+Appartement touristique (nom non renseigné)|ap|||Seroe Blanco 68M|||1rh|1eo|mo
+Appartement touristique (nom non renseigné)|ap|||Sero Biento 19C|||1ni|1jv|mo
+Appartement touristique (nom non renseigné)|ap|||Primavera 84|||1n2|1hq|mo
+Appartement touristique (nom non renseigné)|ap|||Tanki Leendert 59H|||1ti|1cq|mo
+Appartement touristique (nom non renseigné)|ap|||Sabana Blanco 69A|||1md|1gu|mo
+Appartement touristique (nom non renseigné)|ap|||Na pia di sero 21|||1pb|1la|mo
+Appartement touristique (nom non renseigné)|ap|||Wayaca 299|||1kt|1j4|mo
+Appartement touristique (nom non renseigné)|ap|||Boonchi Strenastraat 51|||1th|1bm|mo
+Appartement touristique (nom non renseigné)|ap|||Dadelstraat 29|||1p3|1e0|mo
+Appartement touristique (nom non renseigné)|ap|||Piedra Plat 104T|||1p6|1ms|mo
+Appartement touristique (nom non renseigné)|ap||||||1y3|15p|mo
+Appartement touristique (nom non renseigné)|ap||||||1rh|1da|mo
+Appartement touristique (nom non renseigné)|ap||||||1mm|1cp|mo
+Appartement touristique (nom non renseigné)|ap|||Rooi Afo 25 F|||1ro|1gr|mo
+Appartement touristique (nom non renseigné)|ap||||||1tt|152|mo
+Arubabound Rentals by 4 Play|ap|||Brusca 2|||1ux|1ag|mo
+Blue Residence|ap||||||20d|14m|mo
+Bringamosa 2T|ap|||Bringamosa 2T|||1hf|1to|mo
+Cas di Paloma 17 D|ap|||Kas di Paloma 17D|||1hb|1hm|mo
+Casa Boas Vibrações|ap|||Wabistraat 17|||1sj|1bc|mo
+Chalet (nom non renseigné)|ch|||Cunucu Abao 108|||1wv|17t|mo
+Chalet (nom non renseigné)|ch||||||1kw|1j4|mo
+Chalet (nom non renseigné)|ch||||||1qg|1ic|mo
+Chalet (nom non renseigné)|ch||||||1mk|1hz|mo
+Chalet (nom non renseigné)|ch||||||1wh|15n|mo
+Chalet (nom non renseigné)|ch|||Wayaca 468|||1kj|1jy|mo
+Chalet (nom non renseigné)|ch||||||1t7|17x|mo
+Cozy Nuk Aruba|ap|||Pavilla Park 40|||1pl|1i8|mo
+Discover Aruba Tropical apartment|ch||||||1n1|1sz|mo
+E Cas di Zoë|ap||||00000||1o6|1ai|mo
+Harbour House Aruba|ap|||Weststraat 2|||1ox|188|mo
+Homerental|ap||||||1m4|1k9|mo
+Hopi Cadushi|ap|||Cashero 28B|||1qn|1ql|mo
+Hôtel (nom non renseigné)|h||||||1ko|1hz|mo
+Hôtel (nom non renseigné)|h||||||1mf|1b8|mo
+Long Life Studios|ap|||Bushiri 33|00000||1ua|16n|mo
+Maison d'hôtes (nom non renseigné)|mh|||Cochinilla 57|||1lq|1n3|mo
+Maison d'hôtes (nom non renseigné)|mh|||Caya Ernesto O. Petronia 39|||1s2|1ak|mo
+Maison d'hôtes (nom non renseigné)|mh|||Purun 69|||1te|1f8|mo
+Maison d'hôtes (nom non renseigné)|mh|||Balashi 21 21|||1h4|1rv|mo
+Maison d'hôtes (nom non renseigné)|mh|||Picaron 21D|||1jy|1um|mo
+Maison d'hôtes (nom non renseigné)|mh|||Angochi 2A|||1of|1sx|mo
+Maison d'hôtes (nom non renseigné)|mh|||Piedra Plat 121G|||1qm|1n5|mo
+Maison d'hôtes (nom non renseigné)|mh|||Pavia 24P|||1p4|1j2|mo
+Maison d'hôtes (nom non renseigné)|mh|||Monte Verde 35|||1mg|1ij|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1r1|1dj|mo
+Maison d'hôtes (nom non renseigné)|mh|||Walishali 49|||1vi|1aq|mo
+Maison d'hôtes (nom non renseigné)|mh|||Sabana Grandi 37j|||1in|1n0|mo
+Maison d'hôtes (nom non renseigné)|mh|||Boton 9r|||1il|1tk|mo
+Maison d'hôtes (nom non renseigné)|mh|||Macuarima 70m|00000||1jt|1q6|mo
+Maison d'hôtes (nom non renseigné)|mh|||Hooiberg 45b|00000||1ol|1iy|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1n1|1j3|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1my|1im|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1mp|1jn|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1mn|1iy|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rooi Afo 19E|||1ri|1gi|mo
+Maison d'hôtes (nom non renseigné)|mh|||Piedra Plat 1G|||1r2|1ki|mo
+Maison d'hôtes (nom non renseigné)|mh|||Seroe Blanco 68M|||1rh|1eo|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rooi Bosal 24G|||1hj|1pt|mo
+Maison d'hôtes (nom non renseigné)|mh|||Papillon 200|||1jy|1o3|mo
+Maison d'hôtes (nom non renseigné)|mh|||Wayaca 426|||1kq|1k4|mo
+Maison d'hôtes (nom non renseigné)|mh|||Sabana Blanco 147C|||1m2|1g6|mo
+Maison d'hôtes (nom non renseigné)|mh|||Sombre 31A|||1mw|1um|mo
+Maison d'hôtes (nom non renseigné)|mh|||Sero Preto 14R|||1q8|1j2|mo
+Maison d'hôtes (nom non renseigné)|mh|||na pia di sero 11|||1p6|1la|mo
+Maison d'hôtes (nom non renseigné)|mh|||Seroe Pita 1E|||1ql|1ob|mo
+Maison d'hôtes (nom non renseigné)|mh|||Danza 38|||1x6|15y|mo
+Maxito's apartments, studio-1bedroom-2bedroom|ap|||Palmitastraat #1|||1st|1b7|mo
+Maxitos Apartments|ap|||Palmitastraat #1|||1st|1b7|mo
+Meiveld 47H|ap|||Meiveld 47H|||1q0|1hm|mo
+Motel (nom non renseigné)|mo|||Edisonstraat 28B|||1qt|1bl|mo
+Motel (nom non renseigné)|mo||||||1i3|1gs|mo
+One happy home|ap|||Wabistraat 17|||1si|1bc|mo
+S17|ap|||Schotlandstraat 17|||1rw|16f|mo
+Santa lucia 4L|ap|||Santa Lucia 4L|||1qm|1tj|mo
+Sasaki Apartments|ap|||Bubali 143|||1y2|15n|mo
+Solito 116|ap|||Solito 116|||1s1|1bq|mo
+Tanki leendert|ap|||Tanki Leendert 31J|||1tz|1by|mo
+Trailer|ap|||San Fuego 22F|||1jw|1uz|mo
+Villa Heart of Aruba - Vacation Rental|ch|||Siribana 39|||1of|1pr|mo

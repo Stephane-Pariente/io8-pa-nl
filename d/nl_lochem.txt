@@ -1,0 +1,11 @@
+@nl_lochem|52.0|6.2|nl|Lochem
+De Scheperskamp Hotel Restaurant|h||50|Paasberg 3|7241JR||15r|1ms|o
+'t Hof van Gelre|h||||||17w|1pm|o
+B&B Aan de Vijver|mh|||Marinus Naefflaan 1|7241GC||17h|1r9|o
+Hart van Lochem|mh|||Bierstraat 8|7241AH||18t|1nv|o
+Paasberg Hotel Restaurant|h|||Paasberg 2|7241JR||15t|1nl|o
+De Witte Berken|ch||||||13w|1ct|mo
+Europarks De Achterhoek|ch||||||12v|1dy|mo
+Resort de Achterhoek|ch|||Ploegdijk 2|7241SC||13p|1ek|mo
+Stavasterbos|ch|||Vordenseweg 6|7241SB||14w|1fd|mo
+Vakantiepark De Lochemse Berg|ch|||Tusselerdijk 4|7241PZ||196|1tc|mo

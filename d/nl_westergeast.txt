@@ -1,0 +1,7 @@
+@nl_westergeast|53.1|5.9|nl|Westergeast
+B&B De Eenhoorn|mh||4||||1s8|1jc|o
+Herberg Foestrum|mh||4|Eelke Meinertswei 15|9295KC||1gz|1fo|o
+Bed & Breakfast 't Skoalhûs|mh||3|Eelke Meinertswei 6|9295KB||1hc|1fm|o
+Camping De Greidpôlle|ch|||Eelke Meinertswei 31|9295KC||1gc|1gd|mo
+Ljeppershiem|ch|||Weardebuorsterwei 1A|9295LC||1i3|1f7|mo
+Vakantiewoningen Hammerslag|ch|||Weardebuorsterwei 2|9295LC||1km|1gh|mo

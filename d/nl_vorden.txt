@@ -1,0 +1,28 @@
+@nl_vorden|51.9|6.1|nl|Vorden
+Erve Zonnehoeve|mh||2|Bleuminkmaatweg 1|7251MS||1bw|28d|o
+Achter 't Huus|mh||||||1jg|202|o
+B&B Burgerij Vorden|mh|||Zutphenseweg 11|7251DG||1ks|1mh|o
+B&B De Oale Schoppe|mh|||Mispelkampdijk 9|7251DA||1n0|1mb|o
+B&B Groot Roessink|mh|||Het Hoge 62|7251XZ||1ki|1kk|o
+B&B Het Achterhuus|mh|||Het Hoge 24|7251XW||1ki|1m1|o
+B&B Het Hagenhuus|mh|||Nijlandweg 4|7251KK||1pa|29b|o
+B&B Het Kleine Veld|mh|||Almenseweg 39|7251HN||1nb|1ml|o
+B&B Huis van de Professor|mh||||||1eg|1z6|o
+B&B Olthuys|mh|||Mosselseweg 5|7251KT||1n5|21n|o
+B&B Zelzaete|mh|||Zelledijk 7|7251NB||1dw|23v|o
+B&B de Haemelt|mh|||Galgengoorweg 4|7251JH||1p5|1s8|o
+Bed en Breakfast Boerengeluk|mh|||Het Hoge 52|7251XZ||1kj|1ks|o
+De Gastrolounge|h|||Stationsweg 24|7251EM||1lf|1oc|o
+Gastenverblijf Casa van Dijk|mh|||Wientjesvoortseweg 8A|7251JE||1py|1yl|o
+Gastenverblijf op boerderij 't Hissink|mh|||Kostedeweg 10|7251MZ||1gf|1w4|o
+Hotel Bakker|h|||Dorpsstraat 24|7251BB||1ki|1nr|o
+de Hooge Weide|ah|||Kostedeweg 7|7251MZ||1j4|1y3|o
+'t Grift|ap|||Wiersserbroekweg 4|7251LG||1l1|28s|mo
+'t Haller|ch|||Beunkstege 4A|7251NA||1dh|25i|mo
+De Holskamp|ch|||Holskampweg 2|7251PJ||1fs|1md|mo
+De Kettel|ch|||Riethuisweg 1A|7251RE||1gr|1ej|mo
+De Reehorst|ch|||Enzerinckweg 12|7251KA||1o4|1tx|mo
+Het Betere Boshuis Bed|ch||||||1jw|18o|mo
+Hoeve de Moate|ch|||Heegherhoek 3|7251RX||1ki|1h2|mo
+Vogelenzang|ch|||het Schapenmeer 13|7251JK||1no|1qd|mo
+de Zanding|ch|||het Schapenmeer 3|7251JK||1nh|1qs|mo

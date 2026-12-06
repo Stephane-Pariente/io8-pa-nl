@@ -1,0 +1,4 @@
+@nl_naaldwijk|51.8|4.0|nl|Naaldwijk
+Fletcher Hotel-Restaurant Carlton|h|||Tiendweg 20|2671SB||1h6|1pl|o
+Hotel Restaurant Inn Naeldwyk|h|||Wilhelminaplein 2|2671GR||1hk|1lp|o
+Chalet (nom non renseigné)|ch||||||1d5|1cw|mo

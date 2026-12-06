@@ -1,0 +1,11 @@
+@nl_goes|51.3|3.7|nl|Goes
+Hotel & Brasserie Katoen|h||23|Bleekveld 9|4461DD||1ku|1g8|o
+B & B Grote Kade|mh||7|Grote Kade 8|4461BE||1lb|1h1|o
+B & B Oostmolenhoeve|mh||||||1gf|1l4|o
+B&B De "Tol"|mh|||Kloetingseweg 59|4462AV||1i3|1l2|o
+Bed and Breakfast Goes|mh|||Kloetingseweg 40|4462BA||1ip|1jh|o
+Hotel Rijks|h|||Zusterstraat 11|4461JA||1kb|1gk|o
+Jersey|h|||Grote Markt 26|4461AJ||1kt|1h0|o
+Slot Oostende|h||||||1kj|1gl|o
+Stadshotel Goes|h|||Korte Vorststraat 3|4461AA||1kt|1h6|o
+Waterstate|h|||Westhavendijk 141|4463AD||1mt|1gy|o

@@ -1,0 +1,5 @@
+@nl_enter|52.1|6.4|nl|Enter
+Familie Baan|mh|||Bornerbroekseweg 14|7468RM||1i8|1jb|o
+n' Schutt 'n|mh||||||1ha|1oz|o
+'t Rheins|ch|||Reintszijweg 7|7468SL||1gm|1n0|mo
+Landgoed De Elsgraven|ch|||Eversdijk 6a|7468PV||1ms|19s|mo

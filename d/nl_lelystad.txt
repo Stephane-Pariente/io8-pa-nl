@@ -1,0 +1,19 @@
+@nl_lelystad|52.3|5.2|nl|Lelystad
+AC Hotel Lelystad A+|h|||Maerlant 10|8224AC||1oo|26l|o
+B&B de Valkenhorst|mh|||Apolloweg 228|8239DB||1f5|27h|o
+De Lange Jammer|h||||||1k6|1ob|o
+Doors Logies|mh||||||1v1|2d1|o
+Hajé|h|||RW A6 de Lepelaar 5|8218PX||111|1qa|o
+Hajé|h|||RW A6 de Aalscholver 3|8218PW||11l|1pz|o
+Hotel Lelystad|h|||Larserplein 1|8226PB||1eo|2c7|o
+Leonardo Hotel|h|||Agoraweg 11|8224BZ||1mg|24z|o
+Waterlodge de Aalscholver|h||||||11r|1q3|o
+Waterlodge de Lepelaar|h||||||114|1qm|o
+Atalanta|ch|||De Aanloop 3|8242NM||26g|1ac|mo
+Chalet (nom non renseigné)|ch||||||165|2sd|mo
+Lisdodde|ch|||De Aanloop 6|8242NM||26r|19y|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1kb|1tk|mo
+Moerasandijvie|ch|||De Aanloop 12|8242NM||26z|1a3|mo
+Riet|ch|||De Aanloop 7|8242NM||26s|19x|mo
+Watermunt|ch|||De Aanloop 13|8242NM||270|19y|mo
+Zandoogje|ch|||De Aanloop 2|8242NM||26h|1ai|mo

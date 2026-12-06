@@ -1,0 +1,5 @@
+@nl_obdam|52.5|4.7|nl|Obdam
+B & B "De Oude Stal"|mh|||Dorpsstraat 37|1713HB||1bg|1jv|o
+Comfort trekkershut|ch||1||||17y|1b3|mo
+Luxe trekkershut|ch||1||||181|1b4|mo
+Chaletpark Holiday|ch||||||17t|1be|mo

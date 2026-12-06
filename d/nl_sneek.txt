@@ -1,0 +1,12 @@
+@nl_sneek|52.9|5.5|nl|Sneek
+Amicitia|h|4||Graaf Adolfstraat 37|8606BT||yg|1cl|o
+Friese Hoeve|mh|||It Ges 6|8606JK||x9|1hh|o
+Het Toppunt|mh||||||yd|1gl|o
+King Size|mh|||Prins Hendrikkade 20|8601CB||116|18u|o
+Stadlogement By peek|h|||Singel 35|8601AG||10g|192|o
+Stadsherberg Sneek|h|||Lemmerweg 8|8607BZ||zs|182|o
+Vakantieboerderij Broeresloot|h|||It Ges 10|||wu|1hp|o
+Van der Valk Hotel Sneek|h|||Burgemeester Rasterhofflaan 1|8606KZ||wc|1ei|o
+de Wijnberg|h||||||10t|18c|o
+Boerderijhuisje 22|ch||||||16z|17l|mo
+Chalet (nom non renseigné)|ch||||||105|1rr|mo

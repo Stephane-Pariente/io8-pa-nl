@@ -1,0 +1,5 @@
+@nl_mill|51.5|5.6|nl|Mill
+Airplane suites|h||||||1g9|1d5|o
+Brasserie B&B de Valkhoeve|mh|||Valkweg 11|5451PX||1ic|16s|o
+De Nieuwenhof|mh|||Nieuwenhofweg 5|5451GG||1dr|1c3|o
+Fletcher Wellness-Hotel Brabant-Mill|h||||||1g3|1dd|o

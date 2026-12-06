@@ -1,0 +1,7 @@
+@nl_elsloo|50.8|5.6|nl|Elsloo
+B&B Bie Janssen|mh|||Raadhuisstraat 46|6181HB||14s|19p|o
+B&B de twee provincien|mh|||De Monden 3|8424SP||gf5|52w|o
+Bed & Breakfast De Eikenhorst|mh|||Eikenhorst 6|8424ST||gjb|4x6|o
+Groepshotel De Vrije Vogel|mh|||Kloosterweg 3|8424SH||gj6|547|o
+Outdoorresort De Friese Ardennen|mh|||Kloosterweg 4|8424SH||gj5|55u|o
+de Conincx|ch|||Dorpstraat 28|6181GX||14t|18p|mo

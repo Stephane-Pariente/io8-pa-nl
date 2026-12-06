@@ -1,0 +1,11 @@
+@nl_zuidoostbeemster|52.4|4.8|nl|Zuidoostbeemster
+Hotel Beemster|h||7||||za|y1|o
+B&B: Beemster Oase|mh|||Oostdijk 29|1461DS||yo|173|o
+Boss|h|||Purmerenderweg 167|1461DJ||||o
+City Trip Hostels|ah|||Gedempte Singelgracht 18|||uu|14d|o
+Hotel Fort Resort Beemster|h||||||zh|zl|o
+Hotel Purmerend|h|||Purmerenderweg 232|1461DN||vf|14o|o
+Chalet (nom non renseigné)|ch||||||tf|149|mo
+Groepsaccommodatie Beemsterkamer|ch|||Nekkerweg 79_|1461LG||w1|xt|mo
+Maison d'hôtes (nom non renseigné)|mh|||Purmerenderweg 142a|1461DL||wo|14e|mo
+Maison d'hôtes (nom non renseigné)|mh|||Purmerenderweg 88|1461DK||xv|14u|mo

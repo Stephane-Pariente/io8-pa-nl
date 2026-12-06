@@ -1,0 +1,75 @@
+@nl_noordwijk|52.1|4.3|nl|Noordwijk
+Hotel Prominent Inn|h||33|Koningin Wilhelmina Boulevard 4|||142|104|o
+Bed & Breakfast WIT 51|mh||1|van Panhuysstraat 51|2203JP||13u|13p|o
+'t Stranghusje|mh||||||14d|12u|o
+Aan Zee & Duin|mh||||||1c6|1dq|o
+Alexander Hotel|h|4||Oude Zeeweg 63|2202CJ||137|10e|o
+Appartement De Zeeheld|mh||||||13w|10z|o
+Bed and Breakfast Joy|mh||||||14v|12d|o
+Benedict Noordwijk|h||||||12o|11h|o
+De Baak Management Centrum|h|||Koningin Astrid Boulevard 23|2202BJ||12l|yy|o
+De Baak Seaside|h||||||12n|yz|o
+De Walvisch|mh||||||14d|121|o
+De Zonnepit|mh||||||124|13y|o
+De Zoutman|mh||||||14b|121|o
+Familie R. Bavius|mh||||||14c|12o|o
+Fletcher Badhotel Noordwijk|h|||Julianastraat 32|2202KD||146|11u|o
+Fletcher Hotel-Restaurant De Witte Raaf|h|||Duinweg 117|2204AT||1ax|1a3|o
+FlipFlop|mh||||||14u|133|o
+Georgettes-Guesthouse|mh||||||11i|yn|o
+Grand Hotel Huis ter Duin|h|5||Koningin Astrid Boulevard 5|2202BK||137|zk|o
+Heeren van Noortwyck|h||||||150|11p|o
+Het Eerste Huisje vacation home|mh||||||196|18o|o
+Het Zonnedak|mh||||||149|130|o
+Hogerhuys|h|4||Emmaweg 25|2202CP||130|119|o
+Hotel Astoria|h|3||Emmaweg 13|2202CP||134|115|o
+Hotel De Koningshof|h||||||15u|12w|o
+Hotel Golfzicht|h|||Golfweg 15|2202JG||14o|11g|o
+Hotel The Bloom|h|||Parallel Boulevard 206|2202HT||14k|10x|o
+Hotel Zonne|h||||||11y|ze|o
+Hotel de Admiraal|h||||||14u|125|o
+L' Hirondelle|mh||||||14h|12r|o
+Linquenda Bed and Breakfast|mh||||||14i|12r|o
+Maria's B&B|mh||||||108|11e|o
+Palace Hotel Noordwijk|h|5||Picképlein 8|2202CL||13d|10l|o
+Pension 't Hofje|mh||||||15l|12l|o
+Pension Code Rosé|mh|||Oude Zeeweg 44|2202CG||12d|11a|o
+Pension Maaike|mh||||||150|123|o
+Pension aan Strand|mh||||||15k|12k|o
+Pension de Driesprong|mh||||||149|12z|o
+Pied a Terre|mh||||||1b2|1at|o
+Pimpernel|mh||||||14m|121|o
+Pirombo Bed & Breakfast|mh||||||121|11n|o
+Place2BEach|mh||||||15e|11j|o
+Romantic Wellness BnB|mh||||||148|138|o
+Royal|h|||Voorstraat 76|2201HZ||10r|14m|o
+Sea You|h|||Duinweg 7|2202RA||13t|12v|o
+Stayokay Noordwijk|ah||||||1eu|1fi|o
+The Flying Pig Youth Hostel Noordwijk|ah|||Parallel Boulevard 208|2202HT||14l|10y|o
+Two Brothers Noordwijk Beach|h|||Koningin Wilhelmina Boulevard 8|2202GS||14a|109|o
+Vakantiewoning Noordwijk aan Zee|mh||||||153|11v|o
+Vesper Hotel|h|||Koningin Astrid Boulevard 46|2202BE||11r|y7|o
+Villa De Duinen|h||||||12r|113|o
+Wapen van Noordwijkerhout|h||||||198|1hl|o
+Zeebries|mh||||||14r|12z|o
+Zorghotel De Kim|h||||||11y|ym|o
+Zorn Hotel Duinlust|h||||||12d|115|o
+de Oude Remise|mh||||||13s|11q|o
+de Raetskamer|mh||||||19c|1i8|o
+Appartement De Vuurtoren|ch||||||158|11m|mo
+Appartement Jolie Noordwijk|ch||||||14p|11a|mo
+Appartement touristique (nom non renseigné)|ap|||Vuurtorenplein 138|2202PE||15g|11j|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1es|1fh|mo
+Bungalowpark AM Smit|ch||||||1bs|1bi|mo
+Bungalowpark De Wulp|ch||||||1c7|1cd|mo
+Bungalowpark Gouden Spar|ch|||Duinweg 102|2204AW||1a0|1a8|mo
+Bungalowpark Tulp & Zee|ch||||||1c1|1ci|mo
+De Kroft|ch||||||14h|115|mo
+EuroParcs Noordwijkse Duinen|ch|||Kapelleboslaan 41|2204AJ||1g4|1gl|mo
+Europarc Parc du Soleil|ch||||||1bc|1c2|mo
+Residence Le Mistral|ch||||||13s|102|mo
+Résidence Aan de Kust|ch||||||14o|144|mo
+Strandhuis Apartments|ch||||||11e|xx|mo
+Vakantiepark Duinrust|ch||||||1by|1bz|mo
+Vakantiepark de Duinpan|ch||||||1at|1br|mo
+Zomerbriesje|ch|||Oranje Nassaustraat 13A|2202TM||15h|134|mo

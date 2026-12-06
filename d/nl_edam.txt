@@ -1,0 +1,6 @@
+@nl_edam|52.4|4.9|nl|Edam
+Bed & Breakfast De Hooiberg|mh|||Zeedijk 1|1135RC||up|1ec|o
+Damhotel Edam|h|||Keizersgracht 1|1135AZ||v7|15c|o
+De Fortuna|h||||||uz|15a|o
+De Harmonie|h|||Voorhaven 94|1135BT||vi|16s|o
+Hof van Holland|h|||Lingerzijde 69|1135AN||ux|147|o

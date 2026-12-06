@@ -1,0 +1,5 @@
+@nl_heiliglandstichting|51.7|5.7|nl|Heilig Landstichting
+Pelgrimshuis Casa Nova|mh||40|Pastoor Rabouplein 5|6564BP||ww|1gs|o
+B&B Heijendaal|mh||||||y0|1d0|o
+B&B Nijmegen-Groesbeek|mh||||||ss|1ig|o
+Hotel restaurant Rozenhof|h|||Nijmeegsebaan 114|6564CK||wk|1el|o

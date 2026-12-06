@@ -1,0 +1,9 @@
+@nl_nunspeet|52.2|5.6|nl|Nunspeet
+De Hoeve van Nunspeet|h|||Elspeterweg 14|8071PA||1ak|1ep|o
+NH Hotel Sparrenhorst|h|||Eperweg 46|8072DB||1dd|1iw|o
+Villa Vennendal|h|||Vennenpad 5|8072PX||1bc|1fz|o
+Bospark de Vossenberg|ch||||||1c4|1jm|mo
+Bungalowpark Stolpenheim|ch||||||1b2|1eh|mo
+Caravanpark De Hofstee|ch||||||1g8|1bg|mo
+Chaletpark Bijsselse Enk|ch||||||1gw|1bj|mo
+Vakantiehuis Vliegend Hert|ch|||Groenelaantje 25-0068|8072DC||1ca|1jz|mo

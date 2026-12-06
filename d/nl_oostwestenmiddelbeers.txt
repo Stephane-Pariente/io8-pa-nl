@@ -1,0 +1,4 @@
+@nl_oostwestenmiddelbeers|51.3|5.1|nl|Oost West en Middelbeers
+'t Bakhuis|mh|||Schoolstraat 5a|5091RJ||1c7|1ar|o
+B&B Baestzicht|mh||||||1d6|15x|o
+Boutique Hotel De Beerze|h|||Doornboomstraat 22|5091CB||1ae|15u|o

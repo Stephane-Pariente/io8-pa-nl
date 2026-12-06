@@ -1,0 +1,35 @@
+@nl_eindhoven|51.3|5.2|nl|Eindhoven
+The Social Hub|h||400|Stationsweg 1|5611AA||13g|264|o
+NH Collection|h||132|Vestdijk 5|5611CA||131|25v|o
+3be|ah|||Stratumsedijk 31|5611NB||10x|275|o
+Amrâth Hotel Eindhoven|h|||Leenderweg 80|5615AB||yz|28d|o
+Auberge Nassau|h|||Wilhelminaplein 13|5611HE||128|23b|o
+Bed & Breakfast Landgoed de Grote Beek|h|||Grote Beekstraat 18|5626NE||1a5|1ve|o
+Benno|h|||Wilhelminaplein 9|5611HE||128|23g|o
+Boutique Hotel Glow|h|||Keizersgracht 13A|5611GC||126|250|o
+Budgethotel|h||||||12b|23m|o
+Holiday Inn|h|||Veldmaarschalk Montgomerylaan 1|5612BA||147|24k|o
+Holiday Inn Eindhoven Airport|h|||Flight Forum 650|5657DS||16y|1k1|o
+Hotel Campanile Eindhoven|h|||Noord Brabantlaan 309|5657GB||114|1p9|o
+Hotel Eindhoven|h|||Aalsterweg 322|5644RL||tm|25n|o
+Hotel Lichtstad|h|||Leenderweg 283|5643AJ||xf|2a6|o
+Hotel Mariënhage|h|||Kanaalstraat 4|5611CT||12b|270|o
+Hotel Parkzicht|h|||Alberdingk Thijmlaan 18|5615EB||zd|25u|o
+Hotel van Neer|h|||Kronehoefstraat 10|5622AC||16f|234|o
+Juliana|h|||Julianastraat 21|5616AH||11y|22n|o
+La Reine|h|||Wilhelminaplein 3|5611HE||12c|23m|o
+Leonardo Hotel Eindhoven City Center|h|4||Vestdijk 14|5611CC||12z|25s|o
+Little Grand Extended Stay Hotel|h|||Vestdijk 17|5611CA||12z|25z|o
+Lumière|h|||Hooghuisstraat 31|5611GS||129|253|o
+Novotel Hotel Eindhoven|h|4||Anthony Fokkerweg 101|5657EJ||17w|1ld|o
+Park Plaza Eindhoven|h|||Geldropseweg 17|5611SC||11h|278|o
+Pullman Eindhoven Cocagne|h|||Vestdijk 47|5611CA||12i|26e|o
+Queen Hotel|h|||Markt 7|5611EB||12r|25g|o
+Raku B&B|mh||||||zs|28f|o
+Sandton Eindhoven Centre|h|||Stratumsedijk 23D|5611NA||117|26y|o
+Slapen op Gennep|mh|||Genneperweg 144|5644RT||w0|236|o
+Smitsstraat B&B|h|||Smitsstraat 13|5611HM||11y|23q|o
+Stayokay Eindhoven|ah|||Klokgebouw 10|5617AA||158|1zu|o
+The Match|h|||Kleine Berg 43|5611JS||11y|24l|o
+Tulip Inn Eindhoven Airport|h|||Luchthavenweg 227|5657EA||17x|1hc|o
+WestCord Hotel Eindhoven|h|||Lichttoren 22|5611BJ||134|244|o

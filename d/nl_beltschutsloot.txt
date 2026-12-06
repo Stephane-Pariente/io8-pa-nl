@@ -1,0 +1,4 @@
+@nl_beltschutsloot|52.5|5.9|nl|Belt-Schutsloot
+Kraggehof|mh|||Noorderweg 31|8066PR||1bm|1ah|o
+Camping De Waterlelie|ch|||Belterweg 104|8066PZ||1an|171|mo
+Heetveld|ch||||||1a2|w0|mo

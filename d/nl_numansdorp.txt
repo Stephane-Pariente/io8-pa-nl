@@ -1,0 +1,14 @@
+@nl_numansdorp|51.6|4.2|nl|Numansdorp
+B&B Logeren op de Noorddijk|mh||2||||1c1|1bp|o
+'t Wissel|h||||||14b|1ux|o
+B&B Beelz|mh||||||108|1tl|o
+De Passant|mh|||Molendijk 20|3281LT||126|1jz|o
+De Schuringse Heerlijckheid|mh||||||zr|26g|o
+De Schuur Inn|mh||||||zx|26w|o
+Herberg Tiengemeten|h||||||115|17n|o
+Het Atelier Schuring|mh|||Schuringsedijk 41A|3281KN||104|25r|o
+Knechtshuis|mh|||Schuringsedijk 55|3281KN||105|280|o
+Opus one|h||||||zf|1u4|o
+The White House|mh||||||19j|1u3|o
+Schuringse Klasse|ap|||Schuringsedijk 49|3281KN||105|27u|mo
+Vredig Toeven|ap||||||18d|1v8|mo

@@ -1,0 +1,3 @@
+@nl_zurich|53.0|5.2|nl|Zurich
+Hotel De Steenen Man|h|||Caspar de Roblesdijk 26|8751TJ||v2|1hh|o
+Maison d'hôtes (nom non renseigné)|mh|||Caspar de Roblesdijk 50|8751TK||uq|1h4|mo

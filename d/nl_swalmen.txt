@@ -1,0 +1,5 @@
+@nl_swalmen|51.1|5.9|nl|Swalmen
+Hotel Asselt|h|||Oude Baan 6|6071NP||yv|z5|o
+Bed & Breakfast Pura Vida|ap|||Boven Boukoul 35|6071AB||v7|147|mo
+Herberg de Bos|ch||||||113|1b1|mo
+de Egelantier|ap||||||un|10t|mo

@@ -1,0 +1,12 @@
+@nl_wijkaanzee|52.3|4.4|nl|Wijk aan Zee
+De Banjaert|ah|||Burgemeester Rothestraat 53a|1949CC||1i0|1kc|o
+Fletcher Hotel-Restaurant Zeeduin|h|||Relweg 59|1949EC||1iw|1gm|o
+Het Hoge Duin|h|||Rijckert Aertszweg 50|1949BD||1hl|1ga|o
+Hotel Mare Sanat|h|||Rijckert Aertszweg 8|1949BD||1ho|1gn|o
+Hotel Sonnevanck|h|||Rijckert Aertszweg 2|1949BD||1hg|1gm|o
+Hotel Villa de Klughte|h|||van Ogtropweg 2|1949BA||1gz|1h1|o
+Azul Strandhuisjes|ch||||||1ja|1g4|mo
+Kampeerterrein Aardenburg|ch||||||1ig|1iu|mo
+Kampeervereniging Vondeloord|ch||||||1i8|1jk|mo
+Rijk aan Zee|ch|||Strand Zuiderbad 100|1949BZ||1hg|1f9|mo
+Vakantiepark Strandhuisjes Wijk aan Zee|ch||||||1iu|1fv|mo

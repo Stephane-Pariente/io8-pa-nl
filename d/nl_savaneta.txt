@@ -1,0 +1,46 @@
+@nl_savaneta|12.3|-70.1|nl|Savaneta
+Aruba Ocean Villa's|h||||||145|17q|o
+Hotel Roy's|h||||||15m|18i|o
+Pc 67h|mh|||Pos Chikito 67H|||197|12k|o
+Pos chiquito 97z|mh|||Pos Chikito 97Z|||193|13b|o
+Sabana basora|mh|||Sabana Basora 35U|||1d0|128|o
+Sbn23|mh|||Sabana Basora Noord 23|||1cg|127|o
+Sea Breeze Apartments|h|||Malohistraat 5|||1ak|zj|o
+battata beach bar|mh|||Cura Cabai|00000||133|1bb|o
+brazil 139|mh|||Brazil 139|00000||14l|1dk|o
+savaneta 182j|mh|||Savaneta 182j|||15r|14x|o
+68z|ap|||Rooi Koochi 68Z|||176|1bo|mo
+69|ap|||Savaneta|||170|14s|mo
+Appartement touristique (nom non renseigné)|ap|||Pos Chikito 261K|||1ag|133|mo
+Appartement touristique (nom non renseigné)|ap|||Brazil|||14n|1ci|mo
+Appartement touristique (nom non renseigné)|ap|||Rooi Koochi 62J|||16r|1bh|mo
+Appartement touristique (nom non renseigné)|ap|||Rooi lamunchi 1 apt|||18m|13o|mo
+Appartement touristique (nom non renseigné)|ap|||Savaneta 61V|||17e|156|mo
+Appartement touristique (nom non renseigné)|ap|||Cura Cabai 9M|||143|1aj|mo
+Appartement touristique (nom non renseigné)|ap|||Sabana Basora Noord 19|||1cf|12g|mo
+Appartement touristique (nom non renseigné)|ap|||Cura Cabai 10S|||13v|1a7|mo
+Appartement touristique (nom non renseigné)|ap|||Pastoor Hendrikstraat 130|||11y|1jq|mo
+Appartement touristique (nom non renseigné)|ap|||Bottom Hillweg 17D|||15v|1ja|mo
+Appartement touristique (nom non renseigné)|ap|||Arnhemstraat 13|||13y|1e9|mo
+Appartement touristique (nom non renseigné)|ap|||Caya Butishi 25|||15n|1c3|mo
+Appartement touristique (nom non renseigné)|ap|||Sabana Basora 28E|||1cn|11h|mo
+Appartement touristique (nom non renseigné)|ap|||Weg Fontein 49F|||12t|1j2|mo
+Appartement touristique (nom non renseigné)|ap||||||1an|125|mo
+Appartement touristique (nom non renseigné)|ap||||||17j|169|mo
+Appartement touristique (nom non renseigné)|ap||||||xb|1ne|mo
+Appartement touristique (nom non renseigné)|ap|||J.E. Irausquin Blvd. 242 Oasis Luxury Condominium|||15b|1du|mo
+Appartement touristique (nom non renseigné)|ap|||Savaneta 21H|||18c|145|mo
+Appartement touristique (nom non renseigné)|ap|||Sabana Basora 30C|||1b2|12u|mo
+Appartement touristique (nom non renseigné)|ap|||Savaneta 387D|||15w|19m|mo
+Appartement touristique (nom non renseigné)|ap|||54u|||16k|1ah|mo
+Appartement touristique (nom non renseigné)|ap|||54u|||16o|1aw|mo
+Appartement touristique (nom non renseigné)|ap|||88|||163|1ew|mo
+Hôtel (nom non renseigné)|h|||75|||xl|1ne|mo
+Maison d'hôtes (nom non renseigné)|mh||||||19d|112|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rotterdamstraat 5c|||14y|1eg|mo
+Maison d'hôtes (nom non renseigné)|mh|||Caya Mangasina 41H|||165|1by|mo
+Maison d'hôtes (nom non renseigné)|mh|||Sabana Basora 36k|||1cz|12l|mo
+Maison d'hôtes (nom non renseigné)|mh|||Savaneta 396D|||14e|18s|mo
+Maison d'hôtes (nom non renseigné)|mh|||Sabana Basora 46w|||1d4|11r|mo
+Mirhar Studio|ap|||General Major De Bruynewijk 236|||167|17j|mo
+Modern Nature Getaway Airbnb|ap|||Seroe Colorado 327|||xa|1pm|mo

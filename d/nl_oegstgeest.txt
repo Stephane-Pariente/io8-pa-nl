@@ -1,0 +1,4 @@
+@nl_oegstgeest|52.0|4.3|nl|Oegstgeest
+Hilton Garden Inn|h|4|173|Willem Einthovenstraat 3|2342BH||1b6|16i|o
+Bastion Hotel Leiden Oegstgeest|h|3|60|Rijnzichtweg 97|2342AX||1dn|176|o
+Breeze Inn B&B|mh||2|Rijnzichtweg 161|2342AZ||1dj|16j|o

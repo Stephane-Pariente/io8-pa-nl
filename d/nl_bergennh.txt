@@ -1,0 +1,15 @@
+@nl_bergennh|52.5|4.5|nl|Bergen (NH)
+Bed & Breakfast Bergen 1928|mh|||Ruïnelaan 11|1861LK||1ao|1jn|o
+Blooming|h|||Duinweg 5|1861GL||1ei|1ij|o
+Duinpost|h||||||1b0|1i9|o
+Hotel 1900|h|||Russenweg 3|1861JN||1bu|1jl|o
+Hotel Bergen|h|||Bergerweg 25|1862JT||19u|1n9|o
+Hotel Breeburg|h|||Breelaan 22|1861GE||1bq|1jn|o
+Hotel-Restaurant Het Witte Huis|h|||Ruïnelaan 15|1861LK||1ai|1jo|o
+Marijke|h|||Dorpsstraat 23|1861KT||1aq|1ko|o
+Villa Hedera|mh|||Noordlaan 32|1861GN||1dg|1ie|o
+blooming Villa|ch||6||||1ep|1jd|mo
+'t Boshuis Hopman|ch||||||1fo|1dh|mo
+Blauwe Reiger|ch||||||1fh|1a1|mo
+Sylvestris|ch||||||1fc|1d3|mo
+natural green loft|ap||||||19i|1n0|mo

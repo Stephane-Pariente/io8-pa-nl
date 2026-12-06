@@ -1,0 +1,3 @@
+@nl_bovenkarspel|52.5|5.1|nl|Bovenkarspel
+Hotel-Restaurant Het Roode Hert|h||11|Hoofdstraat 237|1611AG||1jb|16b|o
+Hotel-Cafe-Restaurant De Halve Maan|h|||Hoofdstraat 254|1611AN||1j7|166|o

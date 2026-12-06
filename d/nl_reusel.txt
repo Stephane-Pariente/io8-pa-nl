@@ -1,0 +1,4 @@
+@nl_reusel|51.2|5.0|nl|Reusel
+'t Centrum|h|3|9|Wilhelminalaan 55|5541CT||191|19y|o
+Hotel-Restaurant De Kempen|h|||Turnhoutseweg 48|5541NZ||15y|10v|o
+Kampeerboerderij van Gompel|mh||||||14a|1az|o

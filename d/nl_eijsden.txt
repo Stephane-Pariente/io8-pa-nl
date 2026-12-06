@@ -1,0 +1,10 @@
+@nl_eijsden|50.6|5.6|nl|Eijsden
+Van Oys Maastricht Retreat|h|5|81||||1ih|th|o
+Hestia|h||3|Diepstraat 7|6245BJ||1co|ss|o
+Andèn5|mh|||Stationsplein 6|6245AE||1bx|uh|o
+Doen & Laten|mh||||||1cd|t8|o
+Hotel le Bonheur|h|||Wilhelminastraat 73|6245AV||1c3|uc|o
+Huize Mesch|mh||||||19v|11e|o
+Meschermolen|mh|||Meschermolen 1|6245KD||19y|z0|o
+VerdeSud|mh|||Raadhuisstraat 1|6245ER||1di|sm|o
+Vakantiewoningen Meschermolen|ap|||Meschermolen 1|6245KD||19y|z2|mo

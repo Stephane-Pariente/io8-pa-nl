@@ -1,0 +1,38 @@
+@nl_hoorn|52.5|4.9|nl|Hoorn
+B&B Op Zwaag|mh|||Dorpsstraat 135|||1ac|1b2|o
+De Keizerskroon|h||||||13m|16z|o
+De Magneet|h|||Kleine Oost 5|1621GR||132|1ae|o
+Gewoon Lekker Anders|h|||Breed 31|1621KA||13l|16y|o
+H2o|ah||||||6xe|3hz|o
+Heavens Hotel|h|||Grote Kerk 36|1621ET||130|18h|o
+Herberg De Posthoorn|h|||Breed 23|1621KA||13k|16q|o
+Hotel Hoorn|h|3||Lepelaar 1|1628CZ||16j|1cj|o
+Hotel Restaurant AEST|h|||Dorpsstraat 35|8896JA||6x6|3f1|o
+Petit Nord|h|||Kleine Noord 53|1621JE||13y|16c|o
+Van der Valk Hotel Hoorn|h|||Westfriese Parkweg 1|1625MA||15z|12q|o
+Ysbrantsz Boutiquehotel|h|||Achterom 16|1621KV||12q|17z|o
+Hemels Slapen|ap||3|Gedempte Turfhaven 25|1621HD||13m|18a|mo
+'t Eerste Plak|ap|||Dorpsstraat 63-2|8896JC||6xf|3fy|mo
+Aike van Rel|ap|||Kunneweg 3|8896KD||6xf|3g9|mo
+Boerderij 1901|ch|||Dorpsstraat 92|8896JH||6xf|3gf|mo
+Boszicht|ch||||||6wq|3cz|mo
+Chalet (nom non renseigné)|ch||||||6xf|3f8|mo
+De Borrebjaer|ap|||Boddelenweg 3-1|8896KG||6xk|3hy|mo
+De Klimroos|ch|||Dorpsstraat 94-2|8896JH||6xh|3gi|mo
+De Perentuin|ap|||Dorpsstraat 87A|8896JD||6xm|3gn|mo
+Doeke Neeke|ap|||Dorpsstraat 100-1|8896JH||6xl|3h4|mo
+Duinroosje|ch||||||6y9|3gh|mo
+Elsloër Hof|ch|||Duinweg Hoorn 38-1|8896KB||6xq|3fg|mo
+Fluitekruid|ch|||Dorpsstraat 101-1|8896JD||6xx|3hk|mo
+Frits|ch|||Dorpsstraat 100-3|8896JH||6xj|3h4|mo
+Hjeljoun|ch|||Duinweg Hoorn 7|8896KK||6y6|3g5|mo
+Huisje Elsloo|ch|||Duinweg Hoorn 38-2|8896KB||6xq|3fe|mo
+Hôtel (nom non renseigné)|h|3||Lepelaar 1|1628CZ||16k|1ci|mo
+Jansje|ch|||Dorpsstraat 95-1|8896JD||6xr|3h5|mo
+Maamke|ch|||Dorpsstraat 53B|8896JC||6xk|3fh|mo
+Mariatoren|ch|||Achter de Vest 1|1621GJ||13u|18m|mo
+Om aest|ap|||Oude Duinweg 3|8896JN||6x0|3df|mo
+Shangri-La|ch|||Duinweg Hoorn 38A|8896KB||6xr|3fj|mo
+Turulinna|ch|||Kunneweg 6-1|8896KD||6x9|3gb|mo
+Wadrust|ap|||Dorpsstraat 63-1|8896JC||6xf|3fx|mo
+Wiltzangh|ch|||Lerger Bosweg 9|8896JM||6x5|3ce|mo

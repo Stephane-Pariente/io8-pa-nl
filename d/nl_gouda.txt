@@ -1,0 +1,12 @@
+@nl_gouda|51.8|4.5|nl|Gouda
+B&B Fam. Mieremet|mh|||Lage Gouwe 240|2801LN||1mv|1kr|o
+Bed and Breakfast Aan de Gouwe|mh|||Lage Gouwe 114|2801LK||1mb|1ln|o
+Campanile Hotel Gouda|h|||Kampenringweg 39-41|2803PE||1r8|1dr|o
+City Hotel Gouda|h|||Hoge Gouwe 201|2801LE||1mq|1kq|o
+Hofje van St. Jan|h|||Achter de Kerk 10a|2801JX||1mh|1mk|o
+Relais & Châteaux Weeshuis Gouda|h|||Spieringstraat 1|2801ZH||1mh|1n7|o
+'t Vissertje|ch||||||1ih|1eu|mo
+Bungalowpark Klein Moordrecht|ch||||||1ic|1en|mo
+De Poldertuin|ch||||||1i8|1e9|mo
+Recreatiepark IJsseldreef|ch||||||1i0|1dn|mo
+Rekreatiepark De Kooi|ch||||||1cl|1zh|mo

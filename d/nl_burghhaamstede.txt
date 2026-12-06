@@ -1,0 +1,35 @@
+@nl_burghhaamstede|51.5|3.6|nl|Burgh-Haamstede
+'t Laege Uus|mh|||Hogeweg 7|4328PA||1gw|10n|o
+B&B Bos en Zee|mh|||Deltaweg 14|4328GG||1le|121|o
+B&B Bouwmanshoeve|mh|||Bouwmansweg 10|4328SN||1l8|1an|o
+B&B Jonker|mh|||Weststraat 11|4328AA||1io|13b|o
+B&B Onder de Molen|mh|||Burghseweg 55|4328LA||1hv|125|o
+B&B Plompetorenzicht|mh|||Serooskerkseweg 12|4328SM||1jd|1cx|o
+B&B de Lavendel|mh|||Julianastraat 21|4328AR||1i5|134|o
+De Zilvermeeuw|h|||Lageweg 21|4328RR||1cf|ur|o
+Duinhotel|h|||Torenweg 1|4328JC||1n7|v1|o
+Grand Hotel ter Duin|h|||Hogeweg 55|4328PB||1f1|y7|o
+Het Oude Postkantoor|mh|||Weststraat 38|4328AB||1ij|12u|o
+Hotel Sence|h||||||1ju|13m|o
+Hotel Ter Duin|h||||||1ez|y9|o
+Hotel-Restaurant Bom|h|||Noordstraat 2|4328AL||1j2|13q|o
+Resort Haamstede|ah||||||1fn|zw|o
+Strandhotel Haamstede|h|||Torenweg 10|4328JC||1nx|uh|o
+Ter Zand|h||||||1eo|xh|o
+Villapark Livingstone|ah||||||1fo|100|o
+Zeeland aan Zee|mh|||Burghseweg 44|4328LB||1if|12i|o
+Chalet (nom non renseigné)|ch||5||||1c3|tr|mo
+'t Torentje Recreatiepark|ch||||||1lt|zh|mo
+De Omloop|ch||||||1ki|14o|mo
+Hoeve Zonzijde|ch||||||1l7|10j|mo
+Hoeve de Bosrand|ch||||||1l7|zp|mo
+Hoeve de Haayman|ch||||||1ky|10b|mo
+Huis De Bron|ch||||||1l1|10l|mo
+Landal Duinpark 't Hof van Haamstede|ch||||||1fp|y8|mo
+Landal Résidence 't Hof van Haamstede|ap||||||1ex|xu|mo
+Schouwenduin|ch||||||1nm|zh|mo
+Vakantiepark Nieuw Leven|ch||||||1m0|yk|mo
+Villapark Duinrijk|ch|||Maireweg 6|4328GR||1oe|z8|mo
+Welgelegen|ch||||||1dd|x0|mo
+de Fazant|ch||||||1la|104|mo
+de Meypacht|ch||||||1ck|vg|mo

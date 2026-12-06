@@ -1,0 +1,7 @@
+@nl_gorinchem|51.7|4.8|nl|Gorinchem
+Campanile|h|||Franklinweg 1|4207HX||137|1ks|o
+Hotel Gorinchem|h|||Van Hogendorpweg 8|4204XW||13f|15u|o
+Hotel, Bar & Keuken Karel|h|||Buiten de Waterpoort 2|4201CS||z5|1c5|o
+Le Bon 'Apart|h|||Eind 18|4201CR||zj|1cr|o
+TR3S Boutique Hotel|h|||Eind 16|4201CR||zj|1cp|o
+Van der Valk Hotel Gorinchem|h|||Franklinweg 7|4207HX||13e|1lp|o

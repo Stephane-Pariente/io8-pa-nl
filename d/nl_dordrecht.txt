@@ -1,0 +1,22 @@
+@nl_dordrecht|51.6|4.5|nl|Dordrecht
+Bastion Hotel Dordrecht Papendrecht|h|3|102|Laan der Verenigde Naties 363|3318LA||1ic|1dd|o
+Van der Valk Hotel Dordrecht|h|4|102|Laan van Europa 1600|3317DB||1ce|16c|o
+Heer & Meester|mh||3||||1ng|18e|o
+EcoLodge|h||1||||1lb|23x|o
+B&B De Zuileshoeve|mh||||||1ky|249|o
+B&B Knolhaven|mh|||Knolhaven 37|3311BJ||1nx|19m|o
+Blom aan de Gracht|mh|||Grotekerksbuurt 46|3311CB||1nf|196|o
+De Berkenhof B&B|mh|||Wieldrechtse Zeedijk 13|3328LC||1ab|17i|o
+De Eikenhof|mh|||Dubbeldamseweg Zuid 362|3312KT||1jm|1fo|o
+De Watertoren|h||||||1i4|1o0|o
+Gartine at Home|mh|||Suikerstraat 3|3311VV||1nb|187|o
+Herberg De Kop van 't Land|h|||Zeedijk 32|3329LC||1g7|1za|o
+Hotel Dordrecht|h|||Achterhakkers 72|3311JA||1ms|17d|o
+Natuurvriendenhuis De Kleine Rug|mh|||Loswalweg 1|3313LG||1m0|1p8|o
+Postillion|h|||Rijksstraatweg 30|3316EH||1cl|14w|o
+Stadshotel Steegoversloot|h|||Steegoversloot 56|3311PP||1nu|1by|o
+Stadsklooster Dordt|ah|||Vriesestraat 117|3311NP||1mz|1b6|o
+Stayokay Dordrecht|ah|||Baanhoekweg 25|3313LA||1mf|1xu|o
+Villa Augustus|h||||||1nv|1fd|o
+Chalet (nom non renseigné)|ch||||||1mg|1xg|mo
+In den Visser|ap|||Korte Breestraat 22|3311ND||1nb|1ae|mo

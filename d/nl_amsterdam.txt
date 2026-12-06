@@ -1,0 +1,594 @@
+@nl_amsterdam|52.1|4.6|nl|Amsterdam
+nhow Amsterdam RAI hotel|h||650|Europaboulevard 2b|1078RV||1u9|28u|o
+DoubleTree by Hilton Amsterdam Centraal Station|h||557|Oosterdoksstraat 4|1011DK||24w|2cq|o
+Leonardo Royal Hotel Amsterdam|h||490|Paul van Vlissingenstraat 24|1096BK||1sl|2gc|o
+Hilton Amsterdam|h|5|271|Apollolaan 138|1077BG||1xu|23k|o
+Corendon Amsterdam New-West|h|4|263|Aletta Jacobslaan 7|1066BP||1wi|1s4|o
+Dutch Design Hotel Artemis|h|4|256|John M. Keynesplein 2|1066EP||1v7|1qg|o
+Hampton by Hilton Amsterdam / Arena Boulevard|h|3|254|Hoekenrode 1|1102BR||1n6|2ol|o
+Radisson BLU Hotel|h|4|252|Rusland 17|1012CK||232|2ae|o
+Van der Valk Hotel Amsterdam Zuidas|h||234|Tommaso Albinonistraat 200|1083HM||1tr|27z|o
+Volkshotel|h||216|Wibautstraat 150|1091GR||1yi|2em|o
+NH City Centre Amsterdam|h|3|209||||22y|287|o
+Crowne Plaza Amsterdam-South|h|4|207|George Gershwinlaan 101|1082MT||1tj|24a|o
+Van der Valk Hotel Amsterdam-Amstel|h||206|Joan Muyskenweg 20|1096CJ||1ss|2fh|o
+The Flying Pig Hotel Uptown|ah||180|Vossiusstraat 46|1071AJ||20a|25c|o
+Mercure Hotel Amsterdam Sloterdijk Station|h||172|Naritaweg 1|1043BP||27u|1tg|o
+Pestana Amsterdam Riverside|h|5|154|Amsteldijk 67|1074HZ||1ye|2dc|o
+Fletcher Hotel|h||120|Schepenbergweg 50|1105AT||1hg|2no|o
+Moxy Amsterdam Houthavens|h|4|120|Danzigerkade 175|1013AP||2bq|24e|o
+Swissôtel|h|4|111|Damrak 96|1012LP||240|29h|o
+art'otel|h||107|Prins Hendrikkade 33|1012TM||254|2ak|o
+Waldorf Astoria Amsterdam|h|5|93|Herengracht 548|1017CG||21j|2ah|o
+Bastion Hotel Amsterdam Zuidwest|h|3|90|Hendrikje Stoffelsstraat 60|1058GC||1zk|1vp|o
+Catalonia Vondel Amsterdam|h|4|83|Vondelstraat 26|1054GD||20y|259|o
+Avenue Hotel|h|3|82|Nieuwezijds Voorburgwal 33|1012RD||24u|29u|o
+XO Hotel Inner|h|2|81|Wanningstraat 1|1071LA||1ze|253|o
+Bastion Hotel Amsterdam Noord|h|3|68|Rode Kruisstraat 28|1025KN||2a8|2jd|o
+Residence Inn by Marriott Amsterdam Houthavens|h|4|60|Danzigerkade 177|1013AP||2bp|24b|o
+Nadia Hotel|h||52|Raadhuisstraat 51|1016DD||241|27b|o
+Hotel Library|h|3|48|Prins Hendrikkade 144|1011AT||23x|2d4|o
+Hotel Satori Amsterdam, Tapestry Collection by Hilton|h||48|Vondelstraat 74-78|1054GN||20r|24i|o
+Hotel Mozart|h|2|47|Prinsengracht 518|1017KJ||217|27j|o
+Ibis Styles Amsterdam Amstel|h||47|Hemonylaan 12A|1074BG||1zl|2bg|o
+Ibis Styles Amsterdam City|h||44|Stadhouderskade 135|1074AZ||1zo|2bj|o
+De Pijp Boutique Hotel|h||42|Sarphatipark 106|1073EC||1yg|2ap|o
+Sphinx Hotel|h||39|Weteringschans 82|1017XR||201|29o|o
+Amsterdam Wiechmann Hotel|h|2|37|Prinsengracht 328-332|1016HX||22q|26e|o
+Hotel Pontsteiger|h|4|25|Pontsteiger 343|1014ZP||29g|27b|o
+The Hendrick's|h|4|25|Prins Hendrikkade 139|1011AS||23z|2d0|o
+Kooyk Hotel|h|1|22|Leidsekade 82-H|1017PM||21i|25p|o
+Hotel Titus|h||19|Leidsekade 74|1017PM||21m|25t|o
+De Mallemoolen|h|1|13|Warmoesstraat 7|1012HT||24p|2b6|o
+Hotel Verdi|h|2|11|Wanningstraat 9|1071LA||1zc|254|o
+Deutsche Seemannsheim Amsterdam Guesthouse Keizersgracht|mh||6|Keizersgracht 733|1017DZ||21f|2b6|o
+Apartment Vermeer|mh||3||||212|27e|o
+B&B Cows' Paradise|mh||3||||2dd|320|o
+B&B Felix|mh||2|Gerard Doustraat 146|1073VX||1z5|29o|o
+Herengracht 21|mh||2|Herengracht 21|||25g|295|o
+Rembrand & Vermeer|mh||1|Gerard Doustraat 6-3|1072VP||1yw|27t|o
+Sweets Hotel|h||1||||27l|2f7|o
+A-Train Hotel|h|||Prins Hendrikkade 23|||25c|2ac|o
+Aalders|h|||Jan Luijkenstraat 13|||204|262|o
+Acostar Hotel|h|||Kerkstraat 49|1017GB||21p|27e|o
+Agora Hotel|h|||Singel 462|1017AW||22b|289|o
+Aivengo Youth Hostel|ah|||Spuistraat 6-H|1012TS||251|29n|o
+Alfred|h|||Cornelis Schuytstraat 58-60|1071JL||1yf|23l|o
+Amadi Panorama Hotel|h|||IJburglaan 539|1087BE||201|2zz|o
+Amadi Park Hotel|h|||Eerste Constantijn Huygensstraat 26G|1054BR||21l|23x|o
+Ambassade Hotel|h|4||Herengracht 341|1016AZ||22u|27s|o
+Amigo Hotel|ah||||||1za|2j1|o
+Amrath Hotel|h|5||Prins Hendrikkade 108-114|1011AK||249|2cf|o
+Amstel Canal Guest House|h|||Staalkade 2|||22e|2ao|o
+Amstel Hotel|h|||Prof. Tulpplein 1|1018GX||209|2cs|o
+AmsterHome|h|||Pieter Cornelisz. Hooftstraat 63-2|1071BN||20b|265|o
+Amsterdam Bed and Boat|h|||Westerdok 61|1013AZ||27g|28y|o
+Amsterdam Hostel Leidseplein|ah||||||21b|26v|o
+Amsterdam House Hotel|h|3||'s-Gravelandse Veer 4|1011KM||22e|2ad|o
+Amsterdam ID Aparthotel|h||||||27v|1t3|o
+Amsterdam Inn|h|||Leidsegracht 111|1017ND||21o|25z|o
+Amsterdam Teleport Hotel|h|||Heathrowstraat 3-5|1043CE||27b|1sv|o
+Anantara Grand Hotel Krasnapolsky|h|5||Dam 9|1012JS||23r|29s|o
+Anco|h|||Oudezijds Voorburgwal 55|1012EJ||247|2b4|o
+Andaz Amsterdam Prinsengracht, by Hyatt|h|5||Prinsengracht 587|1016HT||22f|26l|o
+Annemarie|ah|||Jan Willem Brouwersstraat 14|1071LJ||1z9|25b|o
+Annette's Bed & Breakfast|h|||Brederodestraat 76-H|1054VE||20m|21g|o
+Aparthotel North|ap|||Klaprozenweg 43C-1|1032KK||2b0|2cy|o
+Apollo Hotel Amsterdam|h|||Apollolaan 2|1077BA||1x5|277|o
+Apple Inn|h|||Koninginneweg 93|1075CJ||1yh|21s|o
+Arrive|h|||Haarlemmerstraat 65-67|||25s|29a|o
+Asterisk|h|2|||||1zv|29q|o
+Aston City Hotel|h|||Stadhouderskade 68|1072AD||1zp|28i|o
+Atlanta|h|||Rembrandtplein 8-10|||21w|2a3|o
+Avani Museum Quarter|h|4||Hobbemakade 50|1071XL||1z2|27g|o
+B&B Amsterdam De Springer|h|||Jan Springerhof 14|1067LH||25d|1ib|o
+B&B Barangay|mh|||Droogbak 15|1013GG||25u|29h|o
+B&B Canaliscious|mh|||Jacob van Lennepkade 287-3|1054ZV||20o|1zx|o
+B&B De Gekroonde Zwaan|mh||||||28z|2l1|o
+B&B Modern Times|mh|||Klaroenstraat 76|1104HW||1nw|2yk|o
+B&B de Dageraad|mh||||||24g|2ov|o
+B&b 1680|mh|||Oudezijds Achterburgwal 144|1012DV||23j|2ai|o
+BUNK Hotel Amsterdam|h|||Hagedoornplein 2|1031BV||281|2fb|o
+Backstage Hotel|h|||Leidsegracht 114|1016CT||21r|25v|o
+Bed & Breakfast of Art|h|||Korte Prinsengracht 12|1013GS||26c|28d|o
+Bed and Breakfast Biest - Stro|mh|||'t Nopeind 10A|1027AE||2e5|2t1|o
+Belfort|h|||Surinameplein 53|1058GN||1zl|1xn|o
+Best Western|h|||Voorburgstraat 250|1059VD||1x6|1ve|o
+Bicycle Hotel|h|||Van Ostadestraat 123|1072SV||1y5|29k|o
+Bilderberg Garden Hotel|h|||Dijsselhofplantsoen 7|1077BJ||1xs|244|o
+Blossoms City Hotel|h|||Stadhouderskade 76|1072AE||1zo|28q|o
+Blueprint B&B|h|||Noorderstraat 65|1017TS||20l|29q|o
+Boat & Co|h|||Revaleiland 500|1014ZG||29t|26d|o
+Bob W.|h||||||1yt|2j8|o
+Botel|h|3||NDSM-pier 3|1033RG||2bj|28f|o
+Boutique Amsterdam|mh|||Tilanusstraat 282|1091MX||1zx|2f6|o
+Boutique Hotel View|h|||Leidsekade 77|1017PM||21k|25r|o
+Boutique Studio Magielsen|mh|||Utrechtsedwarsstraat 64A|1017WH||20l|2ay|o
+Bright room|mh|||Pieter Borstraat 35|1065AG||205|1qg|o
+Budget Hotel Tourist Inn|ah|||Spuistraat 52|1012TV||24q|296|o
+Cabins Hotel|h|||Grasweg 54|1031HX||29b|2b5|o
+Calisto|h||||||26g|27v|o
+Campanile|h||||||1mo|2za|o
+Canal Hotel|h|||Weteringschans 253|1017XJ||203|2a8|o
+Canal House|h||||||24r|27j|o
+Chassé Hotel|h|||Chasséstraat 64|1057JJ||230|20o|o
+Chassé Hotel Residency|h|||James Wattstraat|||1xx|2i5|o
+Citadines Canal Amsterdam|h|3||Noorderstraat 46|1017TV||20j|29k|o
+Citiez Hotel Amsterdam|h|||Osdorpplein 372A|1068EV||201|1kq|o
+CitizenM Amstel Amsterdam|h|||Sarphatistraat 47|1018EW||20i|2d4|o
+City Garden|h|||Pieter Cornelisz. Hooftstraat 162|1071CH||200|24s|o
+City Hotel|h|||Utrechtsestraat 2|1017VN||21t|2am|o
+City Hotel Amsterdam|h|||Prins Hendrikkade 130|1011AP||243|2ct|o
+CityCenter Bed and Breakfast|mh|||Sint Jacobsstraat 21|1012NC||24t|29v|o
+CityHub Amsterdam|h|||Bellamystraat 3|1053BE||228|227|o
+Cityden BoLo District|h|||Bos en Lommerplantsoen 45A|1055AA||24r|1vw|o
+Clayton Hotel Amsterdam American|h|||Leidsekade 97|1017PN||21a|264|o
+Clink|ah|||Westeinde 18|1017ZP||1zv|2ay|o
+ClinkNoord|ah|||Badhuiskade 3|1031KV||26y|2cd|o
+Commune Suites|h|||Noorderstraat 74|1017TW||20i|29y|o
+Conscious Hotel Museum Square|h||||||1yt|251|o
+Conscious Hotel The Tire Station|h||||||1zg|1yy|o
+Conscious Hotel Vondelpark|h||||||1zm|1za|o
+Conscious Hotel Westerpark|h|||Haarlemmerweg 10|1014BE||27o|24h|o
+Conservatorium|h|5||Paulus Potterstraat 50|||1zv|25g|o
+Cordial|h||||||237|297|o
+Courtyard Amsterdam Arena Atlas|h|||Hoogoorddreef 1|1101BA||1ma|2o8|o
+Dam Square Inn|h|||Gravenstraat 12-16|1012NM||247|298|o
+David's Boat|h||||||23b|2jf|o
+De Bedstee|ah|||Jan Willem Brouwersstraat 25|1071LH||1z2|256|o
+De Cornelia|mh|||Nieuwendammerkade 14|1022AB||28e|2m7|o
+De Durgerdam Boutique Hotel|h|||Durgerdammerdijk 73|1026CB||253|2zy|o
+De Looier|h|3||Derde Looiersdwarsstraat 75|1016VD||22j|25p|o
+De Oranje Tulp|h|||Damrak 32|1012LK||24p|2ad|o
+De Roode Leeuw|h|4||Damrak 93-94|1012LP||241|29j|o
+De luxe huisboot Amsterdam|h|||Akersluis 5|1066ER||1vl|1hn|o
+Delta Hotel|h|||Damrak 42|1012LK||24l|2a9|o
+Di-Ann City Centre Hotel|h|2||Raadhuisstraat 27|1016DC||23x|27l|o
+Die Port van Cleve|h|||Nieuwezijds Voorburgwal 176|1012SJ||245|28q|o
+Dikker & Thijs Fenice Hotel|h|||Prinsengracht 444|1017KE||21m|26w|o
+DoubleTree by Hilton|h|||NDSM-plein 28|1033WB||2bj|29l|o
+Durty Nellys Inn|ah|||Warmoesstraat 115-117|1012JA||245|2ae|o
+Dutchies Hostel|ah||||||26o|1we|o
+Dwars|h|||Utrechtsedwarsstraat 79|1017WD||20o|2b8|o
+Ecomama|ah|||Valkenburgerstraat 124|1011NA||22x|2d7|o
+Eden Hotel Amsterdam|h|||Amstel 144|1017AE||225|2ay|o
+Eden Residences|h||||||224|2b3|o
+Element Amsterdam|h|||Arent Janszoon Ernststraat 577|1082LD||1se|253|o
+Estheréa|h|||Singel 303|1012WJ||236|286|o
+Euphemia Budget Hotel|h|||Fokke Simonszstraat 1|1017TD||20e|292|o
+Faralda NDSM Crane Hotel Amsterdam|h|||NDSM-plein 78|||2b6|29w|o
+Fashion Hotel|h|||Hendrikje Stoffelsstraat 1|1058GC||1zl|1vy|o
+Fine Seasons|h|||Prins Hendrikkade 120|1011AM||246|2cn|o
+Flores & Puck|mh|||Rietwijkerstraat 51|||1xa|1ww|o
+Four Elements|h|||Bert Haanstrakade 1074|1087HJ||1yp|34k|o
+France Hotel|h|||Oudezijds Kolk 11|1012AL||24o|2bo|o
+Frederik Park House|h||||||20h|2av|o
+Frisco Inn|h|||Beursstraat 5|1012JT||24f|2ak|o
+G Experience Hotel|h||||||26j|1zm|o
+Generator|ah|||Mauritskade 57|1092AD||20i|2gm|o
+Golden Bear|h|||Kerkstraat 37|1017GB||21s|278|o
+Golden Mansion Apartments|h|||Huidekoperstraat 21-23|1017ZL||1zy|2ar|o
+Grand Hotel Downtown|h|||Eerste Constantijn Huygensstraat 10A|1054BR||21o|23w|o
+Greenhouse Effect Hotel|h|||Warmoesstraat 55|1012HW||24h|2au|o
+Groenendael|ah|||Nieuwendijk 15-1|1012LZ||25e|29z|o
+Gypsy Waggon|mh|||Nieuwe Gouw 51|1028AX||2a1|310|o
+Hampshire Hotel Beethoven|h|3||Beethovenstraat 43|1077HN||1wy|252|o
+Hampton by Hilton|h|||Panamalaan 188-196|1019AZ||23d|2kz|o
+Hans Brinker|ah|||Kerkstraat 138|1017GR||218|282|o
+Heart of Amsterdam|h|||Oudezijds Achterburgwal 120|1012DT||23n|2an|o
+Hermitage Hotel|h|||Nieuwe Keizersgracht 16|1018DR||21h|2cb|o
+Het Kabinet|mh|||Tweede Jan Steenstraat 48-H|1074CP||1z6|2bk|o
+Het Mandelahuisje|h|||Sixhavenweg 27|1021HG||267|2d0|o
+Hoksbergen|h|||Singel 301|1012WH||237|286|o
+Holiday Inn|h|||De Boelelaan 2|1083HJ||1tc|285|o
+Holiday Inn Express|h|2||Valkenburgerstraat 14|1011LZ||233|2do|o
+Holiday Inn Express|h|||Motorkade 1|1021JR||26y|2gs|o
+Holiday Inn Express - Amsterdam Sloterdijk|h|||Zaventemweg 3|1043EH||282|1u0|o
+Holiday Inn Express Amsterdam Arena Towers|h|||Hoogoorddreef 66|1101BE||1m7|2n0|o
+Holiday Inn Express Amsterdam South|h||||||1qs|227|o
+Home - Mansard|mh||||||23h|288|o
+Hostel Centre|mh|||Leidsekruisstraat 13|1017RE||219|27a|o
+Hostel Easy-Stay|ah|||Warmoesstraat 75|1012HX||24d|2ao|o
+Hostelle|ah|||Bijlmerplein 395|1102DK||1nt|2q8|o
+Hotel & Bar 55|h|||Warmoesstraat 55|1012HW||24h|2au|o
+Hotel 717|h|5||Prinsengracht 717|1017JW||21k|279|o
+Hotel 83|h||||||23r|2ay|o
+Hotel ABBA|h|1||Overtoom 118-120|1054HM||210|24a|o
+Hotel Adolesce|h|||Nieuwe Keizersgracht 26|1018DS||21i|2cf|o
+Hotel Alexander|h||||||20v|24y|o
+Hotel Allure|h|||Sarphatistraat 117|1018GB||20r|2e9|o
+Hotel Amstelzicht|h|||Amstel 104|1017AD||226|2ah|o
+Hotel Arena|h|4||'s-Gravesandestraat 55|1092AA||20k|2fv|o
+Hotel Armada|h|2||Keizersgracht 713-715|1017DX||21d|2ax|o
+Hotel Artemis Amsterdam|h|||John M. Keynesplein 2|1066EP||1v6|1qi|o
+Hotel Atlantis|h|||Ceintuurbaan 215;217|1074CV;1074||1yy|2bz|o
+Hotel Atlas Vondelpark|h|3||Van Eeghenstraat 64|1071GK||1zm|242|o
+Hotel Banks Mansion|h|4||Herengracht 519-525|1017BV||21q|29g|o
+Hotel Bar Internationaal|h|||Warmoesstraat 1-3|1012PV||24q|2b8|o
+Hotel Barbacan|h|||Plantage Muidergracht 89|1018TN||21p|2eo|o
+Hotel Ben|h|1||Beursstraat 21|1012JT||24d|2ag|o
+Hotel CC|h|3||Warmoesstraat 42|1012JE||24k|2aw|o
+Hotel Canalview|h|||Singel 5|1012VC||25a|29n|o
+Hotel Casa Amsterdam|h|||Eerste Ringdijkstraat 4|1097BC||1xg|2gi|o
+Hotel Central Park|h|||Waldeck Pyrmontlaan 9|1075BT||1yj|1zj|o
+Hotel Clemens|h|||Raadhuisstraat 39|1016DC||23z|27f|o
+Hotel Continental|h|||Damrak 40|1012LK||24m|2a9|o
+Hotel Cornelisz|h||||||20i|26m|o
+Hotel Cosmos|ah|||Frans van Mierisstraat 69A|1071RL||1yn|26b|o
+Hotel Damsquare|h|||Damstraat 22|1012JM||23l|29w|o
+Hotel De Hallen|h|||Bellamyplein 47|1053AT||22b|22j|o
+Hotel De Koopermoolen|h|||Warmoesstraat 5-9|1012HT||24p|2b7|o
+Hotel Doria|h|||Damstraat 3|1012JL||23o|29t|o
+Hotel Espresso City Centre|h||||||211|24t|o
+Hotel Fita|h||||||1zz|25q|o
+Hotel Flipper|h|||Borssenburgstraat 5|1078VA||1x5|2dr|o
+Hotel Fogo|h|||Fogostraat 10|1060LJ||1yy|1bu|o
+Hotel Frank|h|||Herengracht 563|1017CD||21n|2aa|o
+Hotel Galerij|h|||Raadhuisstraat 43|||240|27d|o
+Hotel Hegra|h|||Herengracht 269|1016BJ||23e|27t|o
+Hotel Heye 130|h|||Jan Pieter Heijestraat 130|||20v|21d|o
+Hotel Hortus|h|||Plantage Parklaan 8|1018SR||224|2dv|o
+Hotel IX|h|||Hartenstraat 8|1016CB||23o|27j|o
+Hotel Iris|h|2||Sarphatikade 17|1017WV||1zy|2c3|o
+Hotel Isis|h|||Spreeuwenpark 17|1021GS||26y|2f2|o
+Hotel Jakarta|h|||Javakade 766|1019SH||25n|2hm|o
+Hotel Jan Luyken Amsterdam|h|4||Jan Luijkenstraat 58|1071CS||205|25z|o
+Hotel Jansen|h|||Bijdorpplantsoen 10|1096DC||1ts|2io|o
+Hotel Jansen|h|||Valschermkade 19|1059CD||1v9|1wb|o
+Hotel Jimmy|h|||Martelaarsgracht 15|1012TN||255|2aa|o
+Hotel Jupiter|h|||Tweede Helmersstraat 14|1054CJ||21l|256|o
+Hotel Larende|h|||De Clercqstraat 115-H|1053AJ||22y|21w|o
+Hotel Levell|h|||Hullenbergweg 353|1101CP||1ks|2pi|o
+Hotel Manofa|h|1||Damrak 47-48|1012LL||24j|2a6|o
+Hotel Mevlana|ah|||Nieuwezijds Voorburgwal 160|1012SJ||249|28v|o
+Hotel Mosaic|h|||Eerste Constantijn Huygensstraat 10G|1054BR||21m|23z|o
+Hotel Museumzicht|h|1||Jan Luijkenstraat 22|1071CN||20c|26m|o
+Hotel My Home|h||||||25x|28z|o
+Hotel NH Amsterdam Leidseplein|h|||Stadhouderskade 7|1054ES||213|25n|o
+Hotel Nes|h|3||Kloveniersburgwal 137|1011KE||22f|2ab|o
+Hotel Neutraal|h||||||24x|2ap|o
+Hotel Nicolaas Witsen|h|3||Nicolaas Witsenstraat 4|1017ZH||1zx|2a9|o
+Hotel Not Hotel|h|||Piri Reisplein 34|1057KH||21z|206|o
+Hotel Okura Amsterdam|h|||Ferdinand Bolstraat 333|1072LH||1x2|29g|o
+Hotel Pagi|h|||Rokin 104|1012KZ||22t|292|o
+Hotel Park Plantage|h|3||Plantage Middenlaan 26|1018DE||220|2eh|o
+Hotel Parkzicht|h||||||20k|24y|o
+Hotel Plant|h|||Prins Hendrikkade 15|1012TL||25g|2a6|o
+Hotel Plantage|h||||||223|2em|o
+Hotel Prinsen|h||||||20w|252|o
+Hotel Prinsenhof|h|||Prinsengracht 810-H|1017JL||20s|2b7|o
+Hotel Rokin|h|||Rokin 73|1012KL||237|29f|o
+Hotel Royal Taste|h|||Oudezijds Achterburgwal 47|1012DB||23z|2b5|o
+Hotel Résidence Le Coin|h|||Nieuwe Doelenstraat 5|1012CP||22f|29s|o
+Hotel Siperman|h||||||20k|24w|o
+Hotel Tamara|h|||Nieuwezijds Voorburgwal 144|1012SJ||24d|28y|o
+Hotel The Craftsmen|h|||Singel 83|1012VE||24r|291|o
+Hotel The Crown|h|||Oudezijds Voorburgwal 21|1012EH||24d|2bb|o
+Hotel The Exchange|h||||||24i|2a4|o
+Hotel The Globe|ah|||Oudezijds Voorburgwal|1012EH||24g|2be|o
+Hotel The Noblemen|h|||Leidsegracht 14|1016CK||22a|27e|o
+Hotel Tourist INN|h|||Singel 69|1012VE||24t|294|o
+Hotel Twenty Seven|h|5||Dam 27|1012JS||23p|29h|o
+Hotel Utopia|ah|||Nieuwezijds Voorburgwal 132|1012SH||24f|290|o
+Hotel V|h|||Linnaeusstraat 2C|1092CK||20r|2ho|o
+Hotel V Fizeaustraat|h|||Fizeaustraat 2|1097SC||1w5|2if|o
+Hotel V Frederiksplein|h|||Weteringschans 136|1017XV||200|2as|o
+Hotel V Nesplein|h|||Nes 49|1012KD||239|29k|o
+Hotel Van De Vijsel|h|||Overtoom 13|1054HA||216|259|o
+Hotel Van Gogh|h|||Van de Veldestraat 5|1071CW||1zz|25t|o
+Hotel Victorie|h||||||1wl|2c0|o
+Hotel Vijaya|h||||||24e|2b5|o
+Hotel Vossius Vondelpark|h|||Vossiusstraat 8|1071AB||20k|268|o
+Hotel Washington|h|||Frans van Mierisstraat 10|1071RS||1yt|26r|o
+Hotel Wijnnobel|h||||||20j|268|o
+Hotel Wilhelmina|h|||Koninginneweg 169|1075CN||1y7|20q|o
+Hotel d'Amsterdam|h|||Tweede Helmersstraat 4|1054CH||21n|25a|o
+Hotel de Jonker|ap|||Plantage Middenlaan 40|1018DG||21w|2es|o
+Hotel de Munck|h|2||Achtergracht 1-3|1017WL||20m|2bk|o
+Hotel de Westertoren|h|2||Raadhuisstraat 35-2|1016DC||23y|27h|o
+Hotel de l'Europe|h|5||Nieuwe Doelenstraat 2-14|1012CP||22c|29t|o
+Hotel de la Poste|h|||Reguliersgracht 5|1017LJ||21h|2aa|o
+Hotel des Arts|h|||Rokin 156|1012LE||22f|29a|o
+Hotel-Cafe de Zwaan|h|||Dorpsweg Ransdorp 70|1028BR||29k|31j|o
+Hotel2Stay|h|||Tempelhofstraat 2|1043EC||27p|1uj|o
+Houseboat Ark van Amstel|mh|||Weesperzijde 1026|1091EE||1z3|2d9|o
+Houseboat Lady Jane|mh|||Jacob van Lennepkade 509|1054ZH||21y|24n|o
+Houseboat Orpheus|mh|||Nieuwe Prinsengracht 4Z|1018XH||212|2cg|o
+Houseboat Sophia|mh|||Prinsengracht 1077P|1017JG||20v|2ba|o
+Houseboat-Amsterdam|h|||Prins Hendrikkade 544|1011TE||23y|2de|o
+Huygens Place|h|4||Eerste Constantijn Huygensstraat 103-107|1054BV||20x|24l|o
+Hyatt Regency Amsterdam|h|4||Spinozastraat 61|1018HJ||20q|2el|o
+INK Hotel Amsterdam|h|4||Nieuwezijds Voorburgwal 67|1012RE||24j|29d|o
+INNSiDE by Meliá|h|||Eduard van Beinumstraat 40|1077CZ||1un|23a|o
+ITC Hotel|h|||Prinsengracht 1051|1017JE||20u|2ax|o
+Ibis|h|3||Valkenburgerstraat 68|1011LZ||233|2dg|o
+Ibis Amsterdam City West|h|||Transformatorweg 36|1014AK||299|1x3|o
+Ibis Styles - Amsterdam Central Station|h|||Martelaarsgracht 10|1012TP||259|2ae|o
+In 't Hooi|mh|||Bloemendalergouw 11|1028BH||2a9|31z|o
+Inntel Hotels Amsterdam Centre|h|||Nieuwezijds Kolk 19|1012PV||24q|29t|o
+Inntel Hotels Amsterdam Landmark|h|||VOC-kade 600|1018LG||23y|2j8|o
+International Budget Hostel|ah|||Leidsegracht 76|1016CR||21x|26c|o
+Jaz in the City|h|||De passage 90|1101AX||1nk|2m3|o
+Joy Hotel|h|||Hullenbergweg 385|1101CS||1l0|2pb|o
+Kap|h|2|||||1zy|29m|o
+Kimpton De Witt Hotel|h|||Nieuwezijds Voorburgwal 5|1012RC||250|2a3|o
+King's Court|h|||Delflandlaan 4|1062EB||1zd|1ur|o
+Klavergeluk|mh|||Buiksloterdijk 218|1025WD||2an|2hp|o
+Krisotel Amsterdam|h|||Marnixstraat 372|1016XX||21u|25q|o
+Kuwadro|mh|||Haarlemmerdijk 154-1|1013JJ||26u|27a|o
+LLoyd Hotel|h|||Oostelijke Handelskade 34|1019BN||246|2l0|o
+La Belle Vue|h|||Raadhuisstraat 37|1016DC||23z|27g|o
+La Bohème|h|||Marnixstraat 415|1017PK||21h|263|o
+Lancaster Hotel Amsterdam|h|||Plantage Middenlaan 48|1018DH||21v|2ex|o
+Leonardo Boutique Museumhotel|h|||Pieter Cornelisz. Hooftstraat 2|1071BX||20l|26w|o
+Leonardo Hotel|h|||Tesselschadestraat 23|1054ET||20t|25b|o
+Leonardo Hotel Amsterdam|h|||Nassaukade 387|1054AE||21e|25c|o
+Leonardo Hotel Amsterdam Rembrandtpark|h|||Staalmeesterslaan 410|1057PH||22h|1vu|o
+LevelUp Amsterdam|mh|||Muiderlaan 327|1087VA||1xx|36h|o
+Linden|h|3||Lindengracht 251|1015KH||25m|25x|o
+Luxer|h|||Warmoesstraat 11|1012HT||24o|2b5|o
+Luxury Suites Amsterdam|h|5||Oudeschans 75|1011KW||233|2c7|o
+M&M Bed&Bubbles|mh|||Zwanebloemlaan 25|1087CD||1z5|30t|o
+MAI Amsterdam|h|||Geldersekade 30|||24j|2br|o
+MAX Hotel|h|||Hemonystraat 7|1074BK||1zo|2by|o
+Maison Elle|h|||Anna van den Vondelstraat 6|1054GZ||20g|22v|o
+Mansion|h|3||Prins Hendrikkade 123|1011AM||245|2cp|o
+Marbless Inn|mh|||Maria Austriastraat 849|1087GZ||1z2|32e|o
+Marijke's guestroom|h|||Eerste Atjehstraat 37-H|1094KB||20z|2km|o
+Marriott Hotel|h|||Stadhouderskade 12|1054ES||20x|25u|o
+Mauro Mansion|h|||Geldersekade 16|1012BH||24n|2bt|o
+Max Brown Hotel|h|||Herengracht 13-19|||25h|296|o
+Max Brown Hotel Museum Square|h|||Jan Luijkenstraat 49-46|||209|26d|o
+Meininger Hotel Amsterdam Amstel|h|||Julianaplein 6|1097DN||1wa|2gq|o
+Meininger Hotel Amsterdam City West|h|3||Orlyplein 1-67|1043DR||28r|1tz|o
+Melrose|h|||Elandsgracht 92|1016TZ||22w|25t|o
+Mercure Amsterdam City|h|||Joan Muyskenweg 10|1096CJ||1tc|2f4|o
+Mercure Amsterdam North Station|h|||Termini 11|1022LB||2c1|2k0|o
+Mercure Hotel|h|||Oude Haagseweg 20|1066BW||1ty|1oc|o
+Mokumsuites|ah|||Herengracht 532|||21i|2a3|o
+Monet Garden Hotel|h|||Valkenburgerstraat 76|1011LZ||22z|2dd|o
+Motel One|h|||Europaboulevard 23|1079PC||1ua|29d|o
+Motel One|h|4||Valkenburgerstraat 90|1011LZ||22y|2da|o
+Mr Jordaan|h|||Bloemgracht 102|||24c|25t|o
+Multatuli|h|||Prins Hendrikkade 12|1012TL||25h|2a3|o
+Museum Square View B&B|mh|||Gabriël Metsustraat 12-2|1071EA||1z3|267|o
+Mövenpick Hotel|h|||Piet Heinkade 11|1019BR||257|2f8|o
+NH Amsterdam Noord|h|||Distelkade 21|1031XP||296|2ee|o
+NH Amsterdam Zuid|h||||||1qy|25t|o
+NH Caransa|h|||Rembrandtplein 19|1017CT||220|2ai|o
+NH Collection Amsterdam Barbizon Palace|h|5||Prins Hendrikkade 59-72|1012AD||24s|2bg|o
+NH Collection Amsterdam Flower Market|h|||Vijzelstraat 4|1017HK||220|29d|o
+NH Schiller|h|||Rembrandtplein 26|1017CV||21t|2af|o
+Najade Eco Houseboat|mh|||Van Diemenkade 44|1013CR||28p|287|o
+New Kit|h||||||25i|1u9|o
+New West Inn|h|||Reimerswaalstraat 5|||20x|1i4|o
+Notting Hill|h|||Westeinde 26|1017ZP||1zs|2b0|o
+Nova Hotel|h|||Nieuwezijds Voorburgwal 276|1012RS||23c|28l|o
+Novotel|h|4||Europaboulevard 10|1083AD||1sx|287|o
+OZO Hotels Arena Amsterdam|h|||Karspeldreef 2|1101CJ||1kw|2ol|o
+Old Nickel|h|||Nieuwebrugsteeg 11|1012AG||24r|2b8|o
+Old Quarter|h|||Warmoesstraat 22|1012JD||24n|2b1|o
+Olympic Hotel|h|4||IJsbaanpad 12|1076CV||1v1|1yb|o
+Omega Hotel|h|||Jacob Obrechtstraat 33|1071KG||1z2|24l|o
+Orfeo Hostel|ah||||||21a|278|o
+Oscar Hotel|h|||Amstel 60|1017AC||225|2a9|o
+Owl Hotel|h|||Roemer Visscherstraat 1|1054EV||20p|25d|o
+PH Hotel Oosteinde|h|||Oosteinde 15|1017WT||200|2bt|o
+Park Centraal|h|||Stadhouderskade 25|1071ZD||20n|26o|o
+Park Inn|h|||La Guardiaweg 59|1043DE||28m|1vc|o
+Park Plaza Victoria Amsterdam|h||||||252|2ak|o
+Park Plaza Victoria Hotel|h|||Damrak 1-5|1012LG||251|2ap|o
+Parkview Hotel|h|||Korte van Eeghenstraat 8|1071ER||1zs|24i|o
+Pillows Hotel|h|||Mauritskade 61|1092AD||20u|2gt|o
+Pina Apartments|h|||Keizersgracht 233|||23m|279|o
+Poppies|h|||Papaverweg 18|||29x|2ed|o
+Postillion|h|||Paul van Vlissingenstraat 9|1096BK||1sx|2hf|o
+Premier Suites Plus|h|||Parnassusweg 376|1081LC||1ty|22i|o
+Princess Hostel|h|||Overtoom 80-I|1054HL||212|24j|o
+Prins Hendrik|h|||Prins Hendrikkade 52-58|1012AC||24t|2b8|o
+Prinsengracht Hotel|h|||Prinsengracht 1015|1017KN||20t|29t|o
+Pulitzer|h|||Prinsengracht 323|1016GZ||23s|26q|o
+Q-factory hotel|h|||Atlantisplein 1|1093NE||1zk|2jr|o
+Qbic WTC Amsterdam|h|||Mathijs Vermeulenpad 1|1077XT||1un|24g|o
+Quentin Hotel|h|3||Leidsekade 89|1017PN||21f|25r|o
+Quentin Museum Square Hotel|h|||Roemer Visscherstraat 30|||20n|24z|o
+Quentin Zoo Hotel|h|||Plantage Middenlaan 33|1018DB||223|2ei|o
+Rembrandtplein Hotel|h|||Groenburgwal 27|1011HR||22q|2ay|o
+Renaissance Amsterdam Hotel|h|||Hekelveld 17|1012SN||254|29v|o
+Rho Hotel|h||||||23m|29o|o
+Room Mate Aitana Hotel|h|4||IJdok 6|1013MM||273|29q|o
+Rosewood Amsterdam|h|5||Prinsengracht 436|1017KE||21q|26q|o
+Ruby Emma Hotel & Bar|h|||Amstelvlietstraat 4|1096GG||1u7|2h6|o
+Sander Hotel|h|||Van Breestraat 69|1071ZG||1z9|24h|o
+Savoy Hotel|h|||Ferdinand Bolstraat 194|1072LW||1xd|28w|o
+Schröder|h||||||26f|281|o
+Season Star|h|||Martelaarsgracht 18A|1012TR||258|2aa|o
+Sebastian's|h|||Keizersgracht 15|1015CC||25j|28j|o
+Seven Bridges|h|||Reguliersgracht 31|1017LK||21a|2aa|o
+Sharm Hotel|h|2||Raadhuisstraat 33-2|1016DC||23y|27i|o
+SiR ADAM|h|||Overhoeksplein 7|1031KS||26t|2bx|o
+Singel Hotel|h|||Singel 17|1012VC||255|29h|o
+Sint Nicolaas|h||||||253|2a0|o
+Sir Albert|h|5||Albert Cuypstraat 2|1072CT||1yp|27u|o
+Skaap|mh|||Bloemendalergouw 13|1028BH||2ac|322|o
+Skinny Bridge|mh|||Amstel 73-H|1018EK||21b|2c7|o
+Soho House|h|||Spuistraat 210|1012VT||23l|28c|o
+Sonder Park House|h||||||209|256|o
+St. Christopher's at The Winston|ah|||Warmoesstraat 129|1012JA||244|2ac|o
+Stayokay Amsterdam Oost|ah|||Timorplein 21|1094CC||21q|2l7|o
+Stayokay Amsterdam Stadsdoelen|ah|||Kloveniersburgwal 97|1011KB||22q|2al|o
+Stayokay Amsterdam Vondelpark|ah|||Zandpad 5|1054GA||20j|258|o
+Stoom|h|||NDSM-pier 6|1033RE||2bd|285|o
+Suite Vondelpark|mh|||Overtoom 421|1054JR||1zz|20j|o
+Sweet Dreamz|h|||Meidoornweg 2|1031GG||27k|2dv|o
+Sweets|h|||Bert Haanstrakade 1051|1087HM||1yr|34s|o
+Sweets Hotel Kattenslootbrug|h|||Nassaukade 50|1052CN||26a|25l|o
+Sweets Hotel Nieuwe Amstelbrug|h||||||1z2|2cv|o
+T kan Verkeren|mh|||Grasweg 8A|1031HW||289|2c2|o
+The Albus|h|||Vijzelstraat 49|1017HE||21u|29h|o
+The Bank Hotel|h|||Haarlemmerstraat 120|1013EX||262|28o|o
+The Bee Hostel|ah|||Plantage Kerklaan 19|1018SZ||21y|2eh|o
+The Bird Hotel|h||||||225|2a0|o
+The Black Beauty|h|||Reguliersgracht 103|1017LP||20e|2ad|o
+The Blue Sheep B&B|mh|||Korsjespoortsteeg 3|1015AP||24z|28y|o
+The Bridge Hotel|h||||||20y|2ce|o
+The Bulldog|ah|||Oudezijds Voorburgwal 220|1012GJ||23p|2aa|o
+The Canalview Retreat|mh|||Prinsengracht 824-3|1017JM||20s|2bb|o
+The College Hotel|h|||Roelof Hartstraat 1|1071VE||1y8|26t|o
+The Delphi - Amsterdam Townhouse - hotel|h|||Apollolaan 101-105|1077AN||1xk|24x|o
+The Dylan|h|5||Keizersgracht 384|1016GB||22t|26w|o
+The Elephant Hostel|ah|||Plantage Middenlaan 17|1018DA||227|2e8|o
+The Fabulous Suite|mh|||Daniël Stalpertstraat 57-1|1072XB||1z7|28i|o
+The Flying Pig Downtown|ah|||Nieuwendijk 100|1012MR||24v|2ab|o
+The Fritz Hotel|h|||Weteringschans 67|1017RX||20o|27h|o
+The Grand|h|5||Oudezijds Voorburgwal 197|1012EX||23b|2a2|o
+The Highlander|h|||Nieuwezijds Voorburgwal 100|1012SG||24l|297|o
+The Hoxton|h|||Herengracht 255|1016BJ||23i|27u|o
+The Mallard|mh||||||1v0|1hc|o
+The Manor Amsterdam|h|4||Linnaeusstraat 89|1093EK||1zz|2in|o
+The Market Retreat|mh|||Albert Cuypstraat 276-2|1073BR||1zd|2b4|o
+The Muse Hotel Amsterdam|h|||Bronckhorststraat 14|1071WR||1yc|263|o
+The Neighbour's Magnolia|h|||Willemsparkweg 205|1071HB||1yz|22r|o
+The Social Hub|h|||Van de Sande Bakhuijzenstraat 4|1061AG||23l|1tn|o
+The Social Hub|h|||Wibautstraat 129|1091GL||1yp|2ey|o
+The Superstay Boutique guestroom|mh|||Daniël Stalpertstraat 57-3|1072XB||1z7|28i|o
+The Times|h|||Herengracht 135-137|1015BG||24i|289|o
+The Toren|h|||Keizersgracht 164|1015CZ||24n|27g|o
+The Toren dependance|h||||||24r|27k|o
+The Unbound|h|||Tom Schreursweg 40|1067HR||269|1dp|o
+The Veteran|ah|||Herengracht 561|1017BW||21m|2a3|o
+The White Tulip Hostel|ah|||Warmoesstraat 87|1012HZ||24b|2am|o
+TheMonkApartHotel.com|h||||||23w|2ba|o
+This ho(s)tel|ah|||Warmoesstraat 14|1012JD||24p|2b3|o
+Tivoli Doelen Amsterdam|h|||Nieuwe Doelenstraat 24|1012CP||22i|2a5|o
+Torenzicht|h|1||Oudezijds Achterburgwal 93|1012DD||23p|2au|o
+Townhouse Hotel|h|2||Prinsengracht 816|1017JL||20s|2b9|o
+Train Lodge Hostel|ah|||Changiweg 121|1043DZ||287|1v3|o
+Travel Hotel Amsterdam|h|||Beursstraat 23|1012JV||24c|2af|o
+Tribe Amsterdam City|h|||Termini 9|1022LB||2c1|2jy|o
+Twenty Eight|h|||Stadionplein 260|1076CK||1vn|1zi|o
+Uptown Amsterdam|ah||||||211|27a|o
+Urban Lodge Hotel|h|||Arlandaweg 14|1043||27c|1t6|o
+Urban Oasis|mh|||Mattenbiesstraat 75|1087ER||1yt|310|o
+Valerius Apartments|h|||Valeriusstraat 55-H|1071MD||1yp|235|o
+Van Gelder|h|||Damrak 34|1012LK||24o|2ad|o
+Via Amsterdam|ah|||Diemerhof 20|1112XN||1qt|2qa|o
+Via Suites|h|||Diemerhof 20|1112XN||1qq|2q3|o
+Von Dice|h|||Roepie Kruizestraat 4|1095MC||244|2ub|o
+Vondel Park Plaza|h|||Koningslaan 3|1075AA||1ym|21z|o
+Vondelpark Suite|h|||Koninginneweg 53B|1075CH||1ym|22b|o
+Voyagers|h|||Geldersekade 2|1012BH||24s|2bw|o
+W|h||||||23r|28d|o
+W Amsterdam|h|||Spuistraat 175|1012VN||23r|28i|o
+Waterfront Hotel|h|||Singel 458|1017AW||22c|288|o
+Waterfront Studio|mh|||Nico Jessekade 159|1087MR||1wg|354|o
+Weber Hotel|h|2||Marnixstraat 386|1017PL||21l|25v|o
+Weber Studios|h|2||Marnixstraat 397-H|1017PJ||21m|25y|o
+WestCord Art Hotel|h|||Spaarndammerdijk 302|1013ZX||29a|22o|o
+WestCord City Center|h||||||24t|29k|o
+WesterVilla|h|||Haarlemmerweg 369|1051LH||271|20q|o
+Westerpark Home|mh|||Tweede Nassaustraat 1B-1|1052BJ||26e|25e|o
+Windketel|h||||||273|22i|o
+World Explorers|h||||||1zw|2i2|o
+XO Hotel Couture|h|||Delflandlaan 15|||1xs|1v0|o
+XO Hotels Blue Square|h|||Slotermeerlaan 80|1064HD||25e|1pb|o
+XO Hotels Blue Tower|h|4|||||25l|1wb|o
+XO Hotels City Centre|h|||Beursstraat 11-19|1012JT||24d|2ag|o
+XO Hotels Infinity|h|||Slotermeerlaan 133|1063JN||263|1pe|o
+XO Hotels Park West|h||||||27b|1wi|o
+Xaviera's Happy House|mh|||Stadionweg 17|1077RV||1wq|264|o
+Xplore Hostel Amsterdam|ah|||Nieuwezijds Voorburgwal 92|1012SG||24m|299|o
+YOTEL Amsterdam|h|||Asterweg 33|1031HM||291|2c0|o
+Zoku|h|||Weesperstraat 105|1018VN||21b|2d8|o
+Zuiver Hotel & Wellness|h|||Koenenkade 8|1081KH||1s7|1y1|o
+citizenM Amsterdam South|h|||Prinses Irenestraat 30|1077 WX||1v7|24o|o
+easyHotel|h|||Van Ostadestraat 97|1072ST||1y3|292|o
+easyHotel Amsterdam Arena Boulevard|h|2||Johan Cruijff Boulevard 129|1101DM||1n8|2nt|o
+i hotel|h|||Meeuwenlaan 120|||27l|2hu|o
+ibis Amsterdam Centre|h|||Stationsplein 49|1012AB||25n|2ak|o
+the niu fender|h|||Cruquiusweg 61|1019AT||22s|2o5|o
+´t Hotel|h|||Leliegracht 18|1015DE||24g|27r|o
+Studio Jan Steen|ap||1|Tweede Jan Steenstraat 74-H|1074CR||1z9|2bu|mo
+Amsterdam Centraal Apartment|ap|||Chestertonlaan 87|1102XV||1qm|2oa|mo
+Appartement touristique (nom non renseigné)|ap|||Leidsekade 78|1017PM||21k|25q|mo
+Appartement touristique (nom non renseigné)|ap|||Utrechtsedwarsstraat 69|1017WC||20n|2b1|mo
+Appartement touristique (nom non renseigné)|ap|||Fokke Simonszstraat 19-1|1017TD||20d|298|mo
+Appartement touristique (nom non renseigné)|ap|||Plantage Muidergracht 25-H|1018TL||21x|2e0|mo
+Appartement touristique (nom non renseigné)|ap|||Jacob Burggraafstraat 26|1018WA||23o|2hg|mo
+Appartement touristique (nom non renseigné)|ap|||Nieuwe Teertuinen 12A|1013LV||27i|27a|mo
+Appartement touristique (nom non renseigné)|ap|||Harry Koningsbergerstraat 82|1063AD||26l|1u2|mo
+Appartement touristique (nom non renseigné)|ap|||Eerste Helmersstraat 77-2|1054DD||213|244|mo
+Appartement touristique (nom non renseigné)|ap|||Doddendaal 60|1082XW||1sj|24b|mo
+Appartement touristique (nom non renseigné)|ap|||Amstelveenseweg 912-2|1081JN||1r6|1zg|mo
+Appartement touristique (nom non renseigné)|ap|||Weesperzijde 80A|1091EJ||1ye|2ed|mo
+Appartement touristique (nom non renseigné)|ap|||Boniplein 26|1094SG||202|2l4|mo
+Appartement touristique (nom non renseigné)|ap|||Nieuwendammerdijk 181|1025LH||291|2kh|mo
+Appartement touristique (nom non renseigné)|ap|||Nieuwendammerdijk 19|1025LC||28v|2ii|mo
+Appartement touristique (nom non renseigné)|ap|||Wijkergouw 36|1023NX||283|2sr|mo
+Appartement touristique (nom non renseigné)|ap|||Wibautstraat 50A|1091GN||1zb|2e7|mo
+Appartement touristique (nom non renseigné)|ap|||Quashibastraat 36|1087VS||1xo|37o|mo
+Appartement touristique (nom non renseigné)|ap|||Lomanstraat 82-3|1075RG||1xr|1zt|mo
+Appartement touristique (nom non renseigné)|ap|||Spinozastraat 41B|1018HH||20k|2ed|mo
+Appartement touristique (nom non renseigné)|ap||||||236|24t|mo
+Appartement touristique (nom non renseigné)|ap|||Surinamekade 34|1019BV||254|2me|mo
+Appartement touristique (nom non renseigné)|ap|||Cas Oorthuyskade 13|1087DP||20d|2zx|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||227|2e7|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||24e|2ap|mo
+Auberge de jeunesse (nom non renseigné)|ah|||Korte Leidsedwarsstraat 147|1017PZ||212|279|mo
+De Stijlkamer|ap|||Van Ostadestraat 176-H|1072TH||1y4|29o|mo
+Dreamtime Houseboat|ap|||Jacob van Lennepkade 548|1053MX||21c|22a|mo
+Dubbelink 3A|ap|||Dubbelink 3A|1102AL||1pt|2ph|mo
+Frankendael Apartments|ap|||Middenweg 93|1098AG||1y6|2kg|mo
+Highland House|ap||||||24h|29j|mo
+Houthavens Apartments|ap|||Haparandaweg|1013BD||2a1|251|mo
+Hôtel (nom non renseigné)|h||||||1yd|2a5|mo
+Hôtel (nom non renseigné)|h||||||24c|25t|mo
+Hôtel (nom non renseigné)|h||||||23o|2ao|mo
+Hôtel (nom non renseigné)|h||||||26v|2bx|mo
+Johan's B&B|ap|||Eisdenstraat 36|1066LK||1xj|1o8|mo
+KG House|ap|||Keizersgracht 518-HV|1017EK||21s|27m|mo
+LIEV Amsterdam|ap|||Frans Halsstraat 102|1072LZ||1yt|283|mo
+Light Apartment|ap|||Lontarpalmstraat 69|1104DM||1oo|2yb|mo
+Maison d'hôtes (nom non renseigné)|mh||||||23g|2or|mo
+Maison d'hôtes (nom non renseigné)|mh|||Binnen Dommersstraat 3|1013HK||26o|27f|mo
+Maison d'hôtes (nom non renseigné)|mh|||Keizersgracht 471A|1017DK||21v|27s|mo
+Maison d'hôtes (nom non renseigné)|mh|||Kleine-Gartmanplantsoen 11-2|1017RP||217|26s|mo
+Maison d'hôtes (nom non renseigné)|mh|||Lange Leidsedwarsstraat 8|1017NL||21r|26d|mo
+Maison d'hôtes (nom non renseigné)|mh|||Prinsengracht 1049|1017JE||20u|2aw|mo
+Maison d'hôtes (nom non renseigné)|mh|||Nieuwe Keizersgracht 57-O|1018VC||21u|2dc|mo
+Maison d'hôtes (nom non renseigné)|mh|||Sloterkade 65|1058HH||1yp|1ya|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rustenburgerstraat 396-H|1072HH||1xv|28s|mo
+Maison d'hôtes (nom non renseigné)|mh|||Amsteldijk 79|1074JA||1y6|2dj|mo
+Maison d'hôtes (nom non renseigné)|mh|||Marquette 6|1081AG||1q6|22j|mo
+Maison d'hôtes (nom non renseigné)|mh|||Haringbuisdijk 2|1086VA||215|2y0|mo
+Maison d'hôtes (nom non renseigné)|mh|||Nieuwendammerdijk 473|1023BN||281|2o3|mo
+Maison d'hôtes (nom non renseigné)|mh|||Nieuwendammerkade 28A-5|1022AB||28p|2lb|mo
+Maison d'hôtes (nom non renseigné)|mh|||Durgerdammerdijk 133|1026CH||25g|31b|mo
+Maison d'hôtes (nom non renseigné)|mh|||Durgerdammergouw 35A|1026CN||274|33w|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1du|2jo|mo
+Maison d'hôtes (nom non renseigné)|mh|||Piet Mondriaanstraat 212|1061TT||21x|1te|mo
+Maison d'hôtes (nom non renseigné)|mh|||Valckenierstraat 3|1018XB||20r|2dp|mo
+Maison d'hôtes (nom non renseigné)|mh|||Korte Prinsengracht 2|1013GS||26e|28f|mo
+Maison d'hôtes (nom non renseigné)|mh|||Nicolaas Witsenkade 38G|1017ZT||1zp|2ak|mo
+Maison d'hôtes (nom non renseigné)|mh|||Westerdok 25|1013AZ||271|28w|mo
+Maison d'hôtes (nom non renseigné)|mh|||Cas Oorthuyskade 29|1087DP||20h|306|mo
+Marnix Modern|ap|||Marnixstraat 360-4|1016XW||21x|25o|mo
+Miauw Suites|ap|||Hartenstraat 34|||23o|279|mo
+Motel (nom non renseigné)|mo||||||24e|2ap|mo
+Mvrdv|ap||||||28p|28w|mo
+New Pijp|ap|||Rustenburgerstraat 296-4|1073GM||1y1|2a3|mo
+Nicole|ap|||Leidsekruisstraat 18-1|1017RH||219|277|mo
+Penthouse Apartment|ap|||Waalstraat 78-4|1079EA||1vr|2bo|mo
+Prinsenboot|ap|||Prinsengracht 967|1017KL||20v|29b|mo
+Rembrandt workshop apartment|ap|||Bloemgracht 1|1016KA||24f|26l|mo
+Sky Home|ap|||Nachtwachtlaan 397|1058EN||213|1vs|mo
+Studio 99|ap|||Dikninge 99|1083VA||1sf|27l|mo
+Studio Amsterdam|ap|||Kleiburg 43A|1104EA||1om|2xr|mo
+Sweets|ap|||Westerdoksdijk 2|1013AE||26p|29h|mo
+Sweets|ap|||Nassauplein 64|1052AH||277|26b|mo
+The Amsterdam - South Apartment|ap|||Asingaborg 71|1082SE||1sx|239|mo
+The DJ Lounge|ap||||||27g|2ik|mo
+Top floor - hostel apartment|ap|||Eerste Helmersstraat 131-H|1054DP||20u|237|mo
+Tulip House Luxury Apartment|ap|||Lange Leidsedwarsstraat 129|1017NK||20z|27m|mo
+YAYS maritime by numa|ap||||||22j|2hx|mo
+Yays|ap||||||26z|284|mo

@@ -1,0 +1,8 @@
+@nl_rolde|52.8|6.5|nl|Rolde
+B&B Linde|mh||3||||1fu|14i|o
+B&B Het Haartje|mh|||Zuides 9|9451KD||1f3|14p|o
+B&B de Hoornkamp|mh|||Eswal 47|9451CE||1f8|17t|o
+Bed & Breakfast Bij de Molen|mh|||Grote Brink 20|9451BR||1f9|14v|o
+Bed & Breakfast Kaasmakerij Karwij|mh|||Hunebedweg 4|9451AP||1g7|14l|o
+Boerderij Kamps|ch||3|Kamps 1|9451TB||1ha|vt|mo
+Hof van Saksen|ch||||||19x|1cl|mo

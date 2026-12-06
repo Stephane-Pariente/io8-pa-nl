@@ -1,0 +1,4 @@
+@nl_noordgouwe|51.5|3.8|nl|Noordgouwe
+Hostellerie Schuddebeurs|h|||Donkereweg 35|4317NL||1co|14c|o
+Hotel van der Weijde|h|2||Brouwerijstraat 1|4317AC||1hz|12c|o
+chaletpark De Stern|ch||||||1i3|137|mo

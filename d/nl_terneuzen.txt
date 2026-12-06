@@ -1,0 +1,4 @@
+@nl_terneuzen|51.2|3.7|nl|Terneuzen
+Churchill Hotel|h|||Churchilllaan 700|4532JB||11f|14w|o
+City Hotel|h|||Peter van Anrooylaan 2|4536CE||wu|16d|o
+Hotel Triniteit|h|||Kastanjelaan 3|4537TR||yu|12b|o

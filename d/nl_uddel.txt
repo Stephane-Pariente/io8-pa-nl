@@ -1,0 +1,7 @@
+@nl_uddel|52.1|5.6|nl|Uddel
+B&B 't Rheebokje|mh|||Veenkamp 44|3888LJ||17l|1d5|o
+B&B Bleeke Hoeve|mh|||Garderenseweg 130|3888LD||16a|1a8|o
+B&B De Buxushoeve|mh|||'t Rechtewegje 9|3888ND||11e|1c0|o
+B&B De Westerstee|mh|||Harderwijkerweg 79|3888LP||19e|1bs|o
+Herberg ´t Vossegat|mh|||Buurtweg 8|3888NE||119|1b3|o
+Kampeerboerderij Meerveld|ch||||||10u|15x|mo

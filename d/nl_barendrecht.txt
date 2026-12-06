@@ -1,0 +1,5 @@
+@nl_barendrecht|51.7|4.4|nl|Barendrecht
+Bastion Hotel Barendrecht|h|3|80|Van der Waalsweg 27|2991XN||1b8|15e|o
+Allegro Bed & Breakfast|mh||||||11r|18m|o
+B&B Horizon|mh|||Strausslaan 74|2992PE||161|yz|o
+Huize Waalesteyn|mh|||Dorpsstraat 142|2992BE||17t|119|o

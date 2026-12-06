@@ -1,0 +1,10 @@
+@nl_bergenopzoom|51.3|4.1|nl|Bergen op Zoom
+Beursblein V|h||||||1ic|1f7|o
+City Hotel Bergen op Zoom|h|3||Antwerpsestraat 56|4611AK||1gr|1gi|o
+De Blauwe Vogel|h||||||1i7|1ia|o
+De Draak|h||||||1i3|1ft|o
+Fletcher Wellness-Hotel Stadspark|h|||Gertrudisboulevard 200|4615MA||1g5|1e4|o
+Grand Café Hotel de Bourgondiër|h|||Grote Markt 2|4611NR||1i4|1fy|o
+Villa Heidetuin|mh|||Balsedreef 4|4624||1g0|1oh|o
+Chaletpark Vredenburg|ch||||||1ls|1nj|mo
+Hôtel (nom non renseigné)|h||||||1i7|1i8|mo

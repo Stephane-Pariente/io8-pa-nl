@@ -1,0 +1,8 @@
+@nl_doetinchem|51.8|6.1|nl|Doetinchem
+B&B Zelhem|mh||||||1hu|1jw|o
+Bed and Breakfast Doetinchem|mh|||Hof van Rome 90|7007KR||17u|19j|o
+Boerderij de Bezelhorst|mh|||Bezelhorstweg 81|7009KK||1dn|1jz|o
+Gastenkamers Beukenhage|mh|||Beukenhage 10|7002CG||1d5|1m1|o
+Hotel Villa Ruimzicht|h|||Ruimzichtlaan 150|7001KG||1by|1gb|o
+Vakantieboerderij De Ooymanhoeve|ch|||Ooijmanlaan 24A|7004GG||145|1sg|mo
+Vakantiewoning 't Heugjen|ch|||Kommendijk 4|7004HH||196|1uy|mo

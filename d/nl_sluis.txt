@@ -1,0 +1,4 @@
+@nl_sluis|51.2|3.2|nl|Sluis
+De Dikke van Dale|h||||||ut|1dp|o
+Hotel Sanders de Paauw|h|||Kaai 42|4524CK||ui|1ep|o
+Le Provencal|h|3||Sint Jansstraat 10|4524AJ||ux|1g5|o

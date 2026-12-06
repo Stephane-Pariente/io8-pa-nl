@@ -1,0 +1,5 @@
+@nl_toldijk|51.9|6.1|nl|Toldijk
+Boerderij de vrije geest|mh|||Wolfsstraat 3|7227DP||194|wo|o
+Herfkens|h||||||1d1|ys|o
+FarmGlamping de Scheurwei|ch||||||199|w9|mo
+Zorgboerderij de Bult|ap|||Beekstraat 13|7227NC||11z|14y|mo

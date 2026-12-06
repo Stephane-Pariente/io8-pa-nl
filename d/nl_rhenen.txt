@@ -1,0 +1,9 @@
+@nl_rhenen|51.8|5.4|nl|Rhenen
+'t Paviljoen|h|||Grebbeweg 103|3911AV||17b|1go|o
+Bed and Breakfast Trouwborst|mh|||Cuneralaan 69|3911AB||168|1fk|o
+De Linie|ch||||||12g|1j6|mo
+De Markplas|ch||||||12v|1j2|mo
+Landal Buytenplaets Rhenen|ch|||Nieuwe Veenendaalseweg 229-231|3911MJ||1de|197|mo
+Landal De Thijmse Berg|ch|||Nieuwe Veenendaalseweg 229-231|3911MJ||1d4|18s|mo
+Landal Soof Heuvelrug|ch|||Oude Veensegrindweg 76|3911TA||1jh|140|mo
+Park Boszoom|ch|||Nieuwe Veenendaalseweg 228|3911MS||1c3|19w|mo

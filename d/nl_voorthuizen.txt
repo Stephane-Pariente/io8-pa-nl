@@ -1,0 +1,6 @@
+@nl_voorthuizen|52.0|5.4|nl|Voorthuizen
+Groot Overhorst|mh|||Overhorsterweg 32|3781ND||1hu|1if|o
+Hotel De Boshoek|h|||Brugveenseweg 25|3781PG||1eu|1sk|o
+Chalet (nom non renseigné)|ch||||||1hw|1zi|mo
+De Beuk|ch||||||1cm|1rc|mo
+De Eik|ch||||||1cj|1rg|mo

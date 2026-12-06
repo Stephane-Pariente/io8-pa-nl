@@ -1,0 +1,8 @@
+@nl_geesteren|52.0|6.3|nl|Geesteren
+Bed & Breakfast Op Drooghe|mh|||Respelhoek 6|7274EM||zz|1me|o
+Bed en Breakfast de Landjonker|mh|||Respelhoek 3|7274EL||zn|1nt|o
+Het Rosbach|mh|||Keistraat 8|7274AW||12d|1r1|o
+Maison d'hôtes (nom non renseigné)|mh|||Needse Tolweg 25a|7274DJ||z3|21x|mo
+Park de Breuker|ch|||Stoffersweg 8|7274GA||142|1mo|mo
+Stroeckmanhoeve|ap||||||yn|257|mo
+Vakantiehuis Groothagenbeek|ap||||||xd|1gt|mo

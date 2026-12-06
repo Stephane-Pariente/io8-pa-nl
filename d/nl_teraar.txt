@@ -1,0 +1,5 @@
+@nl_teraar|52.0|4.6|nl|Ter Aar
+Bed & Breakfast Hotel 'De Sfeerstal'|h||||||1h0|144|o
+De Veenhoeve|mh||||||1i5|13d|o
+Het Zwaluwnest|mh|||Korteraarseweg 162|2461GS||17q|y2|o
+Caravanpark Mimosa|ch||||||1ic|zy|mo

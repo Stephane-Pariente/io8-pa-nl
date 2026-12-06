@@ -1,0 +1,8 @@
+@nl_earnewald|53.0|5.8|nl|Earnewâld
+Hotel Princenhof|h||41|Piet Miedemaweg 15|9264TJ||zk|118|o
+B&B Byboukje|mh|||Krúspaed 2|9264TE||10h|13e|o
+B&B It Lytshûs|mh|||Tsjerkepaed 7|9264TG||10k|13t|o
+Restaurant PuurPrince|h|||Piet Miedemaweg 15|9264TJ||zl|115|o
+Simmerwille|mh|||Smidspaed 2|9264TK||zz|10t|o
+Y'ne haven|h||||||10h|13b|o
+Chalet (nom non renseigné)|ch||||||yj|138|mo

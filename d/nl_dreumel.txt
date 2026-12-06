@@ -1,0 +1,4 @@
+@nl_dreumel|51.7|5.3|nl|Dreumel
+B&B & Theehuis Dreumelse Waard|mh|||Waaldijk 44|6621KH||18t|112|o
+B&B Tremele|mh|||Rooijsestraat 57|6621AJ||14u|zp|o
+Chalet (nom non renseigné)|ch||||||1d6|y1|mo

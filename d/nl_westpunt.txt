@@ -1,0 +1,12 @@
+@nl_westpunt|12.2|-69.3|nl|Westpunt
+Bed&Bike Westpunt|h|||Playa Kalki|||1dh|13i|o
+Marazul Dive Resort|h|||Weg naar Knip|||19g|143|o
+Punta West Bed and Breakfast|h||||||19k|15f|o
+Rancho El Sobrino|h|||Weg naar Knip|||19c|148|o
+Villa Westpunt|h|||Watamula Courtyard 10|||1e6|12a|o
+Blue View Apartments|ap|||Weg naar Knip|||1ad|14o|mo
+Chamba appartments|ap|||Playa Kalki;weg naar playa Kalki G4;4|||1ba|14j|mo
+Miramar|ap|||Weg naar Westpunt 9|||1af|14p|mo
+Papaya kavel 27|ap|||Papaya 27|||19n|159|mo
+Papaya kavel 28|ap|||Papaya kavel 28|||19n|156|mo
+West Hill Bungalows|ch||||||19q|15b|mo

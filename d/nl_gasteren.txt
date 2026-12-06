@@ -1,0 +1,5 @@
+@nl_gasteren|52.9|6.5|nl|Gasteren
+B&B Gasteren|mh|||De Hoek 29|9466PC||11a|19v|o
+B&B Meander|mh|||Gagels 47|9466PK||115|18m|o
+B&B Stee en Stoede|mh|||Westeinde 11|9466PG||115|18z|o
+De Paardeblom|mh||||||10s|zf|o

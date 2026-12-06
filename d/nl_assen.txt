@@ -1,0 +1,17 @@
+@nl_assen|52.8|6.4|nl|Assen
+B&B Buitenpret|mh|||Witterhaar 15|9405VJ||1do|xf|o
+B&B Stoet & Berre|mh|||Westerlaan 6|9405BH||1g2|142|o
+B&B Twijfelveld|mh|||Graswijk 6|9405TD||1c3|16y|o
+Bed & Breakfast de Ommekeer|mh|||Witterzomer 12|9405VG||1eg|vz|o
+City Hotel De Jonge|h|4|||||1i5|19c|o
+De Bonte Wever|h||||||1f3|131|o
+Het Nienhoes|mh|||Anreep 16|9404TE||1d1|1eu|o
+Huis Overcingel|mh|||Oostersingel 27|9401JZ||1hf|1a5|o
+Van der Valk Hotel|h|||Balkenweg 1|9405CC||1hj|y9|o
+Chalet (nom non renseigné)|ch||||||1di|uy|mo
+Chalet (nom non renseigné)|ch||||||1dq|ue|mo
+Chalet (nom non renseigné)|ch||||||1e3|un|mo
+Chalet (nom non renseigné)|ch||||||1du|va|mo
+Chalet (nom non renseigné)|ch||||||1dr|vx|mo
+Chalet (nom non renseigné)|ch||||||1df|vk|mo
+Chalet (nom non renseigné)|ch||||||1e3|tq|mo

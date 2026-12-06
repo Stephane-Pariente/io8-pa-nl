@@ -1,0 +1,16 @@
+@nl_autres|17.5|-63.4|nl|Pays-Bas
+Arawak Hotel|h||||||z6|1a2|o
+Boxford Scout's Cottage|mh||||||100|1ah|o
+Captain's Cottage|mh||||||zo|1ak|o
+Cottage Club|h||||||zp|1b9|o
+El Momo|h||||||ys|1br|o
+Gmss|mh||||||||o
+Hibiscus Cottage|mh||||||zm|1an|o
+Juliana's Hotel|h||||||zc|1as|o
+Lollipop's Restaurant & Inn|h||||||yh|16j|o
+Myrtle's Cottage|mh||||||zg|1b4|o
+Queen's Garden Resort|h||||||109|16j|o
+Scenery Hotel|h||||||zj|1av|o
+Hôtel (nom non renseigné)|h||||||zf|1bn|mo
+Nearly There Cottage|ch||||||13s|1bd|mo
+Rekreatiepark De Woudhoeve|ch||||||||mo

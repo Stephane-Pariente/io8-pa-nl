@@ -1,0 +1,8 @@
+@nl_kamperland|51.4|3.5|nl|Kamperland
+Het Koetshuis|mh|||Veerweg 23|4493AL||1bv|1kv|o
+Pension Kamperland|mh|||Veerweg 25|4493AL||1bt|1kv|o
+d'Ouwe Smidse|mh|||Noordstraat 26|4493AG||1ce|1le|o
+de Kroon|h||||||1fj|1wm|o
+Chalet (nom non renseigné)|ch||||||1gj|1p6|mo
+Information Roompot Beach Resort|ch|||Mariapolderseweg 1|4493PH||1gq|1pj|mo
+Noordzee Résidence De Banjaard|ch||||||1hh|1by|mo

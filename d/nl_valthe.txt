@@ -1,0 +1,4 @@
+@nl_valthe|52.7|6.7|nl|Valthe
+Bed & Breakfast De LindenStee|mh|||Exloërweg 39|7872RM||15f|1ip|o
+Hunebed met brood|mh|||Schoolstraat 2|7872PC||137|1e2|o
+postiljonhoeve|mh||||||12z|1fa|o

@@ -1,0 +1,5 @@
+@nl_poeldijk|51.9|4.1|nl|Poeldijk
+B&B The little flower|mh|||Wateringseweg 93|2685SW||y4|13u|o
+Elzenhagen|h||||||y1|sq|o
+Hotel Saint Vincent|h|3||Voorstraat 31|2685EH||xy|w9|o
+Kijkduinpark|ch||||||178|v2|mo

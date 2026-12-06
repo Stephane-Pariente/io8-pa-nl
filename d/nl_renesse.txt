@@ -1,0 +1,30 @@
+@nl_renesse|51.6|3.6|nl|Renesse
+'t Klokje|h||||||12q|1ja|o
+B&B Little Creek|mh|||Hogezoom 95|4325CC||x9|18e|o
+Badhotel Renesse|h||||||114|1d0|o
+De Vier Seizoenen|h|||Hogezoom 178|4325BJ||108|1bi|o
+Fletcher Landgoed Hotel Renesse|h|||Stoofwekken 5|4325BC||10z|1et|o
+Fletcher Strandhotel Renesse|h|||Vroonweg 33|4325DA||zn|19p|o
+Hotel Pension Zoom-Oord|mh|||Hogezoom 170|4325BJ||100|1bd|o
+Hotel Renesse|h|2||Kromme Reke 5-6|4325AL||10q|1cr|o
+Hotel-Congrescentrum de Zeeuwse Stromen|h|||Duinwekken 5|4325GL||127|19n|o
+Leo Bbb|mh|3||Mauritsweg 8|4325AH||111|1cy|o
+Maison Bellefleur|mh||||||zx|1ah|o
+Pension de Herberg|mh||||||10o|1cd|o
+Villa Westerduin|mh||||||118|1d1|o
+Zeerust|mh|||Rampweg 1|4325LG||13f|1f2|o
+de Logerij Renesse|h||||||11i|1d5|o
+5-k017|ch||||||138|1g7|mo
+Appartement touristique (nom non renseigné)|ap||||||11h|169|mo
+Appartement touristique (nom non renseigné)|ap|||Hoogenboomlaan 42-946|4325DM||10n|15i|mo
+Appartement touristique (nom non renseigné)|ap|||Hoogenboomlaan 42-1112|4325DM||104|15w|mo
+Appartement touristique (nom non renseigné)|ap|||Hoogenboomlaan 42-341|4325DM||10x|16a|mo
+Appartement touristique (nom non renseigné)|ap|||Hoogenboomlaan 42-1197|4325DM||zs|16c|mo
+Appartement touristique (nom non renseigné)|ap|||Hoogenboomlaan 42-1566|4325DM||107|179|mo
+Bungalow en chaletpark de Pionier|ch||||||y7|19x|mo
+De Soeten Haert|ch||||||12l|1in|mo
+De Witte Boulevard|ch||||||10a|1az|mo
+Kustpark Klein Poelland|ch|||Lagezoom 15|4325CP||wx|19f|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rampweg 9|4325LG||13f|1ge|mo
+Renesse-vakantie|ch||||||10i|16h|mo
+Vakantiepark Schouwen|ch||||||101|18w|mo

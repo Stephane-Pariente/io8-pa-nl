@@ -1,0 +1,9 @@
+@nl_schiedam|51.8|4.2|nl|Schiedam
+B&B Museumkwartier|mh|||Hoogstraat 89A|3111HC||w4|1j0|o
+Campanile|h||||||y8|191|o
+Havendijk Hotel|h|||Havendijk 1001|3114EL||sr|1j7|o
+Jeneverlogies|mh||||||w2|1is|o
+Novotel|h|||Hargalaan 2|3118JA||yj|1cp|o
+Stadvilla Hotel Mout|h|||Lange Haven 71|3111CB||vv|1ir|o
+Tourist Travel Inn|h|||Boterstraat 68|3111ND||x0|1ja|o
+Van der Valk Hotel Schiedam|h|||Hargalaan 6|3118JA||yh|1bv|o

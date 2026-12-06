@@ -1,0 +1,6 @@
+@nl_reeuwijk|51.9|4.5|nl|Reeuwijk
+Bed & Breakfast Pax Tibi|mh|||Middelburgseweg 11|2811PM||171|1e5|o
+Christina Hoeve|mh||||||1be|1fx|o
+PlaatResort|ch||4|Platteweg 75b|2811HR||yr|1tr|mo
+Landal De Reeuwijkse Plassen|ch|||Verlengde Breevaart 3|2811LR||17p|1t3|mo
+Landal De Reeuwijkse Plassen|ch||||||177|1sq|mo

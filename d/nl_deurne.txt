@@ -1,0 +1,3 @@
+@nl_deurne|51.3|5.6|nl|Deurne
+Bed & Breakfast Deurne|mh|||Tramstraat 28|5751JK||17d|1h0|o
+Fletcher Kloosterhotel Willibrordhaeghe|h|||Vlierdenseweg 109|5753AC||15f|1d8|o

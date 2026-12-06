@@ -1,0 +1,4 @@
+@nl_maasland|51.8|4.1|nl|Maasland
+B&B Aan de Kwakel|mh|||Kwakelweg 19|3155CB||14o|1if|o
+´t Kraaijenest|mh|||Laan van Zeestraten 18|3155DM||1bl|1bz|o
+Appartement touristique (nom non renseigné)|ap|||Oostgaag 31|3155CE||16x|1gb|mo

@@ -1,0 +1,5 @@
+@nl_emst|52.2|5.8|nl|Emst
+Bospark De Bosmuis|ch|||Hanendorperweg 514|8166JJ||vp|y7|mo
+Chalet (nom non renseigné)|ch||||||y1|vw|mo
+Recreatiepark De Bonte Vlucht|ch|||Hanendorperweg 512|8166JJ||ve|wh|mo
+Vakantiepark de Vliegden|ch||||||vk|x7|mo

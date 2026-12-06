@@ -1,0 +1,5 @@
+@nl_barchem|52.0|6.3|nl|Barchem
+Fletcher Boshotel De Lochemse Heuvels|h|4|30|Lochemseweg 37|7244RR||12k|y9|o
+Hotel De Lochemse Berg|h|||Lochemseweg 42|7244RS||12h|z8|o
+Landgoedhotel Woodbrooke|h|||Woodbrookersweg 1|7244RB||zs|11f|o
+Gelders Groenland|ch||||||wu|14i|mo

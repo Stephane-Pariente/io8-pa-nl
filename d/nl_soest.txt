@@ -1,0 +1,6 @@
+@nl_soest|52.0|5.1|nl|Soest
+DoubleTree By Hilton Royal Parc Soestduinen|h|4|113|Van Weerden Poelmanweg 4-6|3768MN||13i|1hl|o
+Fletcher Hotel-Restaurant Het Witte Huis|h|||Birkstraat 138|3768HN||18d|1u6|o
+Stayokay Soest|ah|||Bosstraat 16|3766AG||19d|1hr|o
+Chaletpark Boslust|ch|||Dolderseweg 11|3766LZ||14u|19h|mo
+Recreatiepark Het Bossch|ch|||Soesterbergsestraat 133|3768MB||14o|1la|mo

@@ -1,0 +1,4 @@
+@nl_venhorst|51.5|5.6|nl|Venhorst
+De Lakenvelder|mh|||Voskuilenweg 4|5428NV||v8|107|o
+Chalet (nom non renseigné)|ch|||Lekerseweg 3a|5428NJ||sv|160|mo
+De Rode Vos|ch||||||s0|zc|mo

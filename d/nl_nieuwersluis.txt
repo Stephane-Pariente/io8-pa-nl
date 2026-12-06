@@ -1,0 +1,4 @@
+@nl_nieuwersluis|52.0|4.9|nl|Nieuwersluis
+Bistrotel 't Amsterdammertje|h|||Rijksstraatweg 35|3631AA||1ij|tu|o
+Hotel Flora Batava|h|||Rijksstraatweg 6|3631AC||1g3|ti|o
+Recreatiecentrum Mijnden|ch||||||1jx|103|mo

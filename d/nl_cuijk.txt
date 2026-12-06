@@ -1,0 +1,4 @@
+@nl_cuijk|51.6|5.7|nl|Cuijk
+Keukja Cuijk Bed and Breakfast|mh||2|Smidstraat 66|5431BJ||100|1cf|o
+Hotel Cuijk Van der Valk|h|||Raamweg 10|5431NH||11q|14x|o
+Hotel Taurus|h|||Grotestraat 58|5431DL||zq|1ei|o

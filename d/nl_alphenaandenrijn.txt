@@ -1,0 +1,5 @@
+@nl_alphenaandenrijn|52.0|4.5|nl|Alphen aan den Rijn
+Hotel Avifauna|h||||||134|151|o
+Hotelschip Ali-B2|h||||||13a|18k|o
+Van der Valk Avifauna|h|4||Hoorn 65|2404HG||13a|15d|o
+Expeditie Archeon|ch||||||vq|15x|mo

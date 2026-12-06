@@ -1,0 +1,4 @@
+@nl_veere|51.4|3.5|nl|Veere
+B&B Theetuin|mh|||Kruisweg 3|4351SE||11o|14e|o
+De Campveerse Toren|h|||Kaai 2|4351AA||15p|1b3|o
+Hotel de Heeren|h|||Kaai 31|4351AA||15h|1am|o

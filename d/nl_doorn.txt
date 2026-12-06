@@ -1,0 +1,4 @@
+@nl_doorn|51.9|5.2|nl|Doorn
+Hotel Landgoed Zonheuvel|h|||Amersfoortseweg 98|3941EP||15j|16q|o
+Moersbergen|ch|||Moersbergselaan 4a|3941BW||zo|wj|mo
+Vakantiecentrum de Halm|ch||||||16l|1cu|mo

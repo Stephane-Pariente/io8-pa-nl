@@ -1,0 +1,9 @@
+@nl_castricum|52.4|4.5|nl|Castricum
+Bed and breakfast Queensdune|mh|||Koningsduin 40|1901ZV||18w|14m|o
+Hotel Restaurant Fase Fier|h|||Van Oldenbarneveldweg 25|1901KA||187|17f|o
+Jacobshoeve Bakkum|mh|||Bleumerweg 49|||1a6|186|o
+Strandhotel Zoomers|h|||Zeeweg 10|1901NZ||17m|u2|o
+ZeeVELD|h|||Noorderstraat 2|1901MT||1c5|165|o
+Zoomers aan het Bos|h|||Heereweg 84|1901ME||1bm|16o|o
+Appartement touristique (nom non renseigné)|ap||||||143|1au|mo
+Hôtel (nom non renseigné)|h||||||187|17i|mo

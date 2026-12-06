@@ -1,0 +1,8 @@
+@nl_wapse|52.7|6.1|nl|Wapse
+De Wapser Herberg|h|3|15||||177|173|o
+B&B In de Dikke Bertha|mh|||Ten Darperweg 59|7983KS||174|15u|o
+Bed & Boterham|mh|||Soerte 2|7983KC||17w|1d4|o
+Boerenvoorhuis d'Oompies|mh|||Ten Darperweg 63|7983KS||17a|145|o
+Groepsaccommodatie en vakantieboerderij Jonckers Hoeve|mh|||Rollestraat 35|7983KK||18r|1ab|o
+Hoeve 't Wed|mh|||Ten Have 11|7983KD||15y|1a2|o
+Wellness B&B Het Wapserhofje|mh|||Ten Darperweg 55|7983KS||16z|177|o

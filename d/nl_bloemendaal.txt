@@ -1,0 +1,3 @@
+@nl_bloemendaal|52.3|4.5|nl|Bloemendaal
+Bleecker|h|||Bloemendaalseweg 90|2061CN||sl|x1|o
+Bloemendaal|h|||Korte Kleverlaan 6|2061EE||s3|wh|o

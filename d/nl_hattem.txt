@@ -1,0 +1,4 @@
+@nl_hattem|52.3|5.9|nl|Hattem
+Aparthotel Hattem|h|||Ridderstraat 1a|8051EG||1co|1bb|o
+B&B De Boerderij|mh|||Geldersedijk 107|8051SE||1ks|yo|o
+De Zandkreek|ah|||Koeweg 17|8051PM||181|152|o

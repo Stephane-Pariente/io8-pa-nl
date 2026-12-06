@@ -1,0 +1,6 @@
+@nl_ettenleur|51.4|4.5|nl|Etten-Leur
+Fletcher Hotel-Restaurant|h|4|72|Trivium 72|4873LP||1b7|18w|o
+Bed & Breakfast Monument076|mh|||Oude Bredaseweg 10|4872AE||1b6|121|o
+Het Turfschip|h|||Schipperstraat 2|4871KK||1g5|17b|o
+Het Witte Paard|h|||Oude Bredaseweg 15|4872AB||1bc|12g|o
+Hôtel (nom non renseigné)|h||||||1b7|18w|mo

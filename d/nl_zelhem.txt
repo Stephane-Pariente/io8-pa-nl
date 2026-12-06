@@ -1,0 +1,9 @@
+@nl_zelhem|51.8|6.2|nl|Zelhem
+B&B 't Uutrusthuus|mh|||Palmberg 13|7021DH||1lt|163|o
+B&B 't Witte Voorhuus|mh|||Stephanotisweg 1|7021ZR||1mp|14d|o
+Bed and Breakfast Bieleman|mh|||Bielemansdijk 6|7021HT||1lx|1f8|o
+Gastenverblijf Eenink|mh|||Wisselinkweg 6|7021LL||1nw|ya|o
+Buitengoed Bos en Enk|ch||||||1ki|1k9|mo
+Bungalowpark Wolferswoud|ch|||Ruurloseweg 39|7021HB||1qn|1dw|mo
+Het Vossenveen|ch||||||1rb|1ch|mo
+Weidebosch wellness vakantiewoningen|ch|||Haitinkweg 6|7021KB||1i4|12l|mo

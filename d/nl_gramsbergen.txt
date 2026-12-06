@@ -1,0 +1,4 @@
+@nl_gramsbergen|52.5|6.5|nl|Gramsbergen
+Corgi's Nest|mh|||De Hoge Esch 49|7783CB||u4|1ac|o
+Kom-Esch-An|mh|||De Esch 5|7783CG||ub|1ad|o
+Vakantiepark 't Hooge Holt|ch||||||tw|1eo|mo

@@ -1,0 +1,4 @@
+@nl_spijkenisse|51.7|4.2|nl|Spijkenisse
+Atlas Hotel|h|||Groene Kruisweg 11|3202ST||16h|xd|o
+B&B Spijkenisse|mh|||Papaverpad 1|3202JR||174|yy|o
+Carlton Oasis|h|||Curieweg 1|3208KJ||16d|te|o

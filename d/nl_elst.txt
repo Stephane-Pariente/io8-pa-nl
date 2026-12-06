@@ -1,0 +1,3 @@
+@nl_elst|51.8|5.7|nl|Elst
+Linge Hotel|h||27|Dorpsstraat 23b|6661EE||x2|158|o
+Grandcafé & Hotel Het Wapen van Elst|h|||Dorpsstraat 28|6661EL||x5|152|o

@@ -1,0 +1,26 @@
+@nl_breda|51.3|4.6|nl|Breda
+Hotel Breda|h||127|Princenhagelaan 5|4813DA||250|zy|o
+Novotel|h|4|106|Dr. Batenburglaan 74|4837BR||21z|148|o
+Hotel Nassau Breda, Autograph Collection|h||94|Nieuwstraat 23|4811WV||27p|1cd|o
+B & B Markdal|mh|||Bieberglaan 37|4834MJ||1zj|1gt|o
+B & B Time out|mh|||Overaseweg 25|4836BA||1vt|14o|o
+B&B Aan de Singelgracht|mh|||Delpratsingel 14|4811AN||29j|1el|o
+Bastion Hotel Breda|h|3||Lage Mosten 4|4822NJ||2cc|yn|o
+Bed & Breakfast "Lieu de Ruse"|mh|4||Haagweg 19|4814GA||274|18w|o
+Bliss Boutique Hotel|h|||Torenstraat 9|4811XV||286|1cl|o
+Boutique Hotel Het Scheepshuys|h|||Teteringsedijk 196|4817ML||29l|1ku|o
+Breda Hostel|ah|2||Stationsplein 1|4811BA||29u|1e9|o
+De Rooi Pannen|h|||Fellenoordstraat 93D-D|4811TH||278|1c5|o
+Effen Buiten Breda|mh|||Heistraat 90|4836BE||1ui|155|o
+Golden Tulip Keyser Breda|h|||Keizerstraat 5|4811HL||279|1dt|o
+Gr8 Hotel Breda|h|||Bagven Park 3|4838EH||25h|xm|o
+Herberg Het Roode Hert|h|||Haagsemarkt 34|4813BB||250|12r|o
+Hotel Hazeldonk|h|||Hazeldonk 99|4836LB||1je|13t|o
+Hotel Sutor|h|||Catharinastraat 2|4811XH||28e|1cy|o
+Intercityhotel Breda|h|||Stationslaan 416|4815GW||2a8|1d5|o
+Landgoed Nuwenhuys|mh|||Reeptiend 50|4836AV||1xm|1fk|o
+Leonardo Hotel Breda City Center|h|||Stationsplein 14|4811BB||29w|1dd|o
+Mastbosch Hotel|h|4||Burgemeester Kerstenslaan 20|4837BM||21k|1bq|o
+Miss Johnsen|h|||van Coothplein 23|4811NC||26n|1db|o
+Stadshotel De Klok|h|3||Grote Markt 26-28|4811XR||285|1d2|o
+Landgoed Ulvenhart|ch||||||1sj|1k4|mo

@@ -1,0 +1,3 @@
+@nl_benningbroek|52.5|4.9|nl|Benningbroek
+B&B Dol-Fijn|mh|||Dokter de Vriesstraat 23|1654JS||1km|wf|o
+Wijngaard Saalhof|mh||||||1ez|12k|o

@@ -1,0 +1,7 @@
+@nl_lettele|52.1|6.1|nl|Lettele
+Bras-Koer|h||4|Bathmenseweg 18|7434PV||1cw|1bx|o
+Erve Klein Koerkamp|mh|||Koerkampsweg 4|7434RE||1ec|19g|o
+Orteler Spikker|mh|||Cröddendijk 3|7434PM||1ax|13t|o
+Spijkvoorde|mh|||Cröddendijk 10|7434PN||19s|14e|o
+Chalet (nom non renseigné)|ch||||||1fk|167|mo
+Gastenverblijf "De Olde Stal"|ap|||Bathmenseweg 51|7434PX||1fg|1bt|mo

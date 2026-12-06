@@ -1,0 +1,4 @@
+@nl_oirschot|51.4|5.1|nl|Oirschot
+B&B Huys en Hoff Aen Den Haspel|mh||1|Dirk van Ameydenstraat 8|5688AL||t2|1ln|o
+B&B het Boterhuys|mh|||Boterwijksestraat 20|5688HX||ub|1ha|o
+Bed & Breakfast|mh||||||yg|1hy|o

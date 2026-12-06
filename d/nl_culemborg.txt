@@ -1,0 +1,5 @@
+@nl_culemborg|51.8|5.0|nl|Culemborg
+Lots4u|mh||3|Goilberdingerdijk 25|4105LB||176|1km|o
+Het Spoel|mh|||Goilberdingerdijk 41|4106LC||185|1gk|o
+Pension De Appelgaard|mh|||Beusichemsedijk 12|4101NV||1bd|1tk|o
+Parc Beaugarde|ch|||Rietveldseweg 21a|4107LJ||13d|1go|mo

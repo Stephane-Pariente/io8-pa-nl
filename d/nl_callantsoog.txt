@@ -1,0 +1,137 @@
+@nl_callantsoog|52.7|4.5|nl|Callantsoog
+Annabelle|mh||||||13b|1kr|o
+B&B Villa Ibiza-living|mh||||||12j|1kz|o
+De Karnemelkplaats|mh||||||15r|1kp|o
+De Witte Villa|mh|||Callantsogervaart 32|1759LH||1eh|1qc|o
+Fletcher Badhotel Callantsoog|h|||Abbestederweg 26|1759NB||13i|1k9|o
+Hotel 't Zwaantje|h|||Duinroosweg 36|1759HJ||124|1jo|o
+Seinpost|h|4|||||12b|1i7|o
+Strandhotel de Horn|h||||||112|1it|o
+'t Vinkie|ch|||Op 't Landtweg 3|1759GJ||11q|1hi|mo
+100|ch||||||13l|1jp|mo
+101|ch||||||13l|1jm|mo
+102|ch||||||13l|1ji|mo
+103|ch||||||13k|1jl|mo
+104|ch||||||13p|1jk|mo
+105|ch||||||13p|1jm|mo
+106|ch||||||13k|1je|mo
+107|ch||||||13l|1jg|mo
+108|ch||||||13k|1ji|mo
+109|ch||||||13j|1jf|mo
+110|ch||||||13i|1ji|mo
+111|ch||||||13h|1jg|mo
+112|ch||||||13h|1jj|mo
+23|ch||||||13v|1j4|mo
+24|ch||||||13x|1j2|mo
+25|ch||||||13y|1j1|mo
+26|ch||||||140|1j0|mo
+27|ch||||||13w|1j5|mo
+28|ch||||||13y|1j3|mo
+29|ch||||||13y|1j5|mo
+30|ch||||||13x|1j7|mo
+32|ch||||||140|1j4|mo
+33|ch||||||140|1j7|mo
+34|ch||||||141|1j6|mo
+35|ch||||||140|1j2|mo
+36|ch||||||143|1j6|mo
+37|ch||||||142|1j2|mo
+38|ch||||||143|1j2|mo
+39|ch||||||144|1j0|mo
+40|ch||||||141|1j0|mo
+41|ch||||||142|1iy|mo
+42|ch||||||144|1iy|mo
+43|ch||||||144|1iw|mo
+44|ch||||||145|1iz|mo
+45|ch||||||146|1iw|mo
+46|ch||||||146|1iv|mo
+47|ch||||||148|1ix|mo
+48|ch||||||147|1iv|mo
+49|ch||||||147|1iy|mo
+50|ch||||||148|1iz|mo
+51|ch||||||146|1j1|mo
+52|ch||||||148|1j1|mo
+53|ch||||||149|1j1|mo
+54|ch||||||149|1iy|mo
+55|ch||||||149|1j4|mo
+56|ch||||||148|1j5|mo
+57|ch||||||146|1j3|mo
+58|ch||||||144|1j5|mo
+59|ch||||||146|1j5|mo
+60|ch||||||147|1j7|mo
+61|ch||||||145|1j8|mo
+62|ch||||||144|1j9|mo
+63|ch||||||13y|1j9|mo
+65|ch||||||141|1j9|mo
+66|ch||||||143|1j9|mo
+67|ch||||||140|1ja|mo
+68|ch||||||140|1jc|mo
+69|ch||||||142|1jb|mo
+70|ch||||||13t|1j7|mo
+71|ch||||||13r|1j8|mo
+72|ch||||||13p|1j9|mo
+73|ch||||||13o|1jb|mo
+74|ch||||||13o|1je|mo
+75|ch||||||13p|1jg|mo
+76|ch||||||13q|1jd|mo
+77|ch||||||13r|1jd|mo
+78|ch||||||13r|1jf|mo
+79|ch||||||13s|1je|mo
+80|ch||||||13s|1jb|mo
+82|ch||||||13u|1ja|mo
+83|ch||||||13w|1jb|mo
+84|ch||||||13w|1jf|mo
+85|ch||||||13q|1jk|mo
+86|ch||||||13s|1jj|mo
+87|ch||||||13u|1jh|mo
+88|ch||||||13v|1jg|mo
+90|ch||||||13y|1je|mo
+91|ch||||||13n|1je|mo
+92|ch||||||13m|1je|mo
+93|ch||||||13m|1jc|mo
+94|ch||||||13o|1jh|mo
+95|ch||||||13n|1jj|mo
+96|ch||||||13m|1jh|mo
+97|ch||||||13n|1jl|mo
+98|ch||||||13n|1jn|mo
+99|ch||||||13m|1jo|mo
+Bungalowpark De Buitenplaats|ch||||||140|1mk|mo
+Bungalowpark de Hasecamer|ch||||||135|1li|mo
+Chalet (nom non renseigné)|ch|||Voorweg 5a-h9|1759NX||17c|1na|mo
+Chalet (nom non renseigné)|ch||||||13e|1j6|mo
+Chalet (nom non renseigné)|ch||||||1gi|1r9|mo
+Chalet (nom non renseigné)|ch||||||1gu|1qv|mo
+Chalet (nom non renseigné)|ch||||||1fy|1r5|mo
+Chalet (nom non renseigné)|ch||||||1gh|1qk|mo
+Chalet (nom non renseigné)|ch||||||17e|1mk|mo
+Chalet (nom non renseigné)|ch||||||138|1lp|mo
+De Mees|ch|||Op 't Landtweg 13a|1759GJ||11w|1hj|mo
+De Tapuit|ch|||Abbestederweg 26a-16|1759NB||13m|1ke|mo
+Hasecamer & Op t Oog|ch|||Kruisweg 5|1759JA||138|1l1|mo
+Het Puttertje|ch|||De Garnekuul 77|1759JK||139|1kn|mo
+Hoeve Landzicht|ch|||Uitlandseweg 3|1759JG||10a|1lc|mo
+Maison d'hôtes (nom non renseigné)|mh|||Duinvoet 11|1759JT||13d|1iy|mo
+Maison d'hôtes (nom non renseigné)|mh|||Maarten Mooystraat 20|1759XK||11e|1jq|mo
+Maison d'hôtes (nom non renseigné)|mh|||De Gorsen 26|1759XN||11g|1ko|mo
+Maison d'hôtes (nom non renseigné)|mh|||Zeeweg 27|1759GS||11p|1ip|mo
+Maison d'hôtes (nom non renseigné)|mh|||De Riethof 5|1759ND||18t|1nd|mo
+Mon Desir|ch|||Op 't Landtweg 17|1759GJ||11y|1hl|mo
+Octaaf 5|ch|||Kruisweg 4-h5|1759JA||13e|1lf|mo
+Op 't Landtweg 16|ch|||Op 't Landtweg 16|1759GK||11x|1hy|mo
+Op 't Landtweg 29a|ch|||Op 't Landtweg 29|1759GJ||121|1hy|mo
+Op 't Landweg 25|ch|||Op 't Landtweg 25|1759GJ||11y|1hu|mo
+Op t Oog XL1|ch|||Kruisweg 5-h125|1759JA||13a|1ky|mo
+Seinpost 10|ch|||Dorpsweg 23-h10|1759GG||127|1i2|mo
+Seinpost 11|ch|||Dorpsweg 23-h11|1759GG||126|1i2|mo
+Seinpost 12|ch|||Dorpsweg 23-h12|1759GG||126|1i3|mo
+Seinpost 14|ch|||Dorpsweg 23-h14|1759GG||127|1i6|mo
+Seinpost 15|ch|||Dorpsweg 23-h15|1759GG||127|1i7|mo
+Seinpost 2|ch|||Dorpsweg 23-h2|1759GG||12c|1hv|mo
+Seinpost 3|ch|||Dorpsweg 23-h3|1759GG||12b|1hu|mo
+Seinpost 33|ch|||Dorpsweg 23-h33|1759GG||129|1hx|mo
+Seinpost 34|ch|||Dorpsweg 23-h34|1759GG||12a|1hy|mo
+Seinpost 5|ch|||Dorpsweg 23-h5|1759GG||12a|1hz|mo
+Strandpark Roots|ch||||||13d|1j9|mo
+Vakantiepark De Garnekuul|ch||||||135|1ka|mo
+Vakantiepark Roompot Callantsoog|ch||||||13v|1j4|mo
+Vakantiepark Sandepark|ch||||||187|1o2|mo
+Zwanenwater|ch||||||vw|1pm|mo

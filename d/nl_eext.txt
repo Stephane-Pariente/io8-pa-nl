@@ -1,0 +1,7 @@
+@nl_eext|52.9|6.6|nl|Eext
+De Baldwin Hoeve|mh|||Annerweg 9|9463TB||106|12m|o
+Herberg De Eexter Os|mh|||Annerweg 4a|9463TA||12c|123|o
+Hondelhoeve|mh|||Hondelweg 1|9463TG||v2|104|o
+Landhuishotel Restaurant Rikus|h|||Hoofdstraat 10a|9463PC||xi|11d|o
+Eexterkoele|ch||||||12y|14i|mo
+Recreatiepark 't Wit|ch|||'t Wit 1|9463TD||12j|15i|mo

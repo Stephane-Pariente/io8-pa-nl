@@ -1,0 +1,5 @@
+@nl_schaijk|51.6|5.5|nl|Schaijk
+Visschershoeve|mh||13|Pastoor van Winkelstraat 60|5374BK||14i|135|o
+De Buitenhorst|h|||Franse Baan 4|5374RS||xj|13b|o
+Recreatieoord "de Maashorst"|ch||||||10n|tj|mo
+Recreatiepark "de Heidebloem"|ch|||Noordhoekstraat 5|5374SC||xo|17m|mo

@@ -1,0 +1,10 @@
+@nl_gasselte|52.8|6.6|nl|Gasselte
+B&B Huize Cossee|mh||2|Dorpsstraat 25|9462PK||1c1|1hf|o
+B&B De Buren|mh|||Dorpsstraat 6|9462PL||1bo|1gl|o
+Hotel Buxus|h|||Dorpsstraat 35|9462PK||1c8|1hn|o
+Tiedeluk Bed & Breakfast|mh|||Lutkenend 13|9462PN||1bq|1f0|o
+Bungalowpark De Houtwal|ch||||||1g1|1dj|mo
+Bungalowpark Wanderswoud|ch||||||1au|1ks|mo
+De Hondsrug|ch||||||1cu|1bv|mo
+Ravijnzicht|ch||||||1e7|1gb|mo
+Vakantiepark de Kremmer|ch||||||1dh|19v|mo

@@ -1,0 +1,4 @@
+@nl_tynaarlo|52.9|6.4|nl|Tynaarlo
+Hotel De Vriezerbrug|h|||Vriezerweg 20|9482TB||1dv|1ho|o
+Villapark Akenveen|ch|||Zuidlaarderweg 37|9482TV||1f3|1uk|mo
+Villapark Akenveen|ch||||||1fj|1se|mo

@@ -1,0 +1,302 @@
+@nl_zandvoort|52.2|4.4|nl|Zandvoort
+'t Spokeduin|mh||||||1a0|xj|o
+Amsterdam Beach Hotel|h|||Badhuisplein 2|2042JB||1by|z6|o
+Apartment Troelstrastraat|mh||||||1av|zb|o
+Appartement Hogeweg|mh||||||1bf|10a|o
+Appartement Sonnevanck|h||||||1er|10s|o
+Appartementen Zandvoort|mh|||Bakkerstraat 2|||1bs|zg|o
+Appartementen aan den Hogeweg|mh||||||1bg|10c|o
+Attic Room Judy|mh||||||1br|zj|o
+B & B Zandvoort|mh||||||1ba|106|o
+B&B Alderlieste|mh||||||1b4|yt|o
+B&B Bungalow aan Zee|mh||||||1ea|10l|o
+B&B Little Miss Sunshine|mh||||||1cb|zm|o
+B&B Zeespiegel|mh||||||19y|xj|o
+Beach Cottage Zandvoort|mh||||||1ah|yk|o
+Beach View Zandvoort|mh||||||1c4|yx|o
+Beachhouse hotel|h|||Boulevard Barnaart 59E|2041JA||1gi|11n|o
+Beachroom|mh||||||1an|127|o
+Bed & Breakfast Barends|mh||||||1ap|ye|o
+Bell Hotel|h||||||1bl|z1|o
+Betsy Apartments|mh||||||1b2|z3|o
+Bruxless aan Zee|h||||||1e8|10d|o
+Casa Pachamama|mh||||||1at|zf|o
+CenterParcs Strandhotel Zandvoort|h|||Trompstraat 2|2041JB||1e3|10f|o
+De Duintop|mh||||||196|x4|o
+Duinenzee Zandvoort|mh||||||19p|xi|o
+Duynsandt|mh||||||1aj|z6|o
+Eb & Vloed appartementen|mh||||||1b6|zb|o
+El Sol|mh||||||1cl|zv|o
+El Sol 2|mh||||||1bd|yj|o
+Familie Spaanstra|mh||||||1c3|z9|o
+Flair Rooms|mh||||||1ag|12a|o
+Florian Studio's|mh||||||1b3|zb|o
+Fox appartement|mh||||||1be|11i|o
+Guesthouse Zandvoort|mh||||||1aw|yo|o
+Halte 71|mh||||||1ck|10v|o
+Haus am Zee|mh||||||1b7|yu|o
+Hauswirth Appartments|mh||||||1be|106|o
+Het Schuitengat|mh||||||1cl|za|o
+Hotel Anna|h||||||1bm|z0|o
+Hotel Arosa|h|||Hogeweg 48|2042GH||1bd|zu|o
+Hotel Doppenberg|h||||||1bd|zl|o
+Hotel Faber|h|3|||||1cg|11a|o
+Hotel Grand Café XL|h||||||1bt|zy|o
+Hotel Hoogland|h||||||1bb|yy|o
+Hotel Keur|h||||||1cn|10i|o
+Hotel Noordzee|h||||||1bj|z5|o
+Hotel Zeespiegel|h||||||1bg|10g|o
+Hotel de Kust|h||||||1dq|10o|o
+Jacob I|h||||||1ey|10w|o
+Klein Cocarde|mh||||||1be|zb|o
+Life@Sea|mh||||||1bk|yr|o
+Mara|mh||||||1cj|10m|o
+NH Zandvoort|h|||Burgemeester van Alphenstraat 63|2041KG||1f6|115|o
+Odyssee Zandvoort|mh||||||1d4|100|o
+Palace Hotel|h|4|||||1d0|zh|o
+Paradis|h|||Paradijsweg 4|||1ba|zg|o
+Pension & Spa de Watertoren|mh||||||1bf|yl|o
+Pension 't Molentje|mh||||||1cq|108|o
+Pension 't Zeehuis|mh||||||1d5|101|o
+Pension 't Zwanenest|mh||||||1ar|yq|o
+Pension Banning|mh||||||1b0|ze|o
+Pension Blankebil|mh||||||1bk|z3|o
+Pension Brederode|mh|||Brederodestraat 36|2042BG||1b6|zv|o
+Pension De Berenburcht|mh||||||1b4|zw|o
+Pension De Schelp|mh||||||1b3|yd|o
+Pension Eden|mh||||||1b5|ze|o
+Pension Marco|mh|||Kerkstraat 21|2042JD||1bu|zj|o
+Pension Maris|mh||||||1ay|yb|o
+Pension Oranje|mh||||||1bh|101|o
+Pension Rozengaard|mh||||||1av|yr|o
+Pension Schier|mh||||||1bg|100|o
+Pension Sissi|mh||||||1d0|zz|o
+Pension Sixtysix|mh||||||1ce|zr|o
+Pension The Spring|mh||||||1bi|101|o
+Pension Villa Tanahlot|mh||||||1b3|zs|o
+Pension Welsink|mh||||||1aw|z0|o
+Pension Zandvoort|mh||||||1c9|zh|o
+Pension Zandvoort aan Zee|mh||||||1b3|zd|o
+Pension de Grutter|mh||||||1c6|11l|o
+Pension de Meeuw Zandvoort|mh||||||1bd|zx|o
+Pension pitstop|mh||||||1cq|12f|o
+Pension zee & Duinzicht|mh||||||1b5|yk|o
+Penthouse aan Zee|h||||||1eo|10y|o
+Rosie's Apartment|mh||||||1at|yz|o
+Schelvis Apartments|mh||||||1bd|yk|o
+Studio De Laan|mh||||||1ak|13n|o
+Studio Sautille|mh||||||1bk|yr|o
+Sydney residence Hotel|mh||||||1at|11k|o
+Tetterode aan Zee|mh||||||1av|yy|o
+The Sands Hotel|h||||||1cf|zt|o
+Vakantieappartement Sea Gull|h||||||1ee|10l|o
+Villa Terre Panache|mh||||||1az|zk|o
+Welkom-in|mh||||||1cd|zp|o
+Zandvoort Beach Resort|mh||||||1ag|ym|o
+the Palmtree|mh||||||1bb|z8|o
+01|ch|||Zeeweg 97|2051EB||1jo|14n|mo
+02|ch||||||1jp|14p|mo
+03|ch|||Zeeweg 97|2051EB||1jn|14q|mo
+04|ch|||Zeeweg 97|2051EB||1jn|14o|mo
+05|ch|||Zeeweg 97|2051EB||1jl|14p|mo
+06|ch|||Zeeweg 97|2051EB||1jm|14r|mo
+07|ch||||||1jq|14o|mo
+08|ch||||||1jq|14m|mo
+09|ch||||||1jr|14l|mo
+1|ch||||||1fr|11j|mo
+10|ch||||||1jr|14n|mo
+10|ch||||||1fr|11l|mo
+100|ch|||Zeeweg 97|2051EB||1jk|14g|mo
+100|ch||||||1fr|11p|mo
+101|ch|||Zeeweg 97|2051EB||1jl|14i|mo
+102|ch|||Zeeweg 97|2051EB||1jk|14j|mo
+103|ch|||Zeeweg 97|2051EB||1ji|14l|mo
+104|ch|||Zeeweg 97|2051EB||1jh|14l|mo
+105|ch|||Zeeweg 97|2051EB||1ji|14h|mo
+106|ch|||Zeeweg 97|2051EB||1jj|14f|mo
+107|ch|||Zeeweg 97|2051EB||1ji|14g|mo
+108|ch|||Zeeweg 97|2051EB||1ji|14c|mo
+109|ch|||Zeeweg 97|2051EB||1ji|14b|mo
+11|ch||||||1jp|14s|mo
+11|ch||||||1fn|11f|mo
+110|ch|||Zeeweg 97|2051EB||1jh|14e|mo
+111|ch|||Zeeweg 97|2051EB||1jg|14c|mo
+112|ch|||Zeeweg 97|2051EB||1jf|14d|mo
+113|ch|||Zeeweg 97|2051EB||1jg|14f|mo
+12|ch||||||1jp|14t|mo
+12|ch||||||1fl|11e|mo
+13|ch||||||1jo|14u|mo
+13|ch||||||1fm|11e|mo
+14|ch|||Zeeweg 97|2051EB||1jn|14t|mo
+14|ch||||||1fl|11d|mo
+15|ch||||||1fm|11j|mo
+16|ch||||||1fk|11g|mo
+17|ch||||||1jr|14q|mo
+17|ch||||||1fl|11j|mo
+18|ch||||||1fj|11g|mo
+19|ch||||||1fi|11f|mo
+2|ch||||||1fq|11j|mo
+20|ch||||||1js|14p|mo
+20|ch||||||1fj|11e|mo
+21|ch||||||1fk|11d|mo
+22|ch||||||1fh|11g|mo
+23|ch||||||1fg|11e|mo
+24|ch||||||1jp|14x|mo
+24|ch||||||1ff|11e|mo
+25|ch||||||1fh|11d|mo
+26|ch||||||1jo|14x|mo
+26|ch||||||1ff|11c|mo
+27|ch||||||1fh|11b|mo
+28|ch||||||1fg|11i|mo
+29|ch||||||1fe|11e|mo
+3|ch||||||1fp|11h|mo
+30|ch||||||1fd|11g|mo
+31|ch||||||1fd|11h|mo
+32|ch||||||1fe|11j|mo
+33|ch||||||1fg|11k|mo
+34|ch||||||1fi|11i|mo
+35|ch||||||1fi|11k|mo
+36|ch||||||1fg|11o|mo
+37|ch||||||1fe|11l|mo
+38|ch||||||1ff|11o|mo
+39|ch||||||1fe|11n|mo
+4|ch||||||1fo|11i|mo
+40|ch||||||1fh|11p|mo
+41|ch||||||1fh|11q|mo
+42|ch||||||1fi|11m|mo
+43|ch||||||1fk|11o|mo
+44|ch||||||1fl|11l|mo
+45|ch||||||1fj|11k|mo
+46|ch||||||1fm|11m|mo
+47|ch||||||1fl|11o|mo
+48|ch||||||1fn|11o|mo
+49|ch||||||1fn|11m|mo
+5|ch||||||1fm|11l|mo
+50|ch||||||1fk|11p|mo
+51|ch||||||1fk|11r|mo
+52|ch||||||1fm|11s|mo
+53|ch||||||1fn|11v|mo
+54|ch||||||1fp|11v|mo
+55|ch||||||1fq|11w|mo
+56|ch||||||1fr|11w|mo
+57|ch||||||1fl|11q|mo
+58|ch||||||1fn|11s|mo
+59|ch||||||1fn|11p|mo
+6|ch||||||1fo|11j|mo
+60|ch||||||1fo|11p|mo
+61|ch||||||1fo|11s|mo
+62|ch||||||1fp|11t|mo
+63|ch||||||1fp|11r|mo
+64|ch||||||1fr|11o|mo
+65|ch||||||1fp|11o|mo
+66|ch||||||1fq|11u|mo
+67|ch||||||1fq|11s|mo
+68|ch||||||1fr|11u|mo
+69|ch||||||1fr|11s|mo
+7|ch||||||1fo|11l|mo
+70|ch||||||1ft|11y|mo
+71|ch||||||1fs|11y|mo
+72|ch||||||1ft|11v|mo
+73|ch||||||1fu|11y|mo
+74|ch||||||1fv|11y|mo
+75|ch||||||1fw|11y|mo
+76|ch||||||1fx|11x|mo
+77|ch||||||1fs|11s|mo
+78|ch||||||1jv|14n|mo
+78|ch||||||1ft|11r|mo
+79|ch||||||1fu|11u|mo
+8|ch||||||1fp|11k|mo
+80|ch||||||1jt|14o|mo
+80|ch||||||1fu|11q|mo
+81|ch||||||1fv|11v|mo
+82|ch||||||1jw|14m|mo
+82|ch||||||1fx|11w|mo
+83|ch||||||1fy|11v|mo
+84|ch||||||1fy|11s|mo
+85|ch||||||1ju|14l|mo
+85|ch||||||1fz|11u|mo
+86|ch||||||1jt|14m|mo
+86|ch||||||1fz|11r|mo
+87|ch||||||1jt|14k|mo
+87|ch||||||1g0|11s|mo
+88|ch||||||1js|14l|mo
+88|ch||||||1fx|11t|mo
+89|ch||||||1jw|14i|mo
+89|ch||||||1fv|11q|mo
+9|ch||||||1fp|11n|mo
+90|ch||||||1jw|14j|mo
+90|ch||||||1fw|11q|mo
+91|ch||||||1jx|14i|mo
+91|ch||||||1fy|11p|mo
+92|ch||||||1jx|14h|mo
+92|ch||||||1fx|11p|mo
+93|ch||||||1jw|14e|mo
+93|ch||||||1fy|11o|mo
+94|ch||||||1jw|14d|mo
+94|ch||||||1fz|11m|mo
+95|ch||||||1jv|14a|mo
+95|ch||||||1fz|11p|mo
+96|ch||||||1ju|14g|mo
+96|ch||||||1g0|11q|mo
+97|ch||||||1jt|14f|mo
+97|ch||||||1fv|11n|mo
+98|ch||||||1jt|14h|mo
+98|ch||||||1fu|11o|mo
+99|ch||||||1jr|14h|mo
+99|ch||||||1ft|11p|mo
+Aanbeveler Leek|ap||||||1cw|128|mo
+Amsterdam Beach|ap||||||1cm|10o|mo
+Annet's Studio|ap||||||1c5|yu|mo
+Appartement Babette|ap||||||1c4|yu|mo
+Appartement De Zilvermeeuw|ap||||||1bh|z8|mo
+Appartement Die Perle|ap||||||1ay|11p|mo
+Appartement Drommel|ap||||||1d3|100|mo
+Appartement Sea Breeze|ap||||||1c2|z7|mo
+Appartement Seabird|ap||||||1dd|12q|mo
+Appartement Syllies|ap||||||1bn|zd|mo
+Appartement Zonnegloed aan zee|ap||||||1ev|10y|mo
+Appartement in Zandvoort|ap||||||1cb|zn|mo
+Aqua Rose|ap||||||1bp|z0|mo
+Aquarius Apartments|ap||||||1c5|11r|mo
+Bc10house|ap||||||1cc|107|mo
+Beach House Milou|ap|||Brederodestraat 3|||1bd|10u|mo
+Beach House Zandvoort|ap||||||1c5|z3|mo
+Beachhouse @Brederode|ap||||||1av|yq|mo
+Benny's Beachhouse|ch|||Boulevard Paulus Loot 17|2042AD||1bc|yd|mo
+Berrie's Sea View|ap||||||1c5|yu|mo
+Boulevard 5|ap||||||1bn|ym|mo
+Caravanpark de Duinrand|ch|||Boulevard Barnaart 68|2041JA||1ge|124|mo
+Chalet (nom non renseigné)|ch||||||1e5|zv|mo
+Cottage Jacob|ap|||Brederodestraat 5|||1bc|10s|mo
+Dare to be Different|ap||||||1c4|yu|mo
+De Goudsmid|ap||||||1bo|zg|mo
+De Sonnehoeck|ap||||||1d8|105|mo
+Endless Summer Beach|ap||||||1ch|105|mo
+Het Krekeltje|ap|||Van Speijkstraat 17-zh|2041KM||1do|10l|mo
+Hofje van Maas|ap||||||1bd|zj|mo
+Jacob II|ap||||||1ay|11n|mo
+Loft Studios|ap||||||1c1|10b|mo
+Luxury Upstairs & Downstairs Apartments|ap||||||1bo|zh|mo
+Madeleine|ap||||||1cu|zt|mo
+Maison Rue de la Mer|ap||||||1co|10d|mo
+Panoramic Beach Apartment|ap||||||1c4|yv|mo
+Park Zandvoort|ch||||||1ec|12f|mo
+Playa Vista Seaview Beach Apartment|ap||||||1c5|yv|mo
+Princess Yard|ap||||||1ce|104|mo
+STAY Zandvoort aan Zee|ap||||||1d1|10e|mo
+Sea City Family Apartment|ap||||||1bq|ze|mo
+Seaview 15|ap||||||1c4|yv|mo
+Seaview 65|ap||||||1c4|yv|mo
+Seawave|ap||||||1cc|zn|mo
+Studio 28 aan zee|ap||||||1d3|zz|mo
+Studio @Brederode|ap||||||1av|yq|mo
+Studio Bell|ap||||||1cd|zt|mo
+Studio Coastview|ap||||||1c3|yv|mo
+Studio at Sea|ap||||||1c4|yw|mo
+SunnyDay Apartments|ap||||||1bh|za|mo
+Tiles & Waves|ap||||||1c8|yy|mo
+To Be at Zandvoort|ap||||||1cp|109|mo
+West 7|ap||||||1bn|z3|mo
+Zeezout|ap||||||1bo|z9|mo
+Zus aan Zee|ap||||||1cc|zx|mo
+maisondami168|ap||||||190|x1|mo

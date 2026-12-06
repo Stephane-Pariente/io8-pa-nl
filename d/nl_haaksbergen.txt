@@ -1,0 +1,13 @@
+@nl_haaksbergen|52.0|6.5|nl|Haaksbergen
+B&B Benboverijssel|mh|||Goorsestraat 39|7482CB||183|1t5|o
+Bi'j de Watermölle|h|||Watermolenweg 3|7481VL||120|1s6|o
+De Gagel|mh|||Oude Haaksbergerdijk 301|7481ZX||1b5|2fy|o
+De Pepper|mh|||Beckummerweg 48|7482SW||1jg|1rl|o
+De Pol|mh||||||15k|2e0|o
+Den Broam|ah||||||128|2q6|o
+Erve Bruggert|h|||Scholtenhagenweg 46|7481VP||12c|1pg|o
+Chalet (nom non renseigné)|ch||||||1gm|1mu|mo
+Chaletpark 't Markslag|ch|||Markslagweg 1|7481RE||12n|2q3|mo
+Landrijk De Reesprong|ch|||Alsteedseweg 10b|7481RV||127|2lc|mo
+Scholtenhagen|ch||||||14j|1pe|mo
+Vakantiehuis de Bakspieker|ch|||Aaftinksweg 8a|7481VV||11s|1i1|mo

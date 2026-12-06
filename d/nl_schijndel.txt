@@ -1,0 +1,10 @@
+@nl_schijndel|51.5|5.3|nl|Schijndel
+Bed & Breakfast de Venushoek|mh||5|Venushoek 24|5481VM||ug|10v|o
+B&B De Steegsche Hoeve|mh||2||||107|163|o
+B&B Lux|mh|||Boschweg 34|5481EG||yh|yw|o
+Weibos B&B Camperplaats|mh|||Pastoor van Vroonhovenstraat 3A|5482VA||x8|18j|o
+Chalet (nom non renseigné)|ch||||||135|xz|mo
+Chalet (nom non renseigné)|ch||||||12p|xf|mo
+Chalet (nom non renseigné)|ch||||||128|xw|mo
+Chalet (nom non renseigné)|ch||||||12c|yi|mo
+Chalet (nom non renseigné)|ch||||||12o|y4|mo

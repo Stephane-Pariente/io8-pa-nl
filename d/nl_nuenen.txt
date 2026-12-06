@@ -1,0 +1,6 @@
+@nl_nuenen|51.3|5.4|nl|Nuenen
+'t Kamerven|mh||2|Lieshoutseweg 4A|5674RL||1hp|1b1|o
+Auberge Vincent|h|||Park 69|5671GC||1c9|158|o
+Hof van Olen|h|||Olen 24|5674PJ||1r0|12a|o
+Juroba|mh|||Rullen 2|5674PC||1jt|17g|o
+Gastenverblijf De Blije Big|ch||||||1gs|sl|mo

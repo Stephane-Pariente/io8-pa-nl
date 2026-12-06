@@ -1,0 +1,30 @@
+@nl_ermelo|52.1|5.4|nl|Ermelo
+De Aalbertshoeve|mh|||Nijkerkerweg 65|3853NV||1ft|1c9|o
+De Kapershoeve|mh|||Telgterweg 253|3853NJ||1ir|1gk|o
+Dichtbij|mh|||Prinsesselaan 4|3851XN||1k7|1s2|o
+ForRest Suites|mh||||||1p1|1gx|o
+Heerlickheijd Van Ermelo|h|||Staringlaan 1|3852LA||1m8|1sx|o
+Hei & Bosch|mh|||Koningsweg 202|3852NB||1b5|2nc|o
+Het Beste Boeren Bed|mh||||||1e3|1fg|o
+Het Roode Koper|h|||Jhr. Dr. C.J. Sandbergweg 82|3852PV||1lc|2ex|o
+Hoeve Kindergoed|mh|||Nijkerkerweg 47|3853NT||1fy|1dk|o
+Hut van Cartouche|mh|||Garderenseweg 210A|||19f|2by|o
+Leuvenhorst|mh||||||1o0|1tu|o
+Logeren aan de Brink|mh||||||1ov|1jg|o
+Bos en Weide|ch||||||1mx|1n2|mo
+Bospark De Tonnenberg|ch|||Tonnenberg 51|3852PC||1cn|2bd|mo
+Bungalowpark "Alco"|ch|||Horsterweg 165|3853JB||1lt|1i1|mo
+Bungalowpark "Coenravi"|ch|||Looweg 15|3853JV||1le|1ir|mo
+Bungalowpark "Timar-imor"|ch|||Horsterweg 147|3853JB||1lk|1ig|mo
+Bungalowpark De Witte Burghten|ch||||||1np|1uo|mo
+De Breehorst|ch|||Watervalweg 162|3853PT||1fh|1il|mo
+De Zwaluw|ch|||Nieuwelaan 17|3852NC||1cu|1qb|mo
+De paalberg H37a|ch|||Drieërweg 125|||1gy|1zw|mo
+Horsterland Chaletpark|ch||||||1kx|1kg|mo
+Kantoor Bungalows De Toverberg|ch||||||1f0|1xf|mo
+Natuurhuisje Veluwe|ch|||Oude Nijkerkerweg 111-14|3853JN||1mh|1ld|mo
+Park Sneeuwwitje|ch||||||1la|1jt|mo
+Recreatiepark De Paalberg|ch|||Drieërweg 125|3852MA||1gl|1zx|mo
+Vacantieoord "Dennenhorst"|ch|||Zeeweg 9|3853LJ||1lw|1ha|mo
+Vereniging Bungalowpark 't Loo|ch|||Kawoepersteeg 26|3853LG||1lc|1ia|mo
+Vrijrijck|ch|||Tonnenberg 53|3852PC||1d1|2b9|mo

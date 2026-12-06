@@ -1,0 +1,4 @@
+@nl_wijlre|50.7|5.7|nl|Wijlre
+B&B Villare|mh||6|Wielderdorpstraat 18A|6321AD||111|1hx|o
+Vijfbundershof|mh||3|Vijfbundersweg 1|6321RC||13q|1hv|o
+'t Leienhoes|mh||||||104|1j3|o

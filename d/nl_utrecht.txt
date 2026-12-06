@@ -1,0 +1,75 @@
+@nl_utrecht|51.9|4.9|nl|Utrecht
+NH Utrecht|h||276|Jaarbeursplein 24|3521AR||1gs|1l6|o
+Hampton by Hilton Utrecht Central Station|h|3|193|Boven Catharijnepoort 4|3511WN||1h5|1n5|o
+Bastion Hotel Utrecht|h|4|146|Mauritiuslaan 1|3526LD||17w|1lh|o
+Crowne Plaza Utrecht Central Station|h|4|142|Catharijne Esplanade 13|3511WK||1h5|1n6|o
+Leonardo Hotel Utrecht City Centre|h|4|90|Vredenburg 14|3511BA||1hm|1nq|o
+2L De Blend|h||70|Vleutensevaart 100|3532AD||1i5|1ec|o
+The Hunfeld|h||35|Mariaplaats 4|3511LH||1gq|1ok|o
+The Nox|h||23|Keistraat 8|3512HV||1he|1px|o
+Daen's Hotel|h||4|Minrebroederstraat 1|3512GS||1hg|1p7|o
+In de Pastorie|mh||2|Draaiweg 42|3515EM||1jt|1o6|o
+Anne&Max Boutique Hotel|h|||Domstraat 4|3512JB||1h8|1pt|o
+B&B Always Good|mh|||Tolsteegsingel 33|3582AH||1ek|1qy|o
+B&B De Klinkende Munt|mh|||Leidsekade 108|3531HC||1ga|1ih|o
+B&B Gregorius|mh|||Nieuwegracht 21|3512LC||1gk|1q7|o
+B&B Grietstraat|mh|||Grietstraat 11|3514VH||1j1|1q3|o
+B&B Hartje Utrecht|mh|||Oudegracht aan de Werf 378-BS|3511PK||1f4|1q0|o
+B&B Hugo de Groot|mh|||Hugo de Grootstraat 5|3581XR||1fv|1rx|o
+B&B Limes Oudwijk|mh|||Van Alphenstraat 42-BS|3581JD||1h2|1ub|o
+B&B Oudegracht|mh|||Oudegracht 360|3511PN||1fb|1q0|o
+B&B Vechtoever|mh|||Vechtoever 33|3555SX||1oz|1dh|o
+B&B de Buitenhof|mh|||Enghlaan 4|3543BD||1ki|10f|o
+BUNK Hotel Utrecht|h|||Catharijnekade 9|3511RT||1hs|1ms|o
+Bed & Breakfast Aan de vaartsche rijn|mh|||Abraham Keerstraat 12|3523KM||1b2|1of|o
+Bed and Breakfast Leidsche Rijn|mh|||Utrechtseweg 53|3544NA||1jb|12m|o
+Carlton President|h|||Floraweg 25|3542DX||1pd|12e|o
+Chambres-en-Ville|mh|||Zuilenstraat 1A|3512NA||1fw|1qa|o
+City Center Lodge Utrecht|h|||Wittevrouwensingel 37|3581GD||1i1|1r2|o
+Conscious Hotel|h|||Oudegracht 245|3511NL||1g1|1pj|o
+Court Hotel City Centre Utrecht|h|||Korte Nieuwstraat 14|3512NM||1gk|1pu|o
+D&D Shortstay|mh|||Wolter Heukelslaan 68|3581SV||1hp|1u4|o
+Dales|mh|||Oudegracht aan de Werf 244|||1g5|1pm|o
+Dales Gast-en-Verblijf|mh|||Lange Nieuwstraat 22|3512PH||1g7|1q1|o
+Elsa's Home|mh|||Lessinglaan 100|3533AZ||1g8|1ey|o
+Eye Hotel|h|||Wijde Begijnestraat 1|3512AW||1ib|1pn|o
+Fort aan de Klop|mh|||1e Polderweg 4|3563MC||1ox|1gg|o
+Grand Hotel Karel V|h|||Geertebolwerk 1|3511XA||1g7|1om|o
+Hello B&B|mh|||Herenweg 28|3513CE||1im|1m4|o
+Holiday Inn Express|h|||Van Deventerlaan 10|3528AE||1b8|1cv|o
+Holland Lodge|h|2||Prinses Margrietstraat 5|3554GA||1mu|1h5|o
+Hotel Beijers|h||||||1h5|1q4|o
+Hotel CHAO|mh|||Oude Pijlsweerdstraat 72|3513GL||1k1|1lx|o
+Hotel Domstad|h|||Parkstraat 5|3581PA||1gx|1rn|o
+Hotel Mitland|h|||Ariënslaan 1|3573PT||1j4|1vw|o
+Hotel Museumkwartier Utrecht|h|||Oudegracht 399|3511PH||1et|1pt|o
+Hotel Oorsprongpark|h|2||F.C. Dondersstraat 12|3572JH||1ij|1u8|o
+Houseboat Harmony|mh|||Vechtdijk 318|3563MD||1nm|1ip|o
+Ibis Utrecht|h|||Bizetlaan 1|3533KC||1en|1g8|o
+Inntel Hotels Utrecht Centre|h|||Smakkelaarshoek 24|3511EC||1ha|1ma|o
+La Perle|mh|||Twijnstraat 69|3511ZJ||1em|1q3|o
+MUZE Hotel|h|||Tolsteegsingel 34|3582AH||1ej|1qy|o
+Maliehotel|h|||Maliestraat 2|3581SL||1hz|1tp|o
+Mother Goose Hotel|h|||Ganzenmarkt 26|3512GE||1hh|1p1|o
+Moxy|h|||Helling 1|3523CB||1db|1pp|o
+NH Centre Utrecht|h|||Janskerkhof 10|3512BL||1hm|1ps|o
+Park Plaza Hotel|h|||Westplein 50|3531BL||1h7|1lf|o
+Petit Beijers|h||||||1h1|1p9|o
+Star Lodge Hotel|h|||Biltsestraatweg 92|3573PS||1j4|1y0|o
+Stayokay Utrecht Centrum|ah|||Neude 5|3512AD||1hq|1ou|o
+Strowis|ah|||Boothstraat 8|3512BW||1i3|1pq|o
+Student Hostel|ah|||Lucasbolwerk 4|3512EG||1hn|1qu|o
+Suite Dreams|mh|||Burgemeester Reigerstraat 73|3581KN||1gh|1tu|o
+The Anthony Hotel|h|||Kanaalstraat 197|3531CG||1h4|1ij|o
+The Happiness Place|mh|||Lange Lauwerstraat 14|3512VJ||1if|1ob|o
+Van der Valk Hotel Utrecht|h|||Winthontlaan 4|3526KV||18q|1ls|o
+van Haver tot Gracht|mh|||Haverstraat 35|3511NB||1ga|1p2|o
+Domstad Resort|ch|||Ariënslaan 5|3573PT||1jq|1ww|mo
+Lodge 1|ch||||||1c6|1vm|mo
+Lodge 2|ch||||||1c3|1vj|mo
+Lodge 3|ch||||||1c1|1vk|mo
+Lodge 4|ch||||||1bx|1vi|mo
+Lodge 5|ch||||||1bw|1vd|mo
+Lodge 6|ch||||||1bu|1vg|mo
+Lodge 7|ch||||||1bt|1vc|mo
+Utrecht City Apartments|ap|||Weerdsingel O.Z. 10|3514AA||1io|1ob|mo

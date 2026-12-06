@@ -1,0 +1,3 @@
+@nl_wezep|52.3|5.8|nl|Wezep
+Hoeve op Vollenhof|mh|||Vollenhofsweg 3|8091PH||19k|17r|o
+Vollenhof|ch||3|Zuiderzeestraatweg 417|8091PA||19n|17k|mo

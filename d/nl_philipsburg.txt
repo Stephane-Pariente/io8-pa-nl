@@ -1,0 +1,24 @@
+@nl_philipsburg|17.9|-63.2|nl|Philipsburg
+Sea View Beach|h|2|42|Front Street 85C|||yg|16g|o
+Alicia's Inn|mh|||Back Street|||yg|179|o
+Belair Beach Hotel|h||||||x6|123|o
+Bute Hotel|mo||||||109|144|o
+Caribbean Hotel|h|||Front Street 102|||yp|15z|o
+Coral Beach Club|h||||||16h|1eq|o
+Divi Little Bay Beach Resort|h||||||ww|12u|o
+Holland House Beach Hotel|h|||Front Street|||y6|175|o
+Horizon View Beach Hotel|h|||Front Street 49|||y7|171|o
+JW Marriott Sint Maarten Beach Resort and Spa|h||||||157|1el|o
+Kary's Guest House|mh|||Back Street 190|||yz|14u|o
+Lakes Guest House|h|||A.T. Illidge Road|||12d|154|o
+Lama Guest House|mh|||E. Camille Richardson Street|||yn|17d|o
+Lucy's|mh|||Back Street|||y5|17s|o
+Oyster Bay Beach Resort|h||||||16l|1ff|o
+Pasanggrahan Royal Guest House|mh|||Front Street|||xv|17l|o
+Princess Heights|h||||||15g|1e8|o
+Sea Palace Resort Hotel|h|||Voorstraat 147|||yn|15o|o
+Tamarind|h||||||ve|18z|o
+The Villas on Great Bay|h|||Front Street|||yo|14n|o
+Calinago Friendly Family SXM|ch|||Voorstraat 103|||yj|167|mo
+Hôtel (nom non renseigné)|h|||Boardwalk Boulevard|||xu|17m|mo
+Hôtel (nom non renseigné)|h|||Pomp Street|||ym|15m|mo

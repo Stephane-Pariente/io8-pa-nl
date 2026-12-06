@@ -1,0 +1,121 @@
+@nl_kralendijk|12.0|-68.5|nl|Kralendijk
+Casa Mantana Bonaire|mh||5|Kaya Finlandia 10|||13u|1qu|o
+Kas Des|h||3|Kaya Sirena|||18j|1q7|o
+Auriga Ecolodge|mh||||||170|24s|o
+Back to Basic Bonaire|h|||Subi Blanku 14|||1j6|1sn|o
+Bed Brood Bonaire|mh||||||1rv|1pp|o
+Bellafonte Luxury Oceanfront Hotel|h|||EEG Boulevard 10|||zs|1nj|o
+Black Durgon Inn|h||||||1e2|1lj|o
+Bruce Bowker's Carib Inn|h|||Julio A Abraham Boulevard|||13j|1qd|o
+Bubbles Villa|mh|||Kaya Breda 40|||1dd|1mr|o
+Cari|mh||||||1a4|1wa|o
+Carribean Chillout Apartments|h||||||11z|1t9|o
+Central Hotel|h|||Kaya L.D. Gerharts|||16a|1qe|o
+Coco Loco|mh|||Lima 73|||yk|1o7|o
+Coco Palm Garden and Casa Oleander|mh|||Kaya Ir. Randolph Statius van Eps|||yr|1nn|o
+Comfort Resort Bonaire|h||||||12a|1sl|o
+Coral Paradise Resort|h|||Kaya Gob. N. Debrot 107|||1c4|1mt|o
+Corallium Hotel & Villas|h|||Kaya International 2|||127|1rp|o
+Delfins Beach Resort|h|||Punt Vierkant 44|||vy|1l8|o
+Den Laman Condominiums|h|||Bulevar Gob. N. Debrot 77|||1ak|1n6|o
+Divi Flamingo Beach Resort & Casino|h|||Julio A Abraham Boulevard 40|||13y|1qb|o
+Djambo Apartments|h||||||13o|1r0|o
+Eco Lodge Washikemba|h||||||19g|24l|o
+GOOOD Resort Bonaire|h|||Kaya Turkesa 3|||1gx|1p5|o
+Hakuna Matata|mh|||Kaya Gob. N. Debrot 168|||1eg|1lg|o
+Hamlet Oasis Resort|h||||||1ce|1ml|o
+Harbour Village Apartment|h||||||19j|1nf|o
+Hippie Holidays|mh|||La Palma 57|||y3|1ql|o
+Hotel Bonaire Inn|h||||||16i|1r9|o
+Kas Bonchi|h|||EEG Boulevard|||yy|1n5|o
+Kas ChuChubi|mh|||Kaya Finlandia 8b|||13w|1qu|o
+Kas Hamaka|mh|||Kaya Playa Lechi|||180|1p1|o
+Kas Iguana|h|||Punt Vierkant|||w7|1lg|o
+Kunuku Arawak|h||||||1sq|1on|o
+Lizard Boutique Hotel|h|||Kaya America 14|||187|1po|o
+Lobby Eden Beach Resort|h|||Bulevar Gob. N. Debrot 73|||19r|1n7|o
+Playa Coco|mh|||Kaya Gob. N. Debrot 139|||1du|1ll|o
+Plaza Beach Resort|h|||Julio A Abraham Boulevard|||124|1qk|o
+Puur Bonaire|h|||Kaya Saturnus 22|||y5|1mv|o
+Resort Bonaire|h||||||xb|1m4|o
+Sabal Palm 50|h|||Sabal Palm 50|||yh|1pa|o
+Sand Dollar|h||||||1az|1n4|o
+Seadonkey Lodge|mh|||Kaya Tauro 7|||xz|1ni|o
+Seaside Apartments|h|||Bulevar Gob. N. Debrot|||18g|1os|o
+Senses Boutique Hotel and Apartments|h|||Kaya J.N.E. Craane 24|||16t|1pn|o
+Sonrisa Boutique Hotel|h|||Kaya Finlandia|||141|1qx|o
+Stay and Dive|h|||Kaya Noorwega 1|||13t|1ql|o
+Sun Rentals Bonaire|h||||||16x|1po|o
+Sunset Beach Lodges|h||||||ua|1lw|o
+The Bonairian|h|||EEG Boulevard 2|||102|1nq|o
+The Lodge|h|||Kaya Inglatera|||13n|1qm|o
+Villa Alcyone Bonaire|h||||||yr|1pf|o
+Villa Cassiopeia|h|||Kaya International 90|||11x|1r9|o
+Villa Popchi|h|||EEG Boulevard 30|||z7|1na|o
+One Ocean Bonaire|ap||3|Kaya Gob. N. Debrot 161|||1ef|1lb|mo
+Bonaire Sea View Apartments|ap||2|Kaya Jasinto 2|||1gb|1pw|mo
+Angelfish Studio|ch|||Hamlet Oasis 27|||1cj|1md|mo
+Appartement touristique (nom non renseigné)|ap|||Kaya Tre 4|||140|1ur|mo
+Appartement touristique (nom non renseigné)|ap|||Sur Salinja 69|||19b|1pk|mo
+Appartement touristique (nom non renseigné)|ap|||La Palma 37|||y8|1qf|mo
+Appartement touristique (nom non renseigné)|ap||||||xc|1mc|mo
+Appartement touristique (nom non renseigné)|ap||||||yq|1n8|mo
+Bahada di Solo Bonaire|ch|||Kaya Den Haag 39|||1ey|1lg|mo
+Batalha|ap|||Kaya Timbal 11|0000||13p|1uu|mo
+Belnem House Bonaire|ap|||EEG Boulevard 7|||z8|1ng|mo
+Bloozz Appartementen|ap||||||yo|1n7|mo
+Blou Blou Apartments|ch|||Kaya Shiki 4|||wq|1mb|mo
+Bonaire Oceanfront Apartments|ap|||Kaya J.N.E. Craane|||16x|1pl|mo
+Caraibas|ch|||EEG Boulevard 73|||y1|1mp|mo
+Casa Chibi Chibi|ch|||Makambaplein 26|||17n|1qd|mo
+Casa Kokolichi|ch|||Makambaplein 28|||17j|1qc|mo
+Casa Lora|ch|||Makambaplein 24|||17p|1q8|mo
+Casa Mark|ch|||Makambaplein 2|||17s|1q5|mo
+Casa Papaya|ch|||Sur Salinja 33|||19l|1pm|mo
+Casa Peces|ch|||Makambaplein 19|||17m|1q7|mo
+Casa Prikichi|ch|||Makambaplein 14a|||17e|1qa|mo
+Casa Turquesa|ch|||Makambaplein 22a|||17p|1q3|mo
+Chalet (nom non renseigné)|ch||||||1il|1kw|mo
+City Inn|ap||||||17f|1pj|mo
+Dive Hut Resort|ap|||Kaya Dialma 12|||18k|1ox|mo
+Friendlyhomes apartment|ap|||Julio A Abraham Boulevard 4-42|||12a|1qv|mo
+Hôtel (nom non renseigné)|h||||||13z|1r9|mo
+Hôtel (nom non renseigné)|h|||Kaya Jean B F Vitte|||17k|1pk|mo
+Hôtel (nom non renseigné)|h||||||11x|1q7|mo
+Hôtel (nom non renseigné)|h||||||12l|1qj|mo
+Isla penthouse & garden apartments Bonaire|ap||||||z3|1nh|mo
+JK House|ch||||||1im|1ly|mo
+Kas Bon Aire|ap|||Kaya Zircon 4|||1f7|1po|mo
+Kas Chardonnay|ch||||||1rs|1p8|mo
+Kas Cocita|ch|||Sur Salinja 35|||19o|1pm|mo
+Kas Dadel|ch|||Kaya Proud|||18x|1ou|mo
+Kas Kadushi|ch|||Sur Salinja 14|||19r|1pi|mo
+Kas Kokki|ch||||||187|1ow|mo
+Kas Koral|ch|||Makambaplein 3|||17r|1q8|mo
+Kas Mardia|ch|||Sur Salinja 19|||19o|1pp|mo
+Kas Merlot|ch||||||1rs|1p0|mo
+Kas Noni|ch|||Kaya Proud|||18y|1ot|mo
+Kas Pride|ch|||Sur Salinja 13|||19r|1pg|mo
+Kas di Kunuku|ch||||||1if|1lz|mo
+Las Palmitas|ap||||||yq|1nj|mo
+Lime Inn|ap||||||1dc|1qp|mo
+Maison d'hôtes (nom non renseigné)|mh|||México 110|||1an|1ur|mo
+Oasis Guesthouse Bonaire|ap|||Kaya Scorpio 17|||xo|1ne|mo
+Palm Tree|ch|||Makambaplein 13|||17e|1qc|mo
+Pelican Reef|ap||||||190|1o0|mo
+Portobello Apartments|ap|||Bulevar Gobernador Nicolaas Debrot 60|||1a1|1nv|mo
+Rancho Mal Macho|ap|||Kaminda Gurubu 10|||1ef|1sg|mo
+Treasure By The Sea|ch|||Kaya Gob. N. Debrot 7ABC|||181|1p4|mo
+Villa Bonaire|ch|||Kaya Safiro|||1h5|1o8|mo
+Villa Carina Apartments|ap|||EEG Boulevard 81|||xv|1mg|mo
+Villa Chuchubi|ch|||Makambaplein 21|||17n|1q2|mo
+Villa Ganshi|ap||||||191|1nz|mo
+Villa Gemini|ch||||||1ki|1gk|mo
+Villa Kokopelli|ch||||||1kh|1gf|mo
+Villa La Brisa|ch||||||1kk|1gc|mo
+Villa Oceane|ch||||||1ka|1gl|mo
+Villa Pulpoloco|ch||||||1kg|1gk|mo
+Villa Vista Blue|ch||||||1k9|1gr|mo
+Villa Vos|ch|||Kaya Playa Lechi|||18g|1op|mo
+Viva Bonaire|ch|||Kaya Den Haag 37|||1ep|1ll|mo
+Woodz|ch||||||1f1|1le|mo

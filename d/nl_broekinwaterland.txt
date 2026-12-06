@@ -1,0 +1,9 @@
+@nl_broekinwaterland|52.3|4.8|nl|Broek in Waterland
+Slapen bij Jesse|mh||2|Parallelweg 7|1151BS||11a|1j0|o
+Bed in Broek|mh|4|1||||123|1h6|o
+De kleine Walvis|mh|||Zuideinde 8A|1151CP||10t|1iy|o
+Inn on the Lake|mh|5||Kerkplein 11|1151AH||11q|1hs|o
+Appartement touristique (nom non renseigné)|ap|||Woudweeren 14|1151AV||110|1g8|mo
+Bungalow dicht bij Amsterdam|ap|||Noordmeer|||12z|1ff|mo
+Maison d'hôtes (nom non renseigné)|mh|||Buitenweeren 2|1151BG||11u|1in|mo
+Maison d'hôtes (nom non renseigné)|mh|||Molengouw 34B|1151CJ||10m|1kl|mo

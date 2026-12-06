@@ -1,0 +1,6 @@
+@nl_biervliet|51.2|3.5|nl|Biervliet
+Bed & Breakfast 't Gemeentehuis|mh|||Markt 10|4521BN||zw|1ge|o
+De Gentsche Poort|h|3||Gentsestraat 94|4521AN||yq|1fm|o
+KerkHotel Biervliet|h|||Noordstraat 46|4521BX||10u|1gb|o
+Chalet (nom non renseigné)|ch||||||wm|1r1|mo
+Village Scaldia|ch||||||1bs|17p|mo

@@ -1,0 +1,8 @@
+@nl_staphorst|52.5|6.0|nl|Staphorst
+G.H. Luten-Kloeze|mh||1|Schotsweg 1a|7951NP||17f|22e|o
+B&B aan het Staphorsterbos|mh|||Schotsweg 12a|7951NP||12o|24w|o
+Boerderij Eben Haëzer|mh|||Postweg 2|7951KT||16p|xe|o
+De Klepper|mh|||Lankhorsterweg 45|7951PN||1de|1qj|o
+Schotsland|mh|||Schotsweg 15a|7951NP||15d|238|o
+De Vossenburcht|ch||||||16w|2c1|mo
+Natuurpark De Witte bergen|ch||||||16u|2b0|mo

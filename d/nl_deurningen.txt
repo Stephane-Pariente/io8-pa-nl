@@ -1,0 +1,5 @@
+@nl_deurningen|52.1|6.7|nl|Deurningen
+B&B Sniedershof|mh||3|Deurningeresweg 4-RC02|7561PW||1i9|18h|o
+Erve Hulsbeek|h||||||1lx|1g3|o
+Frans op den Bult|h|||Hengelosestraat 6A|7561RT||1fd|16y|o
+Villapark Eureka|ch|||Beldhuismolenweg 8|7562PC||1le|1bb|mo

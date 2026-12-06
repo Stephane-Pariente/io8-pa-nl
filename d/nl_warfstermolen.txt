@@ -1,0 +1,3 @@
+@nl_warfstermolen|53.2|6.1|nl|Warfstermolen
+Logement Doosje|mh|||Ooster-Nieuwkruisland 1|9852TE||tx|11v|o
+The Middle of Nowhere|mh|||Ooster-Nieuwkruisland 6A|9852TE||tz|zf|o

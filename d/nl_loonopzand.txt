@@ -1,0 +1,8 @@
+@nl_loonopzand|51.5|4.9|nl|Loon op Zand
+Kampeerboerderij Land van Kleef|ah||12|Land van Kleef 6C|5175BT||10y|1dk|o
+B&B Het Voorhuis|mh|||Kasteellaan 1|5175BC||z6|1c1|o
+B&B de Giechelaar|mh|||Kloosterstraat 21|5175BG||zf|1cy|o
+Binnenheide|ah|||Loonse Molenstraat 49|5175PS||z0|1it|o
+De Duikse Hoef|mh|||Duiksehoef 8|5175PG||12g|145|o
+Kuijpershoefke|ah|||Land van Kleef 6B|5175BT||10y|1dq|o
+Manege Van Loon|h|||Kloosterstraat 119|5175PB||zr|1ge|o

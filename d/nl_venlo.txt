@@ -1,0 +1,19 @@
+@nl_venlo|51.2|6.0|nl|Venlo
+Campanile Venlo|h|3|50|Noorderpoort 5|5916PJ||1hh|1cw|o
+B&B De Burgemeester Venlo|mh||1||||1ax|1du|o
+American|h|||Keulsepoort 14|5911BZ||1ac|1bj|o
+Bovenste Molen|h|||Bovenste Molenweg 12|5912TV||15i|1cq|o
+Guest House Rozenkrans|mh||||||1ce|1dm|o
+Hotel Maashof Venlo|h||||||1c3|x6|o
+Hotel Puur|h|3||Parade 7A|5911CA||1b5|1bj|o
+Hotel Venlo|h|||Nijmeegseweg 90|5916PT||1i6|1c8|o
+Hotel paparazzi|h|||Eindhovenseweg 2|5912AB||1ab|1a1|o
+Inn d'n Acht|mh|||Helbeek 8|5911CX||1c6|1ce|o
+Milk|mh|||Parade 64|5911CE||1ar|1bd|o
+Mr. Jigs|h|||Keulsepoort 16|5911BZ||1ab|1bk|o
+New Park Edition|mh|||Wilhelminapark 10|5911ED||1ch|1bw|o
+Op de Burg|mh|||Burgemeester van Rijnsingel 18|5913AN||1ad|1cf|o
+Pelgrimshoes Genooierhof|mh|||Sint Urbanusweg 75|5914CA||1gl|1a5|o
+Theaterhotel Venlo|h|||Maaspoortpassage 1|5911HC||1bd|1ar|o
+Valuas|h|||Sint Urbanusweg 11|5914CA||1du|1ad|o
+Wilhelmina|h|||Kaldenkerkerweg 1|5913AB||19z|1c0|o

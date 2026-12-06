@@ -1,0 +1,5 @@
+@nl_santpoortnoord|52.3|4.5|nl|Santpoort-Noord
+Bastion Hotel Haarlem Velsen|h|3|87|Vlietweg 20|2071KW||yu|14x|o
+Hotel de Weyman|h|||Hoofdstraat 248|2071EP||zj|13w|o
+Stayokay Haarlem|ah||||||vn|12w|o
+Hôtel (nom non renseigné)|h||||||115|yt|mo

@@ -1,0 +1,5 @@
+@nl_winterswijkratum|51.8|6.6|nl|Winterswijk Ratum
+De Balkende Ezel|mh||3||||1kn|1b7|o
+B & B Berendsen|mh|||Wesselerweg 5a|7106CA||1bf|1gp|o
+B&B de Borg|mh|||Rotweg 8|7106EA||1cc|1fc|o
+Masterveld|ah|||Veldboomweg 13|7106CG||1ir|1js|o

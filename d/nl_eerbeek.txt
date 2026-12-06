@@ -1,0 +1,6 @@
+@nl_eerbeek|51.9|5.9|nl|Eerbeek
+Priesnitzhoeve|mh||2||||1bd|1dq|o
+Bosranda|mh|||Harderwijkerweg 9|6961GG||1k4|140|o
+Hotel Huis Te Eerbeek|h|||Professor Weberlaan 1|6961LX||1m1|1bo|o
+BnB Hoeve Nooitgedacht|ch|||Professor Weberlaan 4|6961LX||1li|1em|mo
+Landal Coldenhove|ch|||Boshoffweg 6|6961LD||1go|106|mo

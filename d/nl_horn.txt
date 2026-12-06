@@ -1,0 +1,4 @@
+@nl_horn|51.1|5.8|nl|Horn
+Bed & Breakfast Woonboerderij fam. Peters|mh||||||ue|15y|o
+Hoeve Heidonk|mh|||Napoleonsweg 1|6085NT||v0|wi|o
+Hotel-Restaurant De Abdij|h||||||ts|15c|o

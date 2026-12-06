@@ -1,0 +1,6 @@
+@nl_vries|52.9|6.4|nl|Vries
+B&B nr.15|mh|||Nieuwe Rijksweg 15|9481AN||1cy|1dt|o
+Bed & Breakfast 't Voorhuis|mh||||||14r|14y|o
+Bed & Breakfast Hooghof|mh||||||166|148|o
+De kop van Drenthe|mh|||Asserstraat 5|9481BM||1bq|1dk|o
+Wapen van Vries|h|||Oude Rijksweg 1|9481BD||1dk|1dc|o

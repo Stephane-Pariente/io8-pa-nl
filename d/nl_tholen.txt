@@ -1,0 +1,4 @@
+@nl_tholen|51.4|4.1|nl|Tholen
+Hotel De Ram|h||||||11y|1eq|o
+Hotel Tholen|h|||Kaaij 2|4691EE||10s|ya|o
+Hotel Zeeland|h|||Kaaij 6|4691EE||10r|ya|o

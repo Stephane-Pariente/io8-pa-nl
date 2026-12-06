@@ -1,0 +1,7 @@
+@nl_zoetermeer|51.9|4.3|nl|Zoetermeer
+De Vlaming|mh||1|Vlamingstraat 63|2713RV||180|1gi|o
+B&B De Koepeltjes|mh|||Gooiland 11|2716BP||166|18k|o
+Bastion Hotel Zoetermeer|h|3||Zilverstraat 6|2718RL||145|1kd|o
+Golden Tulip|h|4||Kinderen van Versteegplein 18|2713HB||15d|1do|o
+NH Zoetermeer|h|||Danny Kayelaan 20|2719EH||14l|1d3|o
+Palensteinerhof Bed & Breakfast|h|||Zegwaartseweg 42|2722PP||175|1n3|o

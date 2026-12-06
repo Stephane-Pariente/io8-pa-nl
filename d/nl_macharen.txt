@@ -1,0 +1,4 @@
+@nl_macharen|51.7|5.4|nl|Macharen
+B&B "De Oude Pastorie"|mh|||Kerkstraat 2|5367AG||sx|14g|o
+B&B "Het Voorhuis"|mh||||||u2|17n|o
+B&B De Overlaet|mh|||Hoogoordstraat 5|5367ND||s4|11a|o

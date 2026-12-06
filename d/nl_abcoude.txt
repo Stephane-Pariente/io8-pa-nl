@@ -1,0 +1,6 @@
+@nl_abcoude|52.1|4.8|nl|Abcoude
+Abbey Abcoude|h|||Amsterdamsestraatweg 3|1391AA||1by|1c4|o
+Boutique Hotel de Witte Dame|h|||Stationsplein 3|1391GS||1c4|1ef|o
+Hotel Abcoude|h|||Kerkplein 7|1391GJ||1bs|1ce|o
+Hotel Cafe Restaurant Koekenbier|h|||Hoogstraat 13|1391BP||1bn|1ci|o
+Parkhotel Abcoude|h|||Hoogstraat 18|1391BT||1bk|1cg|o

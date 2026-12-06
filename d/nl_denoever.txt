@@ -1,0 +1,12 @@
+@nl_denoever|52.7|4.9|nl|Den Oever
+De Gest|mh|||Gesterweg 22|1779EH||1ro|yr|o
+Villa Nieuwland|h|||Gemeenelandsweg|||1so|ub|o
+Waddenzee|mh||||||1tk|10s|o
+Chalet (nom non renseigné)|ch||||||1ji|xd|mo
+Forest Cabin|ch||||||1ji|xm|mo
+La Serre|ch||||||1ja|xo|mo
+The apARTment|ap|||Gesterweg 24|1779EH||1rr|yw|mo
+Trekkershut|ch||||||1j5|xg|mo
+Warthog 'in het bos'|ch||||||1j2|x1|mo
+Warthog 'op het veld'|ch||||||1jf|xd|mo
+Warthog Family|ch||||||1ji|xc|mo

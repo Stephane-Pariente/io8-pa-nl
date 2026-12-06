@@ -1,0 +1,9 @@
+@nl_oranjestadcity|12.4|-70.2|nl|Oranjestad (city)
+JOIA Aruba by Iberostar|h|5|240||||14o|13h|o
+Aruba Breeze Condominium Hotel|h|||Caya Dr J. E. M. Arends|||142|13y|o
+MVC Eagle Beach|h|||J.E. Irausquin Boulevard 240|||15e|13s|o
+Oceania Residences|h||||||154|13r|o
+Appartement touristique (nom non renseigné)|ap||||||15i|140|mo
+Appartement touristique (nom non renseigné)|ap||||||140|13s|mo
+Appartement touristique (nom non renseigné)|ap||||||13e|146|mo
+Pearl Aruba Condos|ap|||J.E. Irausquin Boulevard 232-B|||148|13s|mo

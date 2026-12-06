@@ -1,0 +1,12 @@
+@nl_winsum|53.0|5.5|nl|Winsum
+B&B de Slaapmuts|mh||2|Hoofdstraat O 3|9951AG||2kh|7tw|o
+B&B Aan het diep Winsum|mh|||Oosterstraat 42|9951EB||2k8|7ud|o
+B&B Cosy Cottage - Op en Bie 't Wotter|mh|||Havenstraat 17|9951AE||2k4|7ul|o
+B&B De Gauwe Krakeling|mh|||Lytse Streek 6|8831XW||15c|101|o
+B&B De Waard van het Hogeland|mh||||||2jz|7t5|o
+B&B Oosterstraat 48|mh|||Oosterstraat 48|9951EB||2k8|7ui|o
+B&B Van het padje|mh|||Stationsweg 10|9951BA||2jh|7up|o
+B&B te Winsum|mh|||Oosterstraat 44|9951EB||2k7|7uc|o
+Bed & Breakfast Batenborg|mh|||Schouwerzijlsterweg 13|9951TG||2ki|7n3|o
+Bedstee hotel Marenland|h|||Winsumerdiep 6|9951CG||2k7|7so|o
+Maison Crepe|mh|||Hoofdstraat O 2|9951AH||2kd|7tx|o

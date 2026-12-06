@@ -1,0 +1,4 @@
+@nl_heemskerk|52.4|4.5|nl|Heemskerk
+BBOosterweg|mh|||Oosterweg 3|1968KM||wt|18g|o
+Hotel Heemskerk|h|||Marquettelaan 34|1968JT||w7|1ak|o
+Stayokay Heemskerk|ah|||Tolweg 9|1967NG||t8|1ff|o

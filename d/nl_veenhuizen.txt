@@ -1,0 +1,6 @@
+@nl_veenhuizen|52.9|6.2|nl|Veenhuizen
+B&B Lammertshoeve|mh|||Kerklaan 56|9341AV||127|1js|o
+Hotel-Restaurant Bitter en Zoet|h|||Hospitaallaan 16|9341AH||13v|1hp|o
+Lg Veenhuizen|mh||||||104|1hn|o
+Maison d'hôtes (nom non renseigné)|mh||||||10e|1ho|mo
+Maison d'hôtes (nom non renseigné)|mh||||||15y|1hf|mo

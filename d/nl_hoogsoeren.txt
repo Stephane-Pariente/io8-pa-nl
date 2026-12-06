@@ -1,0 +1,4 @@
+@nl_hoogsoeren|52.1|5.7|nl|Hoog Soeren
+De Echoput|h|||Amersfoortseweg 86|7346AA||110|1de|o
+De Kronkel bed and breakfast|mh|||Assel 12|7346AK||tr|xp|o
+Restaurant No. 15|h|||Hoog Soeren 15|7346AB||wt|1cw|o

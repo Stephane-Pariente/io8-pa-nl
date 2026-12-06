@@ -1,0 +1,5 @@
+@nl_paterswolde|53.0|6.4|nl|Paterswolde
+B&B De Oude Molensteen|mh||4|Molenweg 15|9761VB||yy|1cr|o
+Aerotel L'Avion|h||||||zv|1g1|o
+De Braak|mh|||Hoofdweg 268|9765CM||163|18m|o
+Fletcher Familiehotel Paterswolde|h|||Groningerweg 19|9765TA||18t|18c|o

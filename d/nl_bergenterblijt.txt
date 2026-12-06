@@ -1,0 +1,10 @@
+@nl_bergenterblijt|50.7|5.6|nl|Berg en Terblijt
+Groepsaccommodatie De Bonte Haan|ah||4||||16c|1e8|o
+Berghotel Vue|h|||Wolfsdriesweg 7|6325PM||1am|1gi|o
+Bike B&B Brakke Berg|mh|||Wolfsdriesweg 10|6325PM||1ag|1h4|o
+Hermes Appartementen|h|||Rijksweg 141|6325AD||17q|1mr|o
+Hotel Bergrust|h||||||14w|1b8|o
+LouLou Valkenburg / Hotel - Bistro - Bar|h|||Geulhemmerweg 32|6325PK||1at|1f0|o
+Chalet (nom non renseigné)|ch||||||14a|1ex|mo
+Hôtel (nom non renseigné)|h||||||14w|1b8|mo
+Resort Mooi Bemelen|ch||||||14g|1fe|mo

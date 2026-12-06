@@ -1,0 +1,4 @@
+@nl_boxtel|51.4|5.1|nl|Boxtel
+B&B Boxtel|mh|||Burgakker 2a|5281CH||1g6|1qs|o
+De Kempse Hoeve|mh|||Kempseweg 8|5281TH||1bu|1jn|o
+Gasterij Dennenoord|mh|||Dennendreef 5|||1iu|1fj|o

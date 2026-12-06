@@ -1,0 +1,3 @@
+@nl_beegden|51.0|5.8|nl|Beegden
+Bed and Breakfast Beegden|mh|||Eindstraat 24|6099BG||1h3|xy|o
+Landgoed Nederhoven|mh|||Nieuwstraat 65|6099AA||1eb|tf|o

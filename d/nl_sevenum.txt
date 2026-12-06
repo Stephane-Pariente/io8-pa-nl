@@ -1,0 +1,14 @@
+@nl_sevenum|51.2|5.8|nl|Sevenum
+De Beierhof|mh|||Hazenhorstweg 5|5975PA||1gc|1rn|o
+Gasterie Lieve Hemel|mh||||||1nb|1oo|o
+Gr8 Hotel Sevenum|h|||Kleefsedijk 29a|5975NV||1do|1ff|o
+Vakantiehuis Boerderij Sevenum|ah|||Maasbreeseweg 117|5975PE||1he|1wu|o
+de Bussellaar|mh|||Steeg 33|5975CD||1kq|1pi|o
+Bergerhof Slapen|ap|||Op den Bergen 8|5975NS||1iv|1m0|mo
+Chalet (nom non renseigné)|ch||||||1f7|1c6|mo
+Chalet (nom non renseigné)|ch||||||1fy|1c1|mo
+Chalet (nom non renseigné)|ch||||||1f7|1bh|mo
+Chalet (nom non renseigné)|ch||||||1fx|1ac|mo
+Chalet (nom non renseigné)|ch||||||1ge|1c8|mo
+Chalet (nom non renseigné)|ch||||||1g6|1bj|mo
+Landal Domein de Schatberg|ch|||Midden Peelweg 5|5975MZ||1ev|1cz|mo

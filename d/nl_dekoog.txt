@@ -1,0 +1,56 @@
+@nl_dekoog|52.9|4.6|nl|De Koog
+Grand Hotel Opduin|h|4|100||||1iz|183|o
+Duinhotel Texel|h||12||||1ki|1br|o
+B&B Marijke|mh||||||1ju|1aj|o
+Bed & Breakfast De Zilvermeeuw|h|||Boodtlaan 26|1796BG||1jz|19r|o
+Bed & Breakfast Duin en Zee|mh|||Ruijslaan 43|1796AC||1i7|180|o
+Bed & Breakfast Westerduinen|mh|||Kamerstraat 73|1796AM||1i8|195|o
+Brinkzicht|h||||||1in|19b|o
+De Branding|h||||||1jn|19g|o
+De Ruige Hoogte|mh|||Ruigendijk 16D|1796MP||1ks|1f5|o
+De Zwaluw|h|||Kamperfoelieweg 1|1796MT||1ig|19l|o
+Fletcher Hotel De Cooghen|h|3||Dorpsstraat 10|1796BB||1jg|194|o
+Fletcher Hotel-Restaurant De Cooghen|h|||Dorpsstraat 10|1796BB||1jh|195|o
+Groepsaccomodatie De Zwaluwhof|mh|||Mienterglop|||1i6|1cl|o
+Hampton Home|mh|||Ruijslaan 23|1796AC||1iy|18f|o
+Hotel Boschrand|h|||Bosrandweg 225|1796NA||1h3|19u|o
+Hotel Greenside|h|||Stappeland 6|1796BS||1jd|1ak|o
+Hotel Tatenhove|h|||Bosrandweg 202A|1796NK||1h5|19i|o
+Hotel Texel - De Koog|h|||Pelikaanweg 18|1796NR||1eh|192|o
+Hotel Zeerust|h|||Boodtlaan 5|1796BD||1jr|19a|o
+Logement Brocante|mh|||Zeekraal 4|1796BM||1jf|19x|o
+Motel Texel|mo|||Boodtlaan 1J|1796BD||1jm|196|o
+Tesselhof|h|||Dorpsstraat 100A|1796CE||1j5|18w|o
+'t Heidehuisje|ch|||Californiëweg 355|1796PK||1ci|16u|mo
+Aangenaam Texel|ch|||Brink 23|1796AH||1in|18q|mo
+Balsemien|ap||||||1ih|184|mo
+Bosch en Zee|ch||||||1hu|1b8|mo
+Bungalowpark 't Hoogelandt|ch||||||1df|185|mo
+Bungalowpark t' Hoogelandt|ch||||||1d3|19b|mo
+Californië|ch||||||1cu|16p|mo
+Chalet (nom non renseigné)|ch||||||1fs|1av|mo
+Chalet (nom non renseigné)|ch||||||1e9|18g|mo
+Chalet (nom non renseigné)|ch||||||1g3|1b9|mo
+Chalet (nom non renseigné)|ch||||||1en|19w|mo
+Chalet (nom non renseigné)|ch||||||1fv|19g|mo
+Chalet (nom non renseigné)|ch||||||1gz|1be|mo
+Chalet (nom non renseigné)|ch||||||1gs|1ar|mo
+Chalet (nom non renseigné)|ch||||||1fl|1bt|mo
+Chalet (nom non renseigné)|ch||||||1fr|1cf|mo
+Chalet (nom non renseigné)|ch||||||1cb|18i|mo
+Chaletpark Bregkoog|ch||||||1hg|1a4|mo
+Het Paviljoen|ch|||Oude Dijkje 16|1796ML||1h5|1fh|mo
+Het oude dijkje|ch||||||1h7|1fr|mo
+Hôtel (nom non renseigné)|h|||Boodtlaan 24|1796BE||1jw|19n|mo
+Kustpark Texel|ch|||Schumakersweg 3|1796NM||1gx|1b3|mo
+Landal Beach Park Texel|ch||||||1jt|1bf|mo
+Landal Vogelmient|ch|||Ruijslaan 41|1796AP||1i3|18l|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ju|1ak|mo
+Princess Juliana apartments Texel|ap||||||1jt|18i|mo
+Recreatiehoeve Nieuw Vredestein|ch|||Oude Dijkje 38|1796ML||1ha|1fp|mo
+Vakantiepark De Bremakker|ch||||||1bu|17s|mo
+Villapark De Koog|ch||||||1k8|1bm|mo
+Villapark Het Buitenhof|ch||||||1h9|1ch|mo
+Villapark Kamperfoelie|ch||||||1iw|1b7|mo
+Vredelust|ch||||||1ch|178|mo
+Zonneweelde|ch|||Oude Dijkje 36|1796ML||1h2|1ff|mo

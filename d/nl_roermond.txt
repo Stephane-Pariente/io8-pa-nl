@@ -1,0 +1,16 @@
+@nl_roermond|51.0|5.8|nl|Roermond
+Jägerhof|mh||9||||1fx|2x6|o
+'t Wijnpackhuys|h|||Pastoorswal 6|6041CP||1iq|1fs|o
+B&B Willem II|mh|||Willem II Singel 15|6041HP||1h4|1hd|o
+De Hofnar|mh|||Swalmerstraat 33|6041CW||1im|1g2|o
+Fletcher Landhotel Bosrijk Roermond|h|||Maalbroek 102|6042KN||1jg|234|o
+Grand Hotel Valies|h|||Roersingel 188|6041KX||1hw|1ex|o
+Hotel De Pauw|h|||Roerkade 2|6041KZ||1i5|1f6|o
+Hotel Dux|h|||Roerkade 11|6041KZ||1ic|1f5|o
+Hotel Roermond|h|||Stationsplein 9|6041GN||1hk|1hq|o
+Hotel Roermond Next Door|h|||Stationsplein 13|6041GN||1hn|1hg|o
+Nero Office Hotel & City Café|h|||Kapellerpoort 1|6041HZ||1gd|1gl|o
+Theaterhotel De Oranjerie|h|||Kloosterwandplein 12|6041JA||1h9|1go|o
+Van der Valk Hotel|h|||Pollartstraat 7|6041GC||1i3|1gm|o
+Villadelux Swalmerhof|h|||Swalmerstraat 61|6041CW||1it|1gm|o
+Zorghotel Roermond|h|||Oranjelaan 6|6043GL||1h8|1ju|o

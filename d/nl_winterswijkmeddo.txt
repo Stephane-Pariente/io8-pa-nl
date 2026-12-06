@@ -1,0 +1,6 @@
+@nl_winterswijkmeddo|51.9|6.5|nl|Winterswijk Meddo
+De Schoppe|mh||4||||11x|1na|o
+Het Kippenhok|mh||1||||11y|1n8|o
+B&B Stoltenborg|mh|||Geldereschweg 67a|7104AN||w8|1ai|o
+MotorHotelMeddo|h|||Goorweg 9|7104BB||v6|1kw|o
+Appartement touristique (nom non renseigné)|ap||||||tn|13r|mo

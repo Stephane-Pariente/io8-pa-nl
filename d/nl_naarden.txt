@@ -1,0 +1,4 @@
+@nl_naarden|52.1|5.0|nl|Naarden
+Vesting Hotel Naarden|h||12|Raadhuisstraat 1|1411EC||1if|19g|o
+B & B Naarden Vesting|mh|||Jan Massenstraat 17|1411RW||1iq|19m|o
+NH Bussum Jan Tabak|h|4|||||1ey|1dg|o

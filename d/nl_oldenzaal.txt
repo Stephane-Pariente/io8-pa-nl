@@ -1,0 +1,4 @@
+@nl_oldenzaal|52.2|6.8|nl|Oldenzaal
+Hotel het Landhuis|h||||||wm|13r|o
+Ootmarsumsestraat|mh|||Ootmarsumsestraat 25|7572AA||wd|108|o
+Ter Stege|h||||||vi|100|o

@@ -1,0 +1,4 @@
+@nl_gieten|52.9|6.6|nl|Gieten
+Bed & breakfast het Doktershuys|mh||2|Asserstraat 8|9461GC||sx|18z|o
+Logement Gieten|mh||2|Schoolstraat 19|9461AA||tg|1a8|o
+Hôtel (nom non renseigné)|h|||Oude Groningerweg 1|9461BP||u6|19q|mo

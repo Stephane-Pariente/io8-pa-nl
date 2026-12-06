@@ -1,0 +1,11 @@
+@nl_koudekerke|51.3|3.4|nl|Koudekerke
+Bed & Breakfast Uitwijk|mh||2|Middelburgsestraat 43|4371EP||1f4|179|o
+Hotel Zeeuws Licht|h|||Verlengde Dishoekseweg 13|4371NV||1be|yg|o
+Huys ter Schelde|h|||Vlissingsestraat 38|4371RE||1bd|17w|o
+Westduin|h|||Westduin 1|4371PE||19m|zt|o
+De Peppelhoeve|ch|||Dishoekseweg 41|4371NB||1ci|13q|mo
+De zoete inval|ch||||||19z|10f|mo
+Hof Duyndoorn|ap|||Strandweg 6|4371PJ||1dt|xm|mo
+Hofstede Moesbosch|ap|||Galgeweg 3|4371RG||1by|17o|mo
+Vakantiepark Broedershoek|ch||||||1d0|17h|mo
+Vakantiepark Westduin|ch||||||197|10q|mo

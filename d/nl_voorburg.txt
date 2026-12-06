@@ -1,0 +1,3 @@
+@nl_voorburg|51.9|4.2|nl|Voorburg
+Hotel Nordseka|h||45|Stationsplein 8|2275AZ||1a2|18a|o
+Central Park|h|||Oosteinde 14|2271EH||1b8|1b3|o

@@ -1,0 +1,3 @@
+@nl_wervershoof|52.6|5.0|nl|Wervershoof
+Hotel De Vooroever|h||25|Onderdijk 189|1693CE||14m|118|o
+Bungalowpark De Vlietlanden|ch|||Droge Wijmersweg 5|1693HP||15x|vt|mo

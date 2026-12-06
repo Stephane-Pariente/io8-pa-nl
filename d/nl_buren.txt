@@ -1,0 +1,43 @@
+@nl_buren|51.8|5.2|nl|Buren
+Amelander Paradijs Appartementen|h|||Strandweg 61|9164KA||cr7|4n2|o
+De Klok|h|||Hoofdweg 11|9164KL||cpn|4mb|o
+Hotel Buren|h|||Voorstraat 10|4116BC||uz|113|o
+Strandhotel Buren aan Zee|h||||||ct3|4on|o
+Vleijenhof|ap||20|Zwarteweg 1|9164LW||crx|4m4|mo
+Waddenresidentie Ameland|ap||11|Paasduinweg 1|9164KD||cq0|4mi|mo
+'t Arendsnest|ch||||||cpz|4np|mo
+Appartement Dünenblick|ap|||Strandweg 61-016|9164KA||cr5|4mr|mo
+Appartement Dünenloft|ap|||Strandweg 61-053|9164KA||cr8|4mv|mo
+Appartement Fischerliesel 39|ap|||Strandweg 61-039|9164KA||cr4|4mz|mo
+Appartement Fischerliesel 8|ap|||Strandweg 61-008|9164KA||cr4|4mz|mo
+Appartement Friedrichs|ap|||Strandweg 61-033|9164KA||cr6|4n3|mo
+Appartement Het Oerd|ap|||Strandweg 61-060|9164KA||cr9|4n3|mo
+Appartement Inselglück|ap|||Strandweg 61-089|9164KA||cr9|4n0|mo
+Appartement Oostkant|ap|||Strandweg 61-064|9164KA||cr6|4n3|mo
+Appartement Paradijsje 23|ap|||Strandweg 61-023|9164KA||cr8|4mw|mo
+Appartement Strandburg|ap|||Strandweg 61-004|9164KA||cr4|4n4|mo
+Appartement Strandläufer|ap|||Strandweg 61-037|9164KA||cr4|4n1|mo
+Appartement Urlaubsbrise|ap|||Strandweg 61-052|9164KA||cr8|4mt|mo
+Appartement Waddendiamant|ap|||Strandweg 61-024|9164KA||cr8|4mx|mo
+Appartement Waddenzicht|ap|||Strandweg 61-071|9164KA||cr5|4my|mo
+Appartement Westkant|ap|||Strandweg 61-048|9164KA||cr6|4mr|mo
+Appartement Westwing|ap|||Strandweg 61-079|9164KA||cr6|4mr|mo
+Appartement Zonzijde|ap|||Strandweg 61-076|9164KA||cr5|4ms|mo
+Appartement touristique (nom non renseigné)|ap|||Strandweg 61-062|9164KA||cr8|4n3|mo
+BonBuren|ap|||Kalkovenweg 1|9164JB||cpy|4l6|mo
+Brouwershoeve|ch||||||cp3|4mz|mo
+De Kiekduun|ch||||||crj|4mx|mo
+De Vallei|ch||||||cq1|4jn|mo
+Edelweis|ch|||Tiemen Boelensweg 8|9164KP||cpl|4nc|mo
+Groepsaccommodatie & Vakantiewoning Paradiso|ch|||Hoofdweg 8|9164KL||cpj|4md|mo
+High Chaparral|ch|||Noordwal 26|9164KJ||cq3|4k5|mo
+Kampeerboerderij de Westhoek|ch|||Pastoor Scholtenweg 9|||cpk|4ll|mo
+Kloosterhiem|ch||||||cp5|4ms|mo
+Moby Dick|ch||||||crm|4nr|mo
+Molenwiek|ch||||||cq0|4nh|mo
+Strandgaper|ch|||Helmweg 21|9164LR||cry|4jj|mo
+Vakantiehuis Kooiker|ap|||Kooiweg 2|9164KM||cpn|4mr|mo
+Zonnebloem|ch||||||coy|4mv|mo
+Zonnedauw|ch||||||cq4|4wy|mo
+de Vrije Wil|ch||||||cpw|4kw|mo
+de Zwaluw|ch||||||cp2|4n3|mo

@@ -1,0 +1,10 @@
+@nl_dalfsen|52.3|6.1|nl|Dalfsen
+Mooirivier Hotel & Congres|h|4|90|Oude Oever 10|7722VE||1pv|1s4|o
+Hof van Lenthe|mh||2|Koelmansstraat 71|7722LW||1ew|uz|o
+'t Roode Hert|h|||Hessenweg 41|7722PJ||1r6|12w|o
+B&B Hartje Dalfsen|mh|||Kerkplein 14|7721AC||1kw|190|o
+B&B Het Atelier|mh|||Kerkplein 7|7721AC||1kt|18t|o
+Buitenplaats ´t Vossendal|mh|||Bosrandweg 37|7722KB||1b3|19m|o
+Onder de Appelboom|mh||||||1po|1h9|o
+Op de Hilde|mh|||Oosterkampen 3|7722VZ||1rz|1td|o
+Chalet (nom non renseigné)|ch|||Haersolteweg 13|7722SE||1pu|1c2|mo

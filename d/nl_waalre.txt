@@ -1,0 +1,4 @@
+@nl_waalre|51.2|5.3|nl|Waalre
+Bastion Hotel Eindhoven|h|4|156|Laan van Diepenvoorde 30|5582LA||1ko|1cy|o
+B&B 't Loont|mh||5|Loon 8|5581VH||1dm|13a|o
+De Laarhoeve|mh|||Laarstraat 63|5582HL||1kv|1av|o

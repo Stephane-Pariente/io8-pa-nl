@@ -1,0 +1,9 @@
+@nl_ruinerwold|52.6|6.1|nl|Ruinerwold
+Bed & Breakfast Seppenstijn|mh||3|De Weidenweg 45|7961LN||yv|1of|o
+Ruunerwoldse Stekkie|mh||1|Kerkweg 51|7961AB||wo|14s|o
+B&B Blijdenstein|mh||||||v2|15i|o
+B&B De Heerlijkheid Ruinerwold|mh|||Dokter Larijweg 136|7961NS||14p|1gq|o
+Molenbergh B&B|mh|||De Weidenweg 27|7961LN||wh|1gn|o
+Vakantiepark De Toffe Peer|ap||6|Dokter Larijweg 94|7961NP||12i|1bu|mo
+Groepshoeve Wiendsels|ap|||Koekangerweg 4|7961LZ||10t|1gv|mo
+Welgelegen|ch||||||t8|1op|mo

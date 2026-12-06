@@ -1,0 +1,201 @@
+@nl_noord|12.4|-70.2|nl|Noord
+Coconut Inn|h||40|Noord 31|||1ai|19u|o
+Sunflower Villa|mh||7|Saliña Cerca 25E|||1ea|18c|o
+Movida Inn|h||4|Saliña Cerca 21B|||1dq|18u|o
+Boleros Aruba Alto Vista Villa|mh||2|Alto Vista 58S|||1aq|1f9|o
+3d|mh|||Turibana 3D|||1b6|1ay|o
+Alto vista 109Q|mh||||||1av|1gr|o
+Alto vista 137b|mh|||Alto Vista 137b|||19v|1fy|o
+Ana's Garden (Airbnb)|h|||Palm Beach 264|||1be|18d|o
+Aruba Beach Club|h|||J.E. Irausquin Boulevard 53|||12x|126|o
+Aruba Boutique & Art Hotel|mo|||Palm Beach 33|||1af|186|o
+Arubiana Inn|h|||Bubali|||16l|16n|o
+Beach White Villa Aruba|mh|||L.G. Smith Boulevard 121a|||1lh|155|o
+Boegoeroei 43G|mh||||||16q|1ai|o
+Bubali 75G|mh|||Bubali 75G|||161|17w|o
+Bucuti and Tara resort|h|||J.E. Irausquin Boulevard 55|||13d|12e|o
+C29m|mh|||Calbas 29M|||18g|1hi|o
+C37c|mh|||Calbas 37C|||18v|1hx|o
+Caribbean Palm Village Resort|h|||Palm Beach 43E|||19r|1ai|o
+Cas di Das|mh|||Tebenki|||17b|18q|o
+Casa Del Mar Beach Resort|h|||J.E. Irausquin Boulevard 51|||12o|128|o
+Casa Del Mar Beach Resort|h||||||133|12i|o
+Casa Del Viento|mh|||L.G. Smith Boulevard 125D|||1lp|154|o
+Caya Hadrey|mh|||Caya Hadrey 27|||15s|1b6|o
+Costa Linda Beach Resort|h|||J.E. Irausquin Boulevard 59|||13t|12k|o
+Dive Phoenix Beach Resort|h||||||19h|157|o
+Divi Phoenix|h||||||19m|15c|o
+Embassy Suites|h||||||18q|152|o
+Hilton|h||||||1ar|16p|o
+Hotel Riu Palace Antillas|h|5||J.E. Irausquin Boulevard 77|||1a2|165|o
+Hotel Riu Palace Aruba|h|5||J.E. Irausquin Boulevard 79|||1ae|16a|o
+K5r|mh|||Kurimiauw 5r|||1dl|1bp|o
+L.g. smith boulevard 534F|mh||||||1kl|15m|o
+La Quinta Beach Resort|h|||J.E. Irausquin Boulevard|||14f|133|o
+Lg smith boulevard|mh|||L.G. Smith Boulevard 532C|||1k4|15x|o
+Manchebo Beach Resort & Spa|h|||J.E. Irausquin Boulevard 55|||134|129|o
+Marriott Ocean Club|h|||L.G. Smith Boulevard 99|||1du|17j|o
+Marriott Surf Club SpyGlass Building|h||||||1d8|17v|o
+Matogerai 48|mh|||Matogerai 49|||168|1bw|o
+Montaña Plaza|mh|||Montaña Plaza 234|||176|1ci|o
+Noord 98 V|mh|||Noord 98V|||19w|1as|o
+Ocean Z Boutique Hotel|h|||L.G. Smith Boulevard 526|||1jk|15q|o
+Palm beach 66k|mh|||Palm Beach 66K|||1bq|193|o
+Pb172d|mh|||Palm Beach 172d|||1as|18e|o
+Radisson Blu|h|||L.G. Smith Boulevard 97A|||1ct|17v|o
+Riu Antillas|h|||J.E. Irausquin Blvd 77|||1a1|163|o
+Sl47r|mh|||Sabana Liber 47R|||19f|1df|o
+Spyglass|h||||||1db|17t|o
+T zn|mh|||Turibana 0|||1c0|1cq|o
+Tanki Flip 32F|mh|||Tanki Flip 32F|||147|1bm|o
+Tebenki 21|mh|||Tebenki 21|||17b|18s|o
+Tierra Del Sol Country Club|h||||||1l0|181|o
+Tuscany Aruba villa 287|mh|||Saliña Cerca 287|||1em|197|o
+W41p|mh|||Washington 41p|||18q|18h|o
+Washington 48T|h|||Washington 48T|||179|19j|o
+alto vista 118m|mh|||Alto Vista 118M|||1bd|1df|o
+alto vista 127A|mh||||||1ad|1fo|o
+koyari 44|mh|||Koyari 44|||18u|17q|o
+l.g. smith blvd 534i|mh|||L.G. Smith Boulevard 534i|||1ka|15p|o
+n30|mh|||Noord 30|||193|1ce|o
+orchid casino|h||||||19x|15z|o
+sabana liber|mh|||Sabana Liber 93b|||18n|1e8|o
+Aruba casita Alto Vista, 52|ap||4|Alto Vista 52|||1b4|1e5|mo
+Boleros Aruba Alto Vista Apartments|ap||4|Alto Vista 127A|||1ad|1fp|mo
+casita surfside|ap||1|Alto Vista 52|||1b2|1eb|mo
+47u|ap|||Sabana Liber 47U|||19c|1da|mo
+52|ap|||Matogerai 52|||16e|1bx|mo
+55|ap|||San Miguel 55|||17v|16q|mo
+Acqua condominiums|ap|||J.E. Irausquin Boulevard 97A|||1cv|17v|mo
+Apartamentos|ap|||30l|||17n|1cr|mo
+Apartment|ap|||Matogerai 5|||15o|1c1|mo
+Appartement touristique (nom non renseigné)|ap|||Alto Vista 52G|||1b4|1ec|mo
+Appartement touristique (nom non renseigné)|ap|||Montana 41 A apt 1 to 6|||184|1bt|mo
+Appartement touristique (nom non renseigné)|ap|||Rooi Santo 104|||1fc|19r|mo
+Appartement touristique (nom non renseigné)|ap|||Koyari 38B|||18q|17k|mo
+Appartement touristique (nom non renseigné)|ap|||Cudi|||15r|1an|mo
+Appartement touristique (nom non renseigné)|ap|||Boegoeroei 43C|||16p|1af|mo
+Appartement touristique (nom non renseigné)|ap|||Sero Janchi 102|||179|1el|mo
+Appartement touristique (nom non renseigné)|ap|||Kurimiauw 9D|||1dr|1bz|mo
+Appartement touristique (nom non renseigné)|ap|||Palm Beach 34E|||1aq|18x|mo
+Appartement touristique (nom non renseigné)|ap|||Alto Vista 35C|||1c5|1du|mo
+Appartement touristique (nom non renseigné)|ap|||Noord 41G|||19o|1a9|mo
+Appartement touristique (nom non renseigné)|ap|||Sero Janchi 7L|||17l|1d4|mo
+Appartement touristique (nom non renseigné)|ap|||Boroncana 243|||1eb|1aq|mo
+Appartement touristique (nom non renseigné)|ap|||Sabana Liber 97V|||18s|1ej|mo
+Appartement touristique (nom non renseigné)|ap|||Boroncana 9G|||1f5|1at|mo
+Appartement touristique (nom non renseigné)|ap|||Sabana Liber 93P|||18j|1e1|mo
+Appartement touristique (nom non renseigné)|ap|||Kudawecha 53P|||184|1gj|mo
+Appartement touristique (nom non renseigné)|ap|||Palm Beach 621|||1co|184|mo
+Appartement touristique (nom non renseigné)|ap|||Koyari 35G|||18b|17c|mo
+Appartement touristique (nom non renseigné)|ap|||Kamay 25Z|||1cg|19h|mo
+Appartement touristique (nom non renseigné)|ap|||Caya Hadrey 12|||166|1bo|mo
+Appartement touristique (nom non renseigné)|ap|||Turibana 32N|||1ay|1bh|mo
+Appartement touristique (nom non renseigné)|ap|||Saliña Cerca 197|||1e6|19m|mo
+Appartement touristique (nom non renseigné)|ap|||Boegoeroei 239|||195|1c6|mo
+Appartement touristique (nom non renseigné)|ap|||Sabana Liber 43V|||19d|1dw|mo
+Appartement touristique (nom non renseigné)|ap|||Washington 41E|||18u|18h|mo
+Appartement touristique (nom non renseigné)|ap|||Turibana 13P|||1bg|1bb|mo
+Appartement touristique (nom non renseigné)|ap|||Palm Beach 611|||1c6|17z|mo
+Appartement touristique (nom non renseigné)|ap||||||1dp|1bf|mo
+Appartement touristique (nom non renseigné)|ap|||Sabana Liber 72a|||17z|1es|mo
+Appartement touristique (nom non renseigné)|ap|||Washington 50A|||17b|19a|mo
+Appartement touristique (nom non renseigné)|ap|||Palm Beach 470 A|||1cg|18o|mo
+Appartement touristique (nom non renseigné)|ap|||Kamay 5|||1c0|19x|mo
+Appartement touristique (nom non renseigné)|ap||||||1e9|193|mo
+Appartement touristique (nom non renseigné)|ap|||Kurimiauw 17D|||1d2|1ba|mo
+Appartement touristique (nom non renseigné)|ap||||||15y|1ba|mo
+Appartement touristique (nom non renseigné)|ap|||Tebenki 14|||17c|18e|mo
+Appartement touristique (nom non renseigné)|ap||||||170|16q|mo
+Appartement touristique (nom non renseigné)|ap||||||1ae|1ef|mo
+Appartement touristique (nom non renseigné)|ap|||Montana 24k|||17h|1cd|mo
+Appartement touristique (nom non renseigné)|ap|||Washington 48Q|||178|19o|mo
+Appartement touristique (nom non renseigné)|ap|||44c|||16w|18d|mo
+Appartement touristique (nom non renseigné)|ap|||20l|||16t|18v|mo
+Appartement touristique (nom non renseigné)|ap|||19d|||16g|1cy|mo
+Appartement touristique (nom non renseigné)|ap|||11|||1ln|15t|mo
+Appartement touristique (nom non renseigné)|ap|||30q|||17v|1cr|mo
+Appartement touristique (nom non renseigné)|ap|||Alto Vista 26Z|||19w|1ca|mo
+Appartement touristique (nom non renseigné)|ap|||38|||15o|1bl|mo
+Appartement touristique (nom non renseigné)|ap|||28f|||19y|1cz|mo
+Appartement touristique (nom non renseigné)|ap|||Bubali 5W|||164|199|mo
+Appartement touristique (nom non renseigné)|ap|||110g|||1ac|1bx|mo
+Appartement touristique (nom non renseigné)|ap|||Tanki Leendert 167 T|||140|1bv|mo
+Appartement touristique (nom non renseigné)|ap|||Matogerai 37|||164|1c9|mo
+Appartement touristique (nom non renseigné)|ap|||Calbas 81 D|||192|1in|mo
+Appartement touristique (nom non renseigné)|ap|||Matogerai 6A|||15p|1bz|mo
+Appartement touristique (nom non renseigné)|ap|||sabana liber 89 E|||18o|1do|mo
+Appartement touristique (nom non renseigné)|ap||||||17b|1af|mo
+Appartement touristique (nom non renseigné)|ap||||||195|190|mo
+Appartement touristique (nom non renseigné)|ap|||Tanki Leendert 165 W|||14a|1b7|mo
+Appartement touristique (nom non renseigné)|ap||||||1d2|1bp|mo
+Appartement touristique (nom non renseigné)|ap|||Noord 40F|||19h|1bn|mo
+Appartement touristique (nom non renseigné)|ap|||Catalina 18|||1kx|15p|mo
+Aruba Massari Rentals|ap||||||1dr|19t|mo
+Ayka Apartments Bubali|ap|||Bubali 3Q|||168|19h|mo
+B3k|ap|||Bubali 3 K|||16a|19i|mo
+Bananas Apartment|ap||||||1ju|16n|mo
+Beach homes Aruba|ap|||Boroncana 224|||1ef|1ao|mo
+Boegoeroei 15a|ap|||Boegoeroei 15A|||16i|1a5|mo
+Cas di Chibi Chibi Vacation Villa|ap|||Tebenki 15|||179|18f|mo
+Casa 208|ap||||||1ei|1al|mo
+Catalina 18|ap||||||1ky|15q|mo
+Chalet (nom non renseigné)|ch||||||1a9|1b1|mo
+Chalet (nom non renseigné)|ch||||||14y|1ch|mo
+Chalet (nom non renseigné)|ch||||||1es|19q|mo
+Dream Suites Aruba|ap|||Bubali 3K|||16a|19j|mo
+Goofy Gecko Inn|ap|||Washington 48|||176|19e|mo
+Hôtel (nom non renseigné)|h||||||16l|16o|mo
+Hôtel (nom non renseigné)|h||||||17v|16j|mo
+Hôtel (nom non renseigné)|h||||||190|19w|mo
+Hôtel (nom non renseigné)|h||||||14g|134|mo
+Hôtel (nom non renseigné)|h|||J.E. Irausquin Boulevard 59|||13t|12k|mo
+Hôtel (nom non renseigné)|h||||||12e|12g|mo
+Hôtel (nom non renseigné)|h||||||12a|131|mo
+Hôtel (nom non renseigné)|h||||||19k|181|mo
+IXORA Apartments|ap|||Sabana Liber 13J|||19r|1cj|mo
+Lux Villas|ap|||Bubali 5G|||16e|19e|mo
+Maison d'hôtes (nom non renseigné)|mh|||Koyari 30 a|||18f|17h|mo
+Maison d'hôtes (nom non renseigné)|mh|||Alto Vista 52E|||1b6|1eb|mo
+Maison d'hôtes (nom non renseigné)|mh|||Caya Hadrey 27|||15v|1ba|mo
+Maison d'hôtes (nom non renseigné)|mh|||Calbas 31H|||18p|1h6|mo
+Maison d'hôtes (nom non renseigné)|mh|||Turibana 38D|||1bn|1bf|mo
+Maison d'hôtes (nom non renseigné)|mh||||||18w|18x|mo
+Maison d'hôtes (nom non renseigné)|mh|||Washington 42a|||17h|194|mo
+Maison d'hôtes (nom non renseigné)|mh|||Sabana Liber 93N|||18l|1e1|mo
+Maison d'hôtes (nom non renseigné)|mh|||Cudi 60|||15n|1ap|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bakval 3N|||1eo|195|mo
+Maison d'hôtes (nom non renseigné)|mh|||Palm Beach 22B|||1ac|18q|mo
+Maison d'hôtes (nom non renseigné)|mh|||Palm Beach 619|||1ci|182|mo
+Maison d'hôtes (nom non renseigné)|mh|||Sabana Liber 97G|||18p|1ei|mo
+Maison d'hôtes (nom non renseigné)|mh|||Boegoeroei 44k|||18j|1bu|mo
+Maison d'hôtes (nom non renseigné)|mh|||Boegoeroei 33g|||17j|1a5|mo
+Maison d'hôtes (nom non renseigné)|mh|||Bubali 16E|||16t|194|mo
+Maison d'hôtes (nom non renseigné)|mh|||Tanki Flip 32T|||147|1bl|mo
+Maison d'hôtes (nom non renseigné)|mh|||Sabana Liber 30z|||17z|1cp|mo
+Maison d'hôtes (nom non renseigné)|mh|||Alto Vista 31e|||1c5|1de|mo
+Maison d'hôtes (nom non renseigné)|mh||||||19v|1ay|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1lk|14y|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1la|16w|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1c1|18d|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1bo|18o|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1ad|17t|mo
+Maison d'hôtes (nom non renseigné)|mh||||||19f|184|mo
+Maison d'hôtes (nom non renseigné)|mh||||||19y|1d9|mo
+Maison d'hôtes (nom non renseigné)|mh||||||19p|1e3|mo
+Maison d'hôtes (nom non renseigné)|mh|||Matadera 8R|||158|1ce|mo
+Maison d'hôtes (nom non renseigné)|mh|||Gabilan 33|||19k|1h1|mo
+Maison d'hôtes (nom non renseigné)|mh|||San Miguel 58|||17h|16g|mo
+Maison d'hôtes (nom non renseigné)|mh|||Alto Vista 81b|||19p|1f0|mo
+Maison d'hôtes (nom non renseigné)|mh|||Turibana 8P|||1ak|1by|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1a7|1bh|mo
+Palm Aruba Condos|ap||||||19n|18y|mo
+Pauline´s Apartament|ap||||||19k|181|mo
+Sabana liber 41F|ap||||||19b|1d7|mo
+Tebenki|ap|||Tebenki 15|||17f|18m|mo
+Villa Felicia|ap|||Washington 48|||176|19a|mo
+Villa La Fleur|ch||||||1ll|155|mo
+Washington gardens 49t|ap|||Washington 49T|||18w|18z|mo
+caya Hadrey 39|ap||||||15o|1bm|mo
+sunkissed app|ap||||||17o|18m|mo
+客戶家|ch|||Palm Beach 64B|||1bl|19a|mo

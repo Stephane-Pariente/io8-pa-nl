@@ -1,0 +1,4 @@
+@nl_ees|52.8|6.7|nl|Ees
+Bakhuisje|mh||||||u0|t5|o
+Eeserhof|h||||||ui|sr|o
+Land van Bartje|ch|||Buinerweg 8|9536PG||uk|wo|mo

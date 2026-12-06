@@ -1,0 +1,8 @@
+@nl_schiphol|52.2|4.6|nl|Schiphol
+Hilton Amsterdam Airport Schiphol|h|4|433|Schiphol Boulevard 701|1118BN||tq|174|o
+Mercure Schiphol Terminal|h||||1118CP||uu|18v|o
+Sheraton Amsterdam Airport Hotel and Conference Center|h|||Schiphol Boulevard 101|1118BG||u7|18j|o
+Steigenberger Airport Hotel|h|||Stationsplein-ZW 951|1117CE||u2|1mi|o
+Yotel Schiphol|h|||Vertrekpassage 118|1118AS||ud|19u|o
+citizenM Schiphol Airport Hotel|h|||Jan Plezierweg 2|1118BB||ue|17a|o
+ibis Styles Amsterdam Airport|h|3||Piet Guilonardweg 3|1117EE||te|1lc|o

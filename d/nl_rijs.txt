@@ -1,0 +1,6 @@
+@nl_rijs|52.7|5.3|nl|Rijs
+Hotel Jans|h|3|23|Mientwei 1|8572WB||1a1|1hq|o
+De Witakker|mh||||||19d|1ja|o
+DeVilla Rijs|mh||||||19i|1j5|o
+Hotel Gaasterland|h|||Marderleane 21|8572WG||194|1jp|o
+Chalet (nom non renseigné)|ch||||||18t|1pb|mo

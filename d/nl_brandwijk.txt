@@ -1,0 +1,7 @@
+@nl_brandwijk|51.7|4.6|nl|Brandwijk
+B&B Tuinhuis|mh||||||1qa|1hu|o
+Bed & Breakfast De Donk|mh|||Donkseweg 6|2974LG||1hy|1fx|o
+Bed and Breakfast Streefkerk|mh||||||1jn|14e|o
+De Ouwe Meulen|mh||||||1bu|1ie|o
+gastenverblijf Rodenburg|mh||||||1k5|14o|o
+Recreatiepark de Nes|ch||||||1o6|16d|mo

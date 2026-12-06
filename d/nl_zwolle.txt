@@ -1,0 +1,34 @@
+@nl_zwolle|52.3|5.9|nl|Zwolle
+Florès|h||28|Bloemendalstraat 7|8011PJ||1mh|1hv|o
+Het Ekkelhog|mh||3|Boerendanserdijk 71|8024AG||1pm|1rn|o
+B&B Ada's Spiekertje|mh||1|Spiekerbrink 38|8034RB||1tj|1or|o
+Boat Boutique|mh||1|Thorbeckegracht 129|8011VS||1nl|1hl|o
+Apart|h|||Nieuwe Markt 10|8011PE||1ml|1ia|o
+B & B 't Hazenleger|h|||Zwarteweg 93|8017AV||1i6|1jy|o
+B&B Hoogh|mh|||Thorbeckegracht 1|8011VL||1nj|1jd|o
+B&B In de Gloria|h|||Van Karnebeekstraat 45|8011JB||1lm|1ig|o
+B&B Onder de Peperbus|h|||Drostenstraat 5|8011MT||1mz|1gz|o
+Bed and Breakfast "Aan de IJssel"|mh|||Nilantsweg 53|8041AP||1k9|174|o
+Casa de Tony|mh||||||1li|1id|o
+De Duijventil|mh|||Philosofenallee 33|8023TB||1n8|1lg|o
+De Langenlee|mh|||Brinkhoekweg 6|8034PC||1x5|1m1|o
+De Pelsertoren|mh|||Pletterstraat 8|8011VG||1nh|1iv|o
+Eben-Haer|mh|||Nilantsweg 108|||1lk|16r|o
+Grand Hotel Wientjes|h||||||1lk|1h6|o
+Hanze Hotel Zwolle|h|2||Rodetorenplein 10|8011MJ||1na|1gq|o
+Het Archief|ah|||Rodehaanstraat 1|8011RJ||1n2|1io|o
+Hostel de Basis|ah|||Luttekestraat 35|8011LP||1mi|1gv|o
+Hotel & Restaurant Infinity|h|||Lichtmisweg 51|8035PL||26y|290|o
+Hotel Lumen|h|||Stadionplein 20|8025CP||1o0|1p8|o
+Hotel Oldenburg|h|||Melkmarkt 45|8011MB||1n7|1gu|o
+Hotel Restaurant Fidder|h|||Koningin Wilhelminastraat 6|8019AM||1lq|1dz|o
+In de Kromme Jak|h|||Koestraat 11|8011NG||1md|1hv|o
+Librije's Hotel|h|||Spinhuisplein 1|8011ZZ||1nu|1iz|o
+Mercure Hotel Zwolle|h||||||1l7|18y|o
+Pillows|h|||Stationsweg 9|8011CZ||1lf|1h4|o
+Short Stay|mh|||Hoogstraat 21|8011AV||1n2|1fe|o
+Staatsman|h|||Diezerstraat 80|8011RJ||1n3|1io|o
+Stay a While|mh|||Emmastraat 9A|8011AE||1m4|1f0|o
+Tulip|h|||Schuttevaerkade 40|8021DB||1o2|1h4|o
+Van der Valk Hotel Zwolle|h|||Nieuwleusenerdijk 1|8028PH||1sp|1zo|o
+huis68|ap|||Sassenstraat 68|8011PD||1mh|1i7|mo

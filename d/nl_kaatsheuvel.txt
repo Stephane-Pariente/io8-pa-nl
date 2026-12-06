@@ -1,0 +1,16 @@
+@nl_kaatsheuvel|51.5|4.9|nl|Kaatsheuvel
+Efteling Grand Hotel|h||140|Eftelingsestraat 2|5171RP||15i|14b|o
+'t Peperhuys|h|||Peperstraat 8|5171EC||18r|10s|o
+De Joremeinshoeve|h|||Lage Zandschel 17|5171TD||1b7|u4|o
+De Slapende Hollander|h|||van Heeswijkstraat 1|5171KJ||17d|13v|o
+Efteling Wonder Hotel|h|||Horst 31|5171RA||16l|16x|o
+GuestHouse Hotel Kaatsheuvel|h|||Gasthuisstraat 118|5171GJ||17m|130|o
+Hotel Emilia|h|||Gasthuisstraat 140|5171GJ||17k|138|o
+Loonsche Land Hotel|h|||Eftelingsestraat 1|5171RP||14f|150|o
+Poorthuys|h|||Eftelingsestraat 7|5171RP||14p|12w|o
+Belvilla|ch||||||17w|1a4|mo
+De Smulhoeve|ch|||van Haestrechtstraat 15C|5171RB||19h|1ae|mo
+Europarcs Resort Kaatsheuvel|ch||||||185|18z|mo
+Landal Kaatsheuvel|ch||||||17u|1ag|mo
+Vakantiepark Efteling Bosrijk|ch||||||148|12v|mo
+Vakantiepark Efteling Loonsche Land|ch||||||149|154|mo

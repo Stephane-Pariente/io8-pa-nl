@@ -1,0 +1,11 @@
+@nl_schinopgeul|50.7|5.7|nl|Schin op Geul
+Geulzicht Hotel|h||20|Graafstraat 39|6305BD||17b|1a7|o
+Bemelmans|h||||||14z|1ad|o
+Het Gerendal|h|||Oud Valkenburg 18|6305AB||16z|16t|o
+Hotel Salden|h|||Tolhuisstraat 1A|6305BA||16u|1bp|o
+Kasteel Schaloen|h|||Oud Valkenburg 9|6305AA||17n|15p|o
+Landhotel Heuvelzicht|h|||Vinkenbergstraat 22|6305PJ||17e|1ck|o
+the SJinn|mh||||||169|1bu|o
+Bungalowpark Schin op Geul|ch||||||182|19w|mo
+Genhoeske|ch||||||17n|18q|mo
+Résidence Valkenburg|ch||||||15a|1dy|mo

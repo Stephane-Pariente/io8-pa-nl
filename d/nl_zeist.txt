@@ -1,0 +1,7 @@
+@nl_zeist|51.9|5.1|nl|Zeist
+Figi|h|4||Het Rond 2|3701HS||1ek|12r|o
+Fletcher Hotel Oud London|h|||Woudenbergseweg 52|3707HX||1gx|1f7|o
+Kasteel 't Kerckebosch|h|||Arnhemse Bovenweg 31|3708AA||1cn|185|o
+Steyn Hotel|h|||Slotlaan 301|3701GJ||1gd|155|o
+Woudschoten|h|||Woudenbergseweg 54|3707HX||1fp|1em|o
+de Krekel & de Mier|ah||||||1hy|1jj|o

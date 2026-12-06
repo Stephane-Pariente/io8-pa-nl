@@ -1,0 +1,3 @@
+@nl_oudeschip|53.3|6.6|nl|Oudeschip
+Ekamper|h||||||vp|1hw|o
+Hotel Dijkzicht|h|||Dijkweg 109|9984NX||11y|1hu|o

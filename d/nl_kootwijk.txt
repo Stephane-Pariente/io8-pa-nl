@@ -1,0 +1,5 @@
+@nl_kootwijk|52.0|5.6|nl|Kootwijk
+'t Hilletje|h|||De Brink 5|3775KP||1fd|1bi|o
+Kootwijkerduin|ch|||Nieuw Milligenseweg 53A|3775KR||1h9|1dd|mo
+Landgoed Kerkendel|ch||||||1fu|1gd|mo
+Vakantiepark Berkenhorst|ch|||Kerkendelweg 30|3775KN||1go|1hy|mo

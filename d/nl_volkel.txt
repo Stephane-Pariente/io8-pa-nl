@@ -1,0 +1,4 @@
+@nl_volkel|51.5|5.5|nl|Volkel
+B&B Wachtpost 29|mh||2|Houtvennen 3|5408TZ||1ad|1h4|o
+Brabantse Hoeve|h|||Zeelandsedijk 29|5408SL||11p|19w|o
+Gastenwoning Het Biggetje|mh|||Wilgenstraat 11|5408RE||13v|1aw|o

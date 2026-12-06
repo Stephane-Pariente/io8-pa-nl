@@ -1,0 +1,6 @@
+@nl_thorn|51.0|5.7|nl|Thorn
+Appartementen Lindeveld|mo|||Manderscheidtsingel 28|6017GC||1ap|12w|o
+B&B Lindeveld|mh|||Manderscheidtsingel 26|6017GC||1ao|12z|o
+Bed&breakfast Thorn|mh|||Trippaardstraat 33|6017AM||18y|144|o
+Hotel-Restaurant Crasborn|h|||Hoogstraat 6|6017AR||18r|13l|o
+Hotel-Restaurant La Ville Blanche|h|||Hoogstraat 2|6017AR||18q|13o|o

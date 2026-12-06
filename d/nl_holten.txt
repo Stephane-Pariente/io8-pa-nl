@@ -1,0 +1,24 @@
+@nl_holten|52.1|6.2|nl|Holten
+'t Losse Hoes|h|||Holterbergweg 14|7451JL||1it|1p1|o
+B & B Aan de Enk|mh|||Pastoriestraat 22|7451ES||1dp|1pu|o
+B en B Egberdien|mh|||Noordenbergstraat 24|7451GG||1e4|1r3|o
+B en B Erve Toon|mh|||Vijfhuizenweg 16|7451LH||1hr|1cc|o
+B&B 'de Boer'|mh|||Beusebergerweg 51|7451NG||156|1nw|o
+B&B Aan het Pieterpad|mh|||Beusebergerweg 23A|7451NG||1cl|1op|o
+B&B Erve Look|mh|||Schreursweg 8|7451RG||1du|1wt|o
+B&B Hoeve Hogeslag|mh|||Meester Bosweg 2A|7451KC||1kd|1gd|o
+B&B de Noordenberg|mh|||Oranjestraat 60|7451CD||1dr|1ri|o
+De Swarte Ruijter|h|||Holterbergweg 7|7451JL||1i2|1pc|o
+De Zuurberg|mh|||Evertjesweg 3|7451NR||18r|1sk|o
+Erve de Fluiter - B&B Het echte Buitenleven|mh|||Beusebergerweg 33|7451NG||1bw|1p9|o
+Gastenboerderij Kosman|mh|||Oude Deventerweg 43A|7451LT||1fw|1i0|o
+Gastenverblijf de Geitenmeijer|mh|||Helhuizerweg 22|7451KD||1ni|1hq|o
+Het Bravenne|mh|||Beusebergerweg 74|7451NE||15y|1q5|o
+Hotel en Restaurant Hoog Holten|h|||Forthaarsweg 7|7451JS||1gy|1q6|o
+Plek in Holten|mh|||Dorpsstraat 18A|7451BT||1ek|1pi|o
+Zes & Zo|mh|||Aaltinksweg 6|7451DX||1dl|1ld|o
+Casa Familia Salland|ch|||Vianenweg 160|7451TJ||1bm|1x2|mo
+Huis van Oranje|ch|||Postweg 74|7451TP||1ch|1z4|mo
+Hôtel (nom non renseigné)|h|||Forthaarsweg 11|7451JS||1h6|1q5|mo
+Natuurhuisje Salland|ch|||Postweg 80|7451TP||1c8|1z3|mo
+Outdoors Holten|ch|||Langstraat 6|7451ND||196|1y3|mo

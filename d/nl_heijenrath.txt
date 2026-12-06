@@ -1,0 +1,6 @@
+@nl_heijenrath|50.6|5.7|nl|Heijenrath
+Flamand|mh||4||||1az|1eb|o
+Auberge De Smockelaer|mh|||Givelderweg 2A|6276PB||1bn|1e4|o
+Hotel Gerardushoeve|h||||||1dg|1d6|o
+Hotel Slenaken|h||||||1c1|1cb|o
+Landhotel Alberts|h|||Vaarzegel 2|6276PG||1cu|1cp|o

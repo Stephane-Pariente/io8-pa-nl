@@ -1,0 +1,6 @@
+@nl_bergeijk|51.1|5.1|nl|Bergeijk
+Bed & Breakfast Hofmanheide|mh|||Hofmanheideweg 2a|5571TX||1cd|28z|o
+De Vrolijcke Bosmuis|mh|||Witrijt 24|5571XH||1le|14f|o
+Mountain Oak|mh|||Burgemeester Aartslaan 43|5571TR||1j7|24y|o
+Appartement touristique (nom non renseigné)|ap||||||1i1|25y|mo
+Chalet (nom non renseigné)|ch||||||1i4|25z|mo

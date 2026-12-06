@@ -1,0 +1,24 @@
+@nl_shertogenbosch|51.5|5.1|nl|'s-Hertogenbosch
+The Den|h||160|Magistratenlaan 54|5223MD||1fa|1gr|o
+The Saints|h||25|Parade 26|5211KL||1g1|1lz|o
+De Blauwe Pauw|h||6|Hinthamereinde 13|5211PL||1gl|1nu|o
+'t Keershuys|h|||Lepelstraat 45|5211DP||1gp|1jg|o
+Bossche Suites|h|||Stationsweg 2|5211TW||1gu|1j0|o
+Boutique Hotel Jeroen|h|||Jeroen Boschplein 6|5211ML||1gb|1mz|o
+Campanile|h|||Goudsbloemvallei 21-25|5237MH||1pq|1hx|o
+CubaCasa|mh|||Buitenhaven 4|5211TP||1gy|1jd|o
+De Haverkist|h|||Kruisstraat 28|5211DV||1gr|1jp|o
+Fletcher Hotel-Restaurant|h||||||1p7|1t4|o
+Golden Tulip Hotel Central|h|||Burgemeester Loeffplein 98|5211RX||1gq|1ks|o
+Good Season|h|3||Kerkstraat 56|5211KH||1g8|1lg|o
+Hotel All-In|h|||Gasselstraat 1|5211KJ||1gh|1l5|o
+Hotel Julien|h|||Stationsweg 20|5211TW||1gu|1ip|o
+Jo van den Bosch|h|||Boschdijkstraat 39A|5211VD||1i7|1j4|o
+Little Duke Hotel|h|||Stationsweg 31|5211TV||1gy|1in|o
+Mövenpick|h||||||1d2|1so|o
+The Duke|h|||Kerkstraat 69B|5211KE||1g6|1le|o
+The Stamp|h|||Karrenstraat 77|5211EH||1gt|1jv|o
+Uylenhof|h|||Uilenburg 24|5211EV||1g8|1jk|o
+de Soete Moeder|h|||Nemiusstraat 4|5212RG||1ht|1mu|o
+Appartement touristique (nom non renseigné)|ap|||Rijnstraat 225|5215ED||1gp|1po|mo
+Maison d'hôtes (nom non renseigné)|mh|||Rijnstraat 246|5215ER||1gx|1tv|mo

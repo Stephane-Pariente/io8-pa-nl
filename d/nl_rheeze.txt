@@ -1,0 +1,6 @@
+@nl_rheeze|52.4|6.4|nl|Rheeze
+Bed & Breakfast Emely|mh||2|Grote Beltenweg 21|7794RA||13q|19w|o
+B&B Rheezer Stee|mh|||Rheezerbrink 3|7794RG||14i|1eq|o
+B&B de Rheezer Kamer|mh|||Rheezerbrink 5|7794RG||14j|1ex|o
+De Rheezermars|mh|||Marsweg 3|7794RK||125|1d6|o
+Familie Veurink|mh||||||17b|1h3|o

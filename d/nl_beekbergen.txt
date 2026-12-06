@@ -1,0 +1,29 @@
+@nl_beekbergen|52.0|5.8|nl|Beekbergen
+De Bosrand|mh||||||15p|1k4|o
+Engelanderhof|h|||Arnhemseweg 484|7361CM||19i|18q|o
+Fletcher Hotel-Restaurant De Wipselberg-Veluwe|h|4||Wipselbergweg 30|7361TK||13l|1ct|o
+Fletcher Hotel-Restaurant Het Veluwse Bos|h|||Arnhemseweg 520-524|7361CN||18s|18j|o
+Hotel Restaurant De Smittenberg|h|3||Arnhemseweg 537|7361CJ||18a|18f|o
+Hotel Spelderholt|h|||Spelderholt 8|7361DA||18r|136|o
+Hotel de Stoppelberg|h|||Stoppelbergweg 41|7361TE||13n|1a9|o
+Hotel-Restaurant Beekbergen-Apeldoorn|h|3||Schalterdalweg 18|7361TK||12i|1f4|o
+Landgoed Sollewerf|mh|||Solleweg 50|7361TH||12f|1ee|o
+Maya's hideaway|mh||||||15p|1ny|o
+Aan 't Paradijs|ch|||Klein Paradijs 4|7361TD||14q|1c6|mo
+Appartement touristique (nom non renseigné)|ap||||||15w|18k|mo
+Bungalowpark Eldorado|ch||||||12c|1nr|mo
+De Reeënberg|ch||||||13h|1jb|mo
+De Rimboe|ch||||||xi|zq|mo
+EuroParcs Beekbergen|ch||||||12i|1n8|mo
+EuroParcs Beekbergen (ingang blauw)|ch||||||12c|1lg|mo
+EuroParcs Beekbergen (ingang rood)|ch||||||13a|1mq|mo
+Greenvillage Park|ch||||||14e|1ip|mo
+Hesthagi|ch||||||15w|18k|mo
+Het Rode Hert|ch|||Konijnenkamp 55|7361DD||18y|164|mo
+Landal Heideheuvel|ch|||Hoge Bergweg 30|7361GS||13c|1l0|mo
+Landgoed Chaletpark De Kakelhof|ch|||Kaapbergweg 1|7361TG||13g|1ac|mo
+Recreatie Park Klein Paradijs|ch|||Klein Paradijs 70|7361TD||116|1a5|mo
+Recreatiepark Beekbergen|ch||||||144|196|mo
+Recreatiepark De Eikenberg|ch|||Klein Paradijs 14|7361TD||13s|1bl|mo
+Vakantiepark Het Lierderholt|ch|||Spoekweg 49|7361TM||10x|14i|mo
+Zonneheuvel|ch||||||15s|189|mo

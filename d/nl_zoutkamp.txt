@@ -1,0 +1,11 @@
+@nl_zoutkamp|53.2|6.1|nl|Zoutkamp
+Alie's Bed & Breakfast|mh||||||12l|1jj|o
+De Juckemaheerd|mh||||||11n|1nz|o
+Hotel Reitdiep|h|||Dorpsplein 1|9974PM||11z|1js|o
+Sleepboot Willem|mh||||||11t|1jj|o
+Auberge de jeunesse (nom non renseigné)|ah||||||15e|1lj|mo
+Chalet (nom non renseigné)|ch||||||15b|1lk|mo
+De Rousant - Sluismeesterwoning|ch||||||11i|1hz|mo
+De Rousant - Trekkershut|ch||||||118|1iq|mo
+Enkhuizen|ch|||S.H. Woldringhstraat 2|9974SE||12o|1jv|mo
+Vakantiehuis Veerhuis|ch||||||11u|1jv|mo

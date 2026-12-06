@@ -1,0 +1,27 @@
+@nl_delft|51.8|4.2|nl|Delft
+Anne's Ding|mh|||Rotterdamseweg 414A|2629HH||1eq|1dn|o
+B&B Bij Jeanne|mh|||Rietveld 228|2611LR||1np|196|o
+B&B Eemswolde|mh|||Abtswoude 32A|2622NA||1f7|16l|o
+Best Western Museumhotels|h|||Phoenixstraat 50A|2611AM||1my|16l|o
+Campanile Delft|h|3||Kleveringweg 53|2616LZ||1qh|19w|o
+Casa Julia|h|||Maerten Trompstraat 33|2628RC||1kk|1ae|o
+De Bieslandse Heerlijkheid|mh|||Klein Delfgauw 61|2616LC||1op|1g8|o
+Grand Canal|h|||Breestraat 1|2611CB||1ln|189|o
+Hampshire Hotel - Delft Centre|h|||Koepoortplaats 3|2612RR||1nq|1ag|o
+Hotel Arsenaal|h|||Korte Geer 1D|2611CA||1lg|18i|o
+Hotel De Emauspoort|h|||Vrouwenregt 9-11|2611KK||1n4|18v|o
+Hotel De Koophandel|h|||Beestenmarkt 30|2611GC||1mt|19a|o
+Hotel Johannes Vermeer|h|||Molslaan 18|2611RM||1mg|18v|o
+Hotel Royal Bridges|h|||Koornmarkt 55|2611EC||1m5|186|o
+Hotel de Plataan|h|||Doelenplein 10|2611BP||1nl|181|o
+Ibis Styles Delft|h|||Van Leeuwenhoekpark 2|2611DW||1l9|17j|o
+Luxury Apartments Delft|mh||||||1mm|18s|o
+Scoutcentrum Delft|mh|||Schiekade 2|2627BL||1hn|1az|o
+Shanghai Hotel Holland|h|||Kleveringweg 11|2616LZ||1qq|19l|o
+The Social Hub|h|||Van Leeuwenhoekpark 1|2611DW||1lc|17s|o
+WestCord Hotel|h|||Olof Palmestraat 2|2616LM||1ml|1e7|o
+BizStay|ap|||Koornmarkt 16|2611EE||1m1|18d|mo
+Chalet (nom non renseigné)|ch||||||1oy|1e2|mo
+Chalet (nom non renseigné)|ch||||||1oj|1de|mo
+Iglo 2|ch||||||1oi|1de|mo
+Luxury Apartments Delft|ap||||||1ma|1bf|mo

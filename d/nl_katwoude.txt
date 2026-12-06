@@ -1,0 +1,6 @@
+@nl_katwoude|52.3|4.9|nl|Katwoude
+Van der Valk Hotel Volendam|h||129|Wagenweg 1|1145PW||1g8|10w|o
+Hôtel (nom non renseigné)|h|||Wagenweg 1|1145PW||1g3|10r|mo
+Maison d'hôtes (nom non renseigné)|mh|||Hoogedijk 11|1145PM||1ae|13o|mo
+Maison d'hôtes (nom non renseigné)|mh|||Hoogedijk 27|1145PN||1av|152|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1be|yz|mo

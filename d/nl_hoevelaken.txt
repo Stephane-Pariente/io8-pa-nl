@@ -1,0 +1,3 @@
+@nl_hoevelaken|52.0|5.3|nl|Hoevelaken
+Fletcher Hotel-Restaurant De Klepperman|h|||Oosterdorpsstraat 11|3871AA||1d0|18d|o
+Groot Pepersgoed|mh|||Oosterdorpsstraat 141|3871AC||1cl|1fc|o

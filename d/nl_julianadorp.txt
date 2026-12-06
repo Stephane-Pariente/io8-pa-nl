@@ -1,0 +1,101 @@
+@nl_julianadorp|52.7|4.6|nl|Julianadorp
+Bed & Breakfast Onder 't Duin Julianadorp|mh|||Van Foreestweg 6|1787BL||1jm|yf|o
+Four Seasons|mh||||||1jo|166|o
+K. Minnes|mh||||||1kf|16k|o
+401|ch||||||1is|vc|mo
+402|ch||||||1it|vc|mo
+403|ch||||||1iu|vc|mo
+404|ch||||||1iu|vc|mo
+405|ch||||||1iv|vc|mo
+406|ch||||||1iw|vc|mo
+407|ch||||||1ix|vc|mo
+408|ch||||||1ix|vc|mo
+409|ch||||||1iy|vc|mo
+410|ch||||||1iz|vc|mo
+411|ch||||||1j0|vd|mo
+412|ch||||||1j0|vd|mo
+413|ch||||||1j1|vd|mo
+414|ch||||||1j2|vd|mo
+415|ch||||||1j2|vd|mo
+416|ch||||||1j3|vd|mo
+417|ch||||||1j4|vd|mo
+418|ch||||||1j5|vd|mo
+419|ch||||||1j5|vd|mo
+420|ch||||||1j6|vd|mo
+421|ch||||||1j7|vd|mo
+422|ch||||||1j8|vd|mo
+423|ch||||||1j9|vd|mo
+424|ch||||||1j9|ve|mo
+425|ch||||||1ja|ve|mo
+426|ch||||||1jb|ve|mo
+427|ch||||||1jb|ve|mo
+428|ch||||||1jc|ve|mo
+429|ch||||||1jd|ve|mo
+430|ch||||||1je|ve|mo
+431|ch||||||1jf|ve|mo
+432|ch||||||1jf|ve|mo
+433|ch||||||1jg|ve|mo
+434|ch||||||1jh|ve|mo
+435|ch||||||1jh|ve|mo
+436|ch||||||1jk|vf|mo
+437|ch||||||1jk|vf|mo
+438|ch||||||1jl|vf|mo
+439|ch||||||1jm|vf|mo
+440|ch||||||1jn|vf|mo
+441|ch||||||1jo|vf|mo
+442|ch||||||1jo|vf|mo
+443|ch||||||1jp|vf|mo
+444|ch||||||1jq|vf|mo
+445|ch||||||1jr|vf|mo
+446|ch||||||1jr|vf|mo
+447|ch||||||1js|vf|mo
+448|ch||||||1jt|vg|mo
+449|ch||||||1ju|vg|mo
+450|ch||||||1ju|vg|mo
+451|ch||||||1jv|vg|mo
+452|ch||||||1jw|vg|mo
+453|ch||||||1jw|vg|mo
+454|ch||||||1jx|vg|mo
+455|ch||||||1jy|vg|mo
+456|ch||||||1jz|vg|mo
+457|ch||||||1jz|vg|mo
+458|ch||||||1k0|vg|mo
+459|ch||||||1k1|vg|mo
+460|ch||||||1k2|vg|mo
+461|ch||||||1k3|vg|mo
+462|ch||||||1k3|vh|mo
+463|ch||||||1k4|vh|mo
+464|ch||||||1k5|vh|mo
+465|ch||||||1k6|vh|mo
+466|ch||||||1k6|vh|mo
+467|ch||||||1k7|vh|mo
+468|ch||||||1k8|vh|mo
+469|ch||||||1k8|vh|mo
+470|ch||||||1k9|vh|mo
+471|ch||||||1ka|vh|mo
+472|ch||||||1kb|vh|mo
+473|ch||||||1kb|vh|mo
+474|ch||||||1kc|vh|mo
+475|ch||||||1kd|vi|mo
+476|ch||||||1ke|vi|mo
+477|ch||||||1ke|vi|mo
+478|ch||||||1kf|vi|mo
+479|ch||||||1kg|vi|mo
+480|ch||||||1kh|vi|mo
+481|ch||||||1kh|vi|mo
+482|ch||||||1ki|vi|mo
+483|ch||||||1kj|vi|mo
+484|ch||||||1kj|vi|mo
+485|ch||||||1kk|vi|mo
+486|ch||||||1kl|vj|mo
+487|ch||||||1km|vj|mo
+488|ch||||||1km|vj|mo
+489|ch||||||1kn|vj|mo
+490|ch||||||1ko|vj|mo
+491|ch||||||1kp|vj|mo
+Chalet (nom non renseigné)|ch||||||1hh|yu|mo
+Chalet (nom non renseigné)|ch||||||1hn|zh|mo
+De Zandloper|ch||||||1ki|y8|mo
+Maison d'hôtes (nom non renseigné)|mh||||||1jp|zf|mo
+Villaparc Duynzicht|ch||||||1lm|xv|mo
+Villapark Duynopgangh|ch||||||1lh|y6|mo

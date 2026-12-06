@@ -1,0 +1,5 @@
+@nl_diessen|51.3|5.0|nl|Diessen
+Auberge de Hilver|h|||Westelbeersedijk 6|5087TK||15y|1jp|o
+Chaletpark Kempenbos|ch||||||14i|1ix|mo
+Rakelbos|ch||||||153|1m2|mo
+Summio Parc Duc de Brabant|ch||||||15g|1jd|mo

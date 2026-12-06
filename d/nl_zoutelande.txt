@@ -1,0 +1,30 @@
+@nl_zoutelande|51.3|3.3|nl|Zoutelande
+Effe Zoutelande|mh||4|de Spaier 1|4374DD||1ka|1h7|o
+ApartHotel Zoutelande|h|||Smidsstraat 15|4374AT||1jr|1eu|o
+B&B Het Pauwtje|mh|||Pauwtje 4|4374EX||1jb|1hc|o
+B&B Witvliet|mh|||Leenes Land 6|4374DC||1jy|1gv|o
+B&B aan de Zee|mh|||Westkapelseweg 50A|4374ND||1lj|1bf|o
+Be-leven aan zee|mh|||D. Koddelaan 11|4374EP||1jw|1gq|o
+Beach Hotel|h||||||1j0|1iq|o
+Chambre Renard|mh|||Langendam 46|4374AD||1k8|1gm|o
+Duinhotel Haga|h||||||1k1|1dt|o
+Duinhotel Tien Torens|h||||||1j6|1gu|o
+DuneHotel Valkenhof|h|3|||||1jp|1fd|o
+Fam. Francke|mh|||Zwinstraat 27|4374BS||1kn|1g0|o
+Fletcher Zuiderduin Beachhotel|h||||||1mt|18z|o
+Hotel Zomerlust|h|||Duinweg 44|4374EG||1j4|1hi|o
+Oase|h||||||1j9|1is|o
+Riemens Residens|mh|||Noordstraat 27|4374AV||1jt|1f9|o
+Slapen en Zo|mh|||Majoorwerf 17A|4374CA||1k8|1el|o
+Strandhotel Zoutelande|h|||Westkapelseweg 1|4374BA||1ju|1ec|o
+Teune & Janna|mh|||Langendam 13|4374AA||1jq|1fq|o
+Villa Zoutelande|h|||Molenweg 46A|4374NP||1kr|1fb|o
+Villa Zuiderduin|mh|||Leenes Land 26|4374DC||1ju|1i0|o
+Zilt Verlangen|mh|||Borné 21|4374DA||1kd|1h1|o
+Zilte Hoeve|mh|||Langendam 34|4374AD||1k0|1gb|o
+Zon Zee Zoutelande|mh|||Nieuwe Land 16|4374DG||1jz|1hg|o
+De Woeste Hoeve|ch||||||1h5|1ks|mo
+Duinweg 33|ch||||||1jh|1g9|mo
+Kurhaus Appartement 3|ap|||Nieuwstraat 1c|4374BC||1k3|1e5|mo
+Vakantiepark De Ruiser|ch||||||1hv|1l9|mo
+Zee, Bos & Duin|ch||||||1j0|1j6|mo

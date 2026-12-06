@@ -1,0 +1,5 @@
+@nl_scherpenisse|51.4|4.0|nl|Scherpenisse
+B&B 'T Scherpehuys|mh|||Molenstraat 16|4694BG||14f|ti|o
+Chalet (nom non renseigné)|ch||||||yf|17p|mo
+Scherpehuys Oester|ch|||Molenstraat 16|4694BG||14e|th|mo
+Scherpehuys Zeelicht|ch|||Molenstraat 16|4694BG||14e|ti|mo

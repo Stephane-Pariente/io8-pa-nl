@@ -1,0 +1,20 @@
+@nl_hoofddorp|52.1|4.5|nl|Hoofddorp
+Van der Valk Hotel A4 Schiphol|h||720|Rijsdrecht 3|2132MA||183|1ge|o
+Hampton by Hilton Amsterdam Airport Schiphol|h|4|181|Neptunusstraat 1|2132JA||1i7|1k7|o
+Bastion Hotel Schiphol Hoofddorp|h|3|80|Adrianahoeve 8|2131MN||1ob|1c5|o
+Bastion Hotel Amsterdam Airport|h|4||Vuursteen 3|2132LZ||1gs|1q7|o
+Best Western Amsterdam Airport|h|4||Vuursteen 1|2132LZ||1gv|1qg|o
+Holiday Inn Express Schiphol|h|||Jupiterstraat 162|2132HH||1io|1l9|o
+Hotel Twenty-Three|h|||Kruisweg 1007|2131CR||1l9|1hi|o
+Hotelux|h|||Bennebroekerweg 530|2132MD||1ef|1b0|o
+Hyatt Place Amsterdam Airport|h|4||Rijnlanderweg 800|2132NN||1hr|1o2|o
+IntercityHotel Amsterdam Airport|h|||Spark Avenue 1|2133LC||1gs|1if|o
+Marriott Courtyard Hotel|h|||Bosweg 15|2131LX||1ph|1a2|o
+Maxhotel Amsterdam Airport Schiphol|h|||Kruisweg 565|2132NA||1gu|1pp|o
+Moxy Amsterdam Schiphol Airport|h|||Hoeksteen 74|2132MS||1gz|1qy|o
+NH Amsterdam Schiphol Airport|h|||Kruisweg 495|2132NA||1go|1qk|o
+Novotel Amsterdam Schiphol Airport|h|4||Taurusavenue 12|2132LS||1ha|1k6|o
+Ozo Hotels Antares Airport|h|||Antareslaan 10|2132JE||1hs|1mm|o
+Radisson Hotel|h|||Siriusdreef 22|2132WT||1gw|1me|o
+The Florian Hotel|h|||Kruisweg 609|2132NA||1h5|1p3|o
+Vienna House Easy by Wyndham Amsterdam Airport|h|||Kruisweg 601|2132NA||1h3|1p8|o

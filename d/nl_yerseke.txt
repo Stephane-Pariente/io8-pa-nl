@@ -1,0 +1,19 @@
+@nl_yerseke|51.3|3.9|nl|Yerseke
+B&B Anemoon|mh|||Langeville 11|4401GL||1gu|15s|o
+B&B Boezeneren|mh|||Molenlaan 12|4401CC||1ih|14g|o
+B&B Het Oude Postkantoor|mh|||Damstraat 19|4401AA||1i5|15h|o
+B&B Sinke|mh|||Damstraat 25|4401AC||1i8|15f|o
+De Kêête|mh|||Oude Torenstraat 39|4401EH||1h6|15m|o
+Dorpszicht|mh|||Oude Torenstraat 23C|4401EH||1he|15b|o
+Maarten & Hanh|mh|||Oude Torenstraat 23D|4401EH||1hf|15a|o
+Sint Anna B&B Petit Hotel|h|||Langeville 37|4401GL||1gk|15f|o
+Vakantiehuis Vieverdwas|mh|||Vijverdwarsstraat 13|4401EV||1h6|159|o
+Ybizee|mh|||Molenpolderweg 35|4401NR||1fw|17e|o
+Zoute|mh||||||1cj|13c|o
+'t Yesenaertje|ap||||||1hj|15f|mo
+Buitenplaats Yerseke|ch|||Kijkuit|||1jz|15z|mo
+Chalet (nom non renseigné)|ch|||Langeville 58|4401GP||1g5|15d|mo
+Chalet (nom non renseigné)|ch||||||1jp|162|mo
+Chalet (nom non renseigné)|ch||||||1jb|163|mo
+Dam 1|ch|||Dam 1|4401BB||1jx|13u|mo
+Het Zilte & Het Zoute|ap|||Noordzandstraat 11|4401CE||1hq|15q|mo

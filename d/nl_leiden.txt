@@ -1,0 +1,30 @@
+@nl_leiden|52.0|4.3|nl|Leiden
+Bastion Hotel Leiden Voorschoten|h|3|40|Voorschoterweg 8|2324NE||12q|1e1|o
+D'Oude Morsch|h||18|Park de Put 1|2312BM||18y|1en|o
+Boutique hotel ExLibris|h||5|Kloksteeg 4|2311SL||17n|1fr|o
+B&B Hotel|h||2|Hugo de Vriesstraat 3|2313RE||157|1hu|o
+Back to basic|mh||1||||13z|139|o
+Breathe Hotel|h|||Herengracht 50|2312LE||17x|1je|o
+CTY Books hotel|h|||Nieuwe Rijn 2|2312JB||187|1h6|o
+City Hotel Rembrandt|h|||Nieuwe Beestenmarkt 10|2312CH||19c|1fm|o
+De Maretak|mh||||||19x|1iv|o
+De Pelgrimsplaats|mh|||Pieterskerkstraat 16|2311SV||17y|1ga|o
+Familie Quellhorst|mh||||||166|1hd|o
+Fletcher Wellness-Hotel Leiden|h|||Bargelaan 180|2333CW||1a6|1e6|o
+Golden Tulip|h|||Schipholweg 3|2316XB||1ag|1fi|o
+Hotel De Doelen|h|3||Rapenburg 2|||18g|1fg|o
+Hotel Mayflower|h|||Beestenmarkt 2|2312CC||199|1fc|o
+Huys van Leyden|h|||Oude Singel 212|2312RJ||191|1ir|o
+Ibis Leiden Centre|h||||||19n|1eg|o
+IntercityHotel|h|||Ballonstraat 6|||19z|1f9|o
+LOT Hotel|h|||Beestenmarkt 14|2312CC||199|1fl|o
+Oud Poelgeest|h||||||1e6|1f5|o
+Oude Rijn|mh||||||175|1po|o
+Steenhof Suites|h|||Steenschuur 11|2311ES||17d|1hd|o
+Tuk aan de Vliet|mh|||Vlietweg 44|2323LC||12f|1ey|o
+Van der Valk Hotel Leiden|h|4||Haagse Schouwweg 14|2332KG||188|15m|o
+Vianova B&B|mh||||||190|1hw|o
+Vic|h||||||1ab|1ff|o
+huize-degoedeherder|mh||||||13o|1p4|o
+Chalet (nom non renseigné)|ch||||||114|1f5|mo
+Pilgrims House|ap||||||1b2|1gd|mo

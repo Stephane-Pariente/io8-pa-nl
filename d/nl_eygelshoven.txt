@@ -1,0 +1,4 @@
+@nl_eygelshoven|50.7|5.9|nl|Eygelshoven
+Stegelshof|mh|3|10|Grote Stegel 21|6471ER||1ht|19t|o
+De Posthoorn|h||5|Laurastraat 39|6471JH||1ho|17u|o
+Appartement touristique (nom non renseigné)|ap||||||1pv|12u|mo

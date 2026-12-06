@@ -1,0 +1,4 @@
+@nl_grolloo|52.8|6.5|nl|Grolloo
+Boerhaars Hoeve|mh|||Schoonloërstraat 49|9444TH||yr|1f0|o
+Hotel-Pension-B&B de Lindenhof|mh|||Hoofdstraat 7|9444PA||11y|1by|o
+Chalet (nom non renseigné)|ch||||||xr|139|mo

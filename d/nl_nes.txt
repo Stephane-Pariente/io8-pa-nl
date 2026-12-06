@@ -1,0 +1,22 @@
+@nl_nes|52.9|5.6|nl|Nes
+Hotel Molenzicht|h||16|Noorderweg 3|9163HR||47x|1cj|o
+Blierherne|mh||10|Duinlandsweg 95|9163KL||48y|1fg|o
+Watertoren Hotel Nes|h||2|Kleasterwei 19|8494NN||16z|1yf|o
+Anno 1711|mh||||||47m|1b3|o
+B&B Lekker Koese|mh|||Soarremoarre 1|8494NA||1b6|22q|o
+Fletcher Hotel-Restaurant Noordsee-Ameland|h|||Strandweg 42|9163GN||491|1cv|o
+Hotel Ameland|h|||Strandweg 48|||49f|1d4|o
+Hotel Hofker|h|||Johannes Hofkerweg 1|9163GW||479|1bq|o
+Hotel Nes|h|||Strandweg 39|||498|1cs|o
+Kaapsduun|mo|||Strandweg 50-016|||49g|1cy|o
+Oude Schouw|h||||||1a6|1m0|o
+Overzee|h|||Rixt van Doniastraat 18|9163GR||47r|1b9|o
+Pension Bakema|mh|||Duinweg 4|9163GH||484|1ax|o
+Van Heeckeren Hotel|h||||||47x|1bf|o
+Appartement Molenzicht|ap|||Noorderweg 2|9163HR||47v|1cf|mo
+Auberge de jeunesse (nom non renseigné)|ah||||||1e3|20k|mo
+Chalet (nom non renseigné)|ch|||Strandweg 43|9163GL||49e|1ct|mo
+Huisjes Fam. Manje|ch||||||496|1d3|mo
+Hôtel (nom non renseigné)|h||||||15k|1ur|mo
+Hôtel (nom non renseigné)|h||||||4ar|1d3|mo
+Tusken de Marren|ch||||||15d|1pl|mo
